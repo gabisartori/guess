@@ -1,17 +1,17 @@
 # Todos
 - [x] Créditos não abre em página separada
 - [x] Curso de aperfeiçoamento -> Curso de capacitação
-- [ ] Títutlo do curso (organização) -> Título do curso
-- [ ] Link questão avaliativa mandar pro unasus-quali (só atualizar link)
+- [x] Título do curso (organização) -> Título do curso
+- [x] Link questão avaliativa mandar pro unasus-quali (só atualizar link)
 - [x] Tirar fórum da última unidade de cada curso
 - [x] Tirar plano de ação
 - [x] Adicionar botão de voltar pro moodleface no encerramento
 - [x] Usar página do plano de ação pra editar o texto do encerramento do (módulo) curso
-- [ ] Trocar plano de ação por tomada de opinião
+- [x] Trocar plano de ação por tomada de opinião
+- [x] Logos
+- [x] Questões avaliativas no menu
+- [ ] Barra de progresso (Falar com Dalvan)
 
 # Cuidado em rede
 Livro do curso link quebrado
-
-# Má nutrição, unidade 2, página 24
-- Modal bugado
 
