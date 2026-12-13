@@ -1,0 +1,68 @@
+// Custom variables
+@import "./colors.scss";
+
+@import "../../node_modules/bootstrap/scss/functions";
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/mixins";
+
+
+// Mofications
+$custom-theme-colors: (
+  "neutral": $neutral,
+  "white": $white,
+
+  "primary-50": $primary-50,
+  "primary-100": $primary-100,
+  "primary-200": $primary-200,
+  "primary-300": $primary-300,
+  "primary-400": $primary-400,
+  "primary-500": $primary-500,
+  "primary-600": $primary-600,
+  "primary-700": $primary-700,
+  "primary-800": $primary-800,
+  "primary-900": $primary-900,
+  "primary-950": $primary-950,
+
+  "secondary-50": $secondary-50,
+  "secondary-100": $secondary-100,
+  "secondary-200": $secondary-200,
+  "secondary-300": $secondary-300,
+  "secondary-400": $secondary-400,
+  "secondary-500": $secondary-500,
+  "secondary-600": $secondary-600,
+  "secondary-700": $secondary-700,
+  "secondary-800": $secondary-800,
+  "secondary-900": $secondary-900,
+  "secondary-950": $secondary-950,
+
+  "secondary-shadow-50": $secondary-shadow-50,
+  "secondary-shadow-100": $secondary-shadow-100,
+  "secondary-shadow-200": $secondary-shadow-200,
+  "secondary-shadow-400": $secondary-shadow-400,
+  "secondary-shadow-800": $secondary-shadow-800,
+
+  "terciary-50": $terciary-50,
+  "terciary-100": $terciary-100,
+  "terciary-200": $terciary-200,
+  "terciary-300": $terciary-300,
+  "terciary-400": $terciary-400,
+  "terciary-500": $terciary-500,
+  "terciary-600": $terciary-600,
+  "terciary-700": $terciary-700,
+  "terciary-800": $terciary-800,
+  "terciary-900": $terciary-900,
+  "terciary-950": $terciary-950
+);
+
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 960px,
+  xxl: 960px
+);
+
+$theme-colors: map-merge($theme-colors, $custom-theme-colors);
+
+// Bootstrap
+@import "../../node_modules/bootstrap/scss/bootstrap";

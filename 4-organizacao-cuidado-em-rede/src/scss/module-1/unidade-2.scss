@@ -1,0 +1,125 @@
+@import '../colors.scss';
+
+.page-2 {
+  .timeline {
+    >:first-child {
+      border-right: 1px solid $terciary-400;
+      .item-text {
+        padding-right: 6rem; padding-left: 1rem;
+        margin-right: -5rem;
+      }
+      .expandable-body {
+        margin-right: auto;
+      }
+    }
+    >:last-child {
+      border-left: 1px solid $terciary-400;
+      .item-text {
+        padding-left: 6rem; padding-right: 1rem;
+        margin-left: -5rem;
+      }
+      .expandable-body {
+        margin-left: auto;
+      }
+    }
+
+    .timeline-item {
+      display: flex;
+      align-items: center;
+
+      .item-number, .item-text {
+        background-color: #FFF6E5;
+      }
+
+      .item-number {
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 138px;
+        aspect-ratio: 1/1;
+
+        border: 2px solid $terciary-400;
+        border-radius: 50%;
+
+        font-size: 2rem;
+        font-weight: 500;
+        color: $terciary-400;
+
+        z-index: 1;
+      }
+
+      .item-text {
+        color: black;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        border-top: 2px solid $terciary-400;
+        border-bottom: 2px solid $terciary-400;
+        height: 110px;
+        flex-grow: 1;
+      }
+
+    }
+    .expandable-body {
+      background-color: $primary-50;
+      margin-top: -37px;
+      width: 73%;
+      border-radius: 0 0 0.5rem 0.5rem;
+    }
+  }
+}
+
+.page-4 {
+  .expandable-title {
+    a {
+      padding: 0;
+      background-color: $primary-300;
+      padding-top: 5rem;
+      display: block;
+      position: relative;
+      margin-top: 5rem;
+
+      :has(img.icon) {
+        width: 128px; height: 128px;
+        position: absolute;
+        left: 50%;
+        top: 0;
+        transform: translate(-50%, -50%);
+        background-color: $primary-100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+      }
+
+      :has(img.spin) {
+        background-color:$terciary-400;
+        width: 100%;
+        padding: 0.5rem 0;
+        border-radius: 0.5rem 0.5rem 0 0;
+
+        img {
+          display: block;
+          margin-left: auto; margin-right: auto;
+        }
+      }
+    }
+
+    a[aria-expanded="true"] {
+      img.spin {
+        transform: rotate(-180deg);
+      }
+    }
+  }
+
+  .expandable-body {
+    margin-top: 0;
+  }
+}
+
+.page-10 {
+  .expandable-body {
+    background-color: $primary-50;
+  }
+}

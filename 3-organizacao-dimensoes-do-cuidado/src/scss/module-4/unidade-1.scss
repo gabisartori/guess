@@ -1,0 +1,63 @@
+.page-5 .bg-texture {
+  color: white;
+  font-weight: 600;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-image: url("../../../assets/background/flor5.svg"), url("../../../assets/background/texture1.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: left, center;
+  background-size: contain, cover;
+}
+
+.page-6  {
+
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-image: url("../../../assets/background/flor3.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: left top;
+  background-color: #FEF6EE;
+}
+
+.page-7 .bg-secondary-800 {
+  background-image: url("../../../assets/background/flor2.svg");
+  background-repeat: no-repeat;
+  background-position-x: 105%;
+  background-position-y: -5rem;
+}
+.page-9 .bg-secondary-800 {
+  background-image: url("../../../assets/background/flor5.svg");
+  background-repeat: no-repeat;
+  /* background-position-x: 105%; */
+  background-position-y: -5rem;
+}
+
+
+
+
+.page-8 .flores {
+  position: relative;
+}
+.page-8 .flores > img {
+  position: absolute;
+}
+.page-8 .flores > img:nth-child(1) {
+  width: 150px;
+  top: 2rem;
+  transform: rotate(180deg);
+}
+.page-8 .flores > img:nth-child(2) {
+  top: 2rem;
+  right: 0;
+  width: 150px;
+}
+
+.page-18  {
+
+  padding-top: 20px;
+  padding-bottom: 100px;
+  background-image: url("../../../assets/background/flor17.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: left top;
+  background-color: #FEF6EE;
+}

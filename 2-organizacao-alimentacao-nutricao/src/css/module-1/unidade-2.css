@@ -1,0 +1,102 @@
+.page-2 .timeline > :first-child {
+  border-right: 1px solid #f08a47;
+}
+.page-2 .timeline > :first-child .item-text {
+  padding-right: 6rem;
+  padding-left: 1rem;
+  margin-right: -5rem;
+}
+.page-2 .timeline > :first-child .expandable-body {
+  margin-right: auto;
+}
+.page-2 .timeline > :last-child {
+  border-left: 1px solid #f08a47;
+}
+.page-2 .timeline > :last-child .item-text {
+  padding-left: 6rem;
+  padding-right: 1rem;
+  margin-left: -5rem;
+}
+.page-2 .timeline > :last-child .expandable-body {
+  margin-left: auto;
+}
+.page-2 .timeline .timeline-item {
+  display: flex;
+  align-items: center;
+}
+.page-2 .timeline .timeline-item .item-number, .page-2 .timeline .timeline-item .item-text {
+  background-color: #FFF6E5;
+}
+.page-2 .timeline .timeline-item .item-number {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 138px;
+  aspect-ratio: 1/1;
+  border: 2px solid #f08a47;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #f08a47;
+  z-index: 1;
+}
+.page-2 .timeline .timeline-item .item-text {
+  color: black;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  border-top: 2px solid #f08a47;
+  border-bottom: 2px solid #f08a47;
+  height: 110px;
+  flex-grow: 1;
+}
+.page-2 .timeline .expandable-body {
+  background-color: #FFFBEB;
+  margin-top: -37px;
+  width: 73%;
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+
+.page-4 .expandable-title a {
+  padding: 0;
+  background-color: #F9D650;
+  padding-top: 5rem;
+  display: block;
+  position: relative;
+  margin-top: 5rem;
+}
+.page-4 .expandable-title a :has(img.icon) {
+  width: 128px;
+  height: 128px;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -50%);
+  background-color: #FDF3C8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+.page-4 .expandable-title a :has(img.spin) {
+  background-color: #f08a47;
+  width: 100%;
+  padding: 0.5rem 0;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+.page-4 .expandable-title a :has(img.spin) img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.page-4 .expandable-title a[aria-expanded=true] img.spin {
+  transform: rotate(-180deg);
+}
+.page-4 .expandable-body {
+  margin-top: 0;
+}
+
+.page-10 .expandable-body {
+  background-color: #FFFBEB;
+}

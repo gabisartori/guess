@@ -1,0 +1,8 @@
+@import '../colors.scss';
+
+#group-1 {
+  a[aria-expanded="true"] {
+    filter: brightness(0.9);
+  }
+
+}

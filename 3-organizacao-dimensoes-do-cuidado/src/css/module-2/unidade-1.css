@@ -1,0 +1,9 @@
+#group-2 a, #group-3 a {
+  color: #fff;
+  background-color: #B8D7D1;
+  border-radius: 1rem 1rem 0 0;
+  padding: 1rem;
+}
+#group-2 a[aria-expanded=true], #group-3 a[aria-expanded=true] {
+  background-color: #0A977E;
+}

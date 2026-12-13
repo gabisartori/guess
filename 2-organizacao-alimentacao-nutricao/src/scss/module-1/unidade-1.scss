@@ -1,0 +1,201 @@
+@import "../colors.scss";
+
+* {
+  font-family: 'montserrat', sans-serif;
+}
+
+#group-1, #group-2, #group-3, #group-4 {
+  a { text-decoration: none; }
+}
+
+.carousel:not(:has(.carousel-inner .carousel-item.page-1.active)) + #back {
+  display: none !important;
+}
+
+.page-1 {
+  background-image: url("../../../assets/background/flor3.svg");
+  background-repeat: no-repeat;
+  background-position: right top;
+  h1 {
+    color: $secondary-950;
+  }
+}
+
+.page-6 {
+  background-image: url("../../../assets/background/flor5.svg");
+  background-repeat: no-repeat;
+  background-position-y: -10rem;
+  background-position-x: -1rem;
+  background-size: 20rem;
+
+  #group-1 {
+    a {
+      color: #B7B7B7;
+      display: block;
+      padding: 0.25rem;
+      width: 80px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    a[aria-expanded="true"] {
+      background-color: $secondary-800 !important;
+      color: white;
+      font-weight: 600;
+      border-bottom: 2px solid $secondary-800;
+    }
+    
+    p {
+      background-color: $secondary-50;
+      border-radius: 1rem;
+      padding: 1rem;
+      width: 450px;
+      margin: 0 auto 0;
+    }
+  }
+}
+
+.page-10 {
+  background-image: url("../../../assets/background/flor9.svg");
+  background-repeat: no-repeat;
+  background-position-x: right;
+}
+
+.page-12 {
+  h2 {
+    color: $secondary-50;
+  }
+}
+
+.page-13 {
+  .expandable-title a {
+    width: 100%;
+    background-color: $primary-200;
+    border: 1px solid $primary-700;
+    color: $primary-900;
+
+    padding: 1rem;
+  }
+
+  .expandable-body {
+    background-color: $primary-100;
+    border: 1px solid $primary-700;
+  }
+}
+
+.page-14 >:first-child {
+  background-image: url("../../../assets/background/flor5.svg");
+  background-repeat: no-repeat;
+  background-size: 18rem;
+}
+
+.page-17 .bg-secondary-800 {
+  background-image: url("../../../assets/background/flor2.svg");
+  background-repeat: no-repeat;
+  background-position-x: 105%;
+  background-position-y: -5rem;
+}
+
+.page-19 {
+  .flores {
+    position: relative;
+    > img {
+      position: absolute;
+    }
+
+    > img:nth-child(1) {
+      width: 150px;
+      top: 2rem;
+      transform: rotate(180deg);
+    }
+
+    > img:nth-child(2) {
+      top: 2rem; right: 0;
+      width: 150px;
+    }
+  }
+}
+
+.page-20 {
+  #group-2 {
+    a {
+      color: $white;
+      background-color: $secondary-shadow-200;
+      border-radius: 1rem 1rem 0 0;
+      padding: 1rem;
+    }
+
+    a[aria-expanded="true"] {
+      background-color: $secondary-600;
+    }
+  }
+}
+
+.page-22 {
+  #group-3 {
+    a {
+      color: white;
+      font-weight: 800;
+      padding: 0.75rem 1rem;
+      border-radius: 2.75rem 2.75rem 0 0;
+      z-index: 1;
+    }
+
+    a[aria-expanded="false"] {
+      background-color: $terciary-200 !important;
+      z-index: 0;
+    }
+
+    .d-flex >:nth-child(1) {
+      margin-right: -0.5rem;
+      background-color: $terciary-600;
+    }
+    .d-flex >:nth-child(2) {
+      margin-left: -0.5rem;
+      background-color: $primary-600;
+    }
+  }
+}
+
+.page-29 {
+  .bg-texture {
+    padding-top: 100px; padding-bottom: 100px;
+    background-image: url("../../../assets/module-1/unidade-1/img-17.jpg"), url("../../../assets/background/texture1.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: right, center;
+    background-size: contain, cover;
+  }
+}
+
+.page-30 {
+  .bg-secondary-shadow-200 {
+    padding-top: 140px; padding-bottom: 140px;
+    background-image: url("../../../assets/module-1/unidade-1/img-21.jpg");
+  }
+}
+
+.page-32 {
+  .bg-texture {
+    color: white;
+    font-weight: 600;
+    padding-top: 100px; padding-bottom: 100px;
+    background-image: url("../../../assets/background/flor5.svg"), url("../../../assets/background/texture1.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: left, center;
+    background-size: contain, cover;
+  }
+
+  #group-4 {
+    a {
+      color: white;
+      font-weight: 800;
+      background-color: $secondary-shadow-200;
+      border-radius: 1rem 1rem 0 0;
+      padding: 1rem;
+    }
+
+    a[aria-expanded="true"] {
+      background-color: $secondary-600;
+    }
+  }
+}

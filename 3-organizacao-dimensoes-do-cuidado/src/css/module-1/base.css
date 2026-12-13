@@ -1,0 +1,157 @@
+a.modal-link.star {
+  aspect-ratio: 452/163;
+  background-image: url("../../../assets/module-1/button-star.svg");
+}
+
+a.modal-link.star:hover {
+  background-image: url("../../../assets/module-1/button-star-hover.svg");
+}
+
+a.modal-link.reflexion {
+  aspect-ratio: 452/163;
+  background-image: url("../../../assets/module-1/button-reflexion.svg");
+}
+
+a.modal-link.reflexion:hover {
+  background-image: url("../../../assets/module-1/button-reflexion-hover.svg");
+}
+
+a.modal-link.reflexion-1 {
+  aspect-ratio: 452/163;
+  background-image: url("../../../assets/module-1/button-reflexion-1.svg");
+}
+
+a.modal-link.quiz {
+  aspect-ratio: 460/190;
+  background-image: url("../../../assets/module-1/button-quiz.svg");
+}
+
+a.modal-link.quiz:hover {
+  background-image: url("../../../assets/module-1/button-quiz-hover.svg");
+}
+
+a.modal-link.important {
+  aspect-ratio: 396/163;
+  background-image: url("../../../assets/module-1/button-important.svg");
+}
+
+a.modal-link.full-chart {
+  aspect-ratio: 502/173;
+  background-image: url("../../../assets/module-1/button-full-chart.svg");
+}
+
+a.modal-link.chart-2 {
+  aspect-ratio: 450/225;
+  background-image: url("../../../assets/module-1/unidade-1/chart-2.svg");
+}
+
+a.modal-link.comparative {
+  aspect-ratio: 756/134;
+  background-image: url("../../../assets/module-1/button-comparative.svg");
+}
+
+a.modal-link.comparative:hover {
+  background-image: url("../../../assets/module-1/button-comparative-hover.svg");
+}
+
+a.modal-link.teenagers {
+  aspect-ratio: 512/139;
+  background-image: url("../../../assets/module-1/button-teenagers.svg");
+}
+
+a.modal-link.teenagers:hover {
+  background-image: url("../../../assets/module-1/button-teenagers-hover.svg");
+}
+
+a.modal-link.episode {
+  aspect-ratio: 563/133;
+  background-image: url("../../../assets/module-1/button-episode.svg");
+}
+
+a.modal-link.episode:hover {
+  background-image: url("../../../assets/module-1/button-episode-hover.svg");
+}
+
+a.modal-link.tips {
+  aspect-ratio: 415/139;
+  background-image: url("../../../assets/module-1/button-tips.svg");
+}
+
+a.modal-link.tips:hover {
+  background-image: url("../../../assets/module-1/button-tips-hover.svg");
+}
+
+a.modal-link.principios {
+  aspect-ratio: 756/139;
+  background-image: url("../../../assets/module-1/button-principios.svg");
+}
+
+a.modal-link.principios:hover {
+  background-image: url("../../../assets/module-1/button-principios-hover.svg");
+}
+
+a.modal-link.principios-star {
+  aspect-ratio: 460/167;
+  background-image: url("../../../assets/module-1/button-principios-star.svg");
+}
+
+a.modal-link.principios-star:hover {
+  background-image: url("../../../assets/module-1/button-principios-star-hover.svg");
+}
+
+a.modal-link.sus-timeline {
+  aspect-ratio: 455/167;
+  background-image: url("../../../assets/module-1/button-sus-timeline.svg");
+}
+
+a.modal-link.sus-timeline:hover {
+  background-image: url("../../../assets/module-1/button-sus-timeline-hover.svg");
+}
+
+a.modal-link.glossary {
+  aspect-ratio: 364/163;
+  background-image: url("../../../assets/module-1/button-glossary.svg");
+}
+
+a.modal-link.glossary:hover {
+  aspect-ratio: 362/167;
+  background-image: url("../../../assets/module-1/button-glossary-hover.svg");
+}
+
+a.modal-link.pnap-d {
+  aspect-ratio: 452/163;
+  background-image: url("../../../assets/module-1/button-pnap-d.svg");
+}
+
+a.modal-link.pnap-d:hover {
+  background-image: url("../../../assets/module-1/button-pnap-d-hover.svg");
+}
+
+a.modal-link.challenges {
+  aspect-ratio: 756/139;
+  background-image: url("../../../assets/module-1/button-challenges.svg");
+}
+
+a.modal-link.pnab {
+  aspect-ratio: 756/139;
+  background-image: url("../../../assets/module-1/button-pnab.svg");
+}
+
+a.modal-link.pnsan {
+  aspect-ratio: 756/165;
+  background-image: url("../../../assets/module-1/button-pnsan.svg");
+}
+
+a.modal-link.pnsan:hover {
+  background-image: url("../../../assets/module-1/button-pnsan-hover.svg");
+}
+
+a.modal-link.pnsan-2 {
+  aspect-ratio: 756/165;
+  background-image: url("../../../assets/module-1/button-pnsan-2.svg");
+}
+
+a.modal-link.dica {
+  aspect-ratio: 346/212;
+  background-image: url("../../../assets/module-1/dica.svg");
+}

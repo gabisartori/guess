@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentação do Curso</title>
+  <link rel="stylesheet" href="../../css/custom.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/module-1/base.css">
+  <link rel="stylesheet" href="../../css/modules.css">
+  <script src="../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../node_modules/jquery/dist/jquery.js"></script>
+  <style>
+    .carousel-item {
+      padding-bottom: 0 !important;
+    }
+
+    #video-wrapper img:hover {
+      filter: brightness(0.9);
+      cursor: pointer;
+    }
+
+    h3 {
+      font-weight: 700 !important;
+      font-size: 28px !important;
+      color: #2B4442 !important;
+    }
+  </style>
+</head>
+<body class="bg-primary-50">
+  <header>
+    <a class="d-flex flex-column justify-content-center text-white" href="../index.html">
+      <span class="t1">CURSO DE APERFEIÇOAMENTO</span>
+      <span class="t2">ORGANIZAÇÃO DA ATENÇÃO NUTRICIONAL NO SUS</span>
+    </a>
+    <img src="../../../assets/background/flor4.svg" alt="">
+  </header>
+  <div class="carousel h-100" id="main-carousel">
+    <div class="carousel-inner h-100">
+      <div class="carousel-item page-1" style="padding-bottom: 0 !important;">
+        <div class="bg-texture bg-secondary-800 py-5">
+          <div class="container py-5">
+            <h1 style="font-weight: 900;" class="text-secondary-50">Apresentação do Curso</h1>
+          </div>
+        </div>
+        <div class="container">
+          <p><b>Organização da Atenção Nutricional no SUS: cuidados em rede</b></p>
+          <p>A atenção nutricional no Sistema Único de Saúde (SUS) só se torna resolutiva quando ultrapassa os limites da Unidade Básica de Saúde (UBS) e se conecta aos demais pontos e níveis de complexidade da Rede de Atenção à Saúde (RAS).</p>
+          <p>Em cenários epidemiológicos complexos, a APS tem o papel estratégico de porta de entrada e coordenadora do cuidado. Mas a integralidade só se concretiza quando a alimentação e a nutrição estão presentes ao longo de toda a rede, da identificação do risco no território ao cuidado especializado. Para isso, é preciso conhecer o ambiente alimentar onde as pessoas vivem, organizar fluxos de referência e contrarreferência, articular o apoio matricial e incorporar a saúde digital, evitando a fragmentação do cuidado.</p>
+          <p>Este curso autoinstrucional foi desenhado para apoiar profissionais e gestores do SUS na organização desses fluxos, estruturando redes de cuidado integradas, resolutivas e centradas nas necessidades reais da população.</p>
+          <p>O curso está organizado em três unidades integradas:</p>
+          <p><b>UN1 - Atenção nutricional na Atenção Primária à Saúde (APS):</b> parte da realidade concreta e da territorialização em saúde. Trata do processo de trabalho em equipe, do diagnóstico do ambiente alimentar e da aplicação prática da Triagem para Risco de Insegurança Alimentar (TRIA) nos sistemas do e-SUS APS.</p>
+          <p><b>UN2 - Atenção nutricional e a integração com os outros pontos da Rede de Atenção à Saúde (RAS):</b> explora as bases e os fundamentos das RAS (economia de escala, suficiência e acesso), a regulação do acesso à atenção especializada, os fluxos de referência e contrarreferência e a implantação de linhas de cuidado longitudinal. Trata também do acesso a insumos e fórmulas nutricionais, incluindo o que está previsto na Relação Nacional de Medicamentos (RENAME).</p>
+          <p><b>UN3 - Estratégias e ferramentas de apoio matricial e saúde digital:</b> apresenta arranjos de governança clínica e suporte técnico: as práticas e o papel do nutricionista no apoio matricial às equipes da APS (eMulti), a estruturação de serviços de referência e as ferramentas de saúde digital, incluindo as modalidades de telessaúde aplicadas à nutrição e sua integração à RAS.</p>
+          <p>Ao final do curso, você será capaz de:</p>
+          <ul>
+            <li>diagnosticar o ambiente alimentar do território e aplicar a TRIA na rotina da APS;</li>
+            <li>organizar fluxos de referência e contrarreferência e linhas de cuidado que integrem a atenção nutricional aos demais pontos da RAS;</li>
+            <li>utilizar o apoio matricial e a saúde digital para qualificar a gestão e a assistência no SUS.</li>
+          </ul>
+          <p>Esperamos que este curso amplie sua capacidade de construir, com sua equipe e com a rede, um cuidado nutricional que acompanhe a pessoa em todos os pontos do SUS.</p>
+          <p><b>Bons estudos!</b></p>
+        </div>
+        <div class="bg-terciary-200 colored">
+          <div class="container d-flex justify-content-between">
+            <a style="position: relative;" class="d-flex align-items-center fw-bold d-block rounded-4 py-2 px-5 text-terciary-500 bg-terciary-200 border-thick border-terciary-500" href="../index.html"><img style="position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%);" src="../../../assets/icons/prev-orange.svg" alt=""> Voltar</a>
+            <a style="position: relative;" class="d-flex align-items-center fw-bold d-block rounded-4 py-2 px-5 text-white bg-terciary-500" href="../modulo-4/apresentacao.html">Próximo <img style="position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%);" src="../../../assets/icons/next-white.svg" alt=""></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../../js/load.js" type="text/javascript"></script>
+  <script>
+    const carousel = document.getElementById('main-carousel');
+    carousel.addEventListener('slide.bs.carousel', (event) => { window.scrollTo(0, 0); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+@import '../colors.scss';
+
+.cover {
+  background-image: url("../../../assets/background/texture1.svg");
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+
+  img.background {
+    position: absolute;
+    top: -4rem; right: 0;
+  }
+}
+
+main {
+  h1 {
+    font-family: 'montserrat';
+  }
+}
+
+.bg-flower-2 {
+  background-image: url("../../../assets/background/flor2.svg");
+  background-repeat: no-repeat;
+  background-position-x: 100%;
+  background-position-y: -125px;
+
+}
+
+.expandable-title, .expandable-body {
+  margin-left: auto; margin-right: auto;
+}

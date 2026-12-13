@@ -1,0 +1,224 @@
+@import './colors.scss';
+@import './dina.scss';
+@import './alexandria.scss';
+
+header {
+  > img:first-child { height: 114px; }
+
+  background-color: transparent;
+  transition: background-color 0.2s;
+
+  &.scrolled {
+    background-color: $secondary-800;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  display: flex;
+  align-items: center;
+
+  padding: 1rem 6rem;
+
+  .nav { margin-left: 3rem; }
+
+  .nav :has(a) {
+    a { color: $white; }
+    font-size: 1.25rem;
+
+    padding-left: 1rem; padding-right: 1rem;
+
+    img { margin-right: 0.5rem; }
+  }
+
+  .nav :has(a):hover { border-bottom: 2px solid $primary-500; }
+
+  .nav :has(a):not(:last-child) { border-right: 1px solid $white; }
+}
+
+header + main { margin-top: 0; }
+
+main {
+  background-image: url('../../assets/background/texture1.svg');
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+
+  .bg-flower {
+    position: absolute;
+    z-index: -1;
+    width: 420px;
+    pointer-events: none;
+  }
+
+  .bg-flower-bl {
+    width: 270px;
+    bottom: 200px;
+    left: -20px;
+  }
+
+  .bg-flower-tr {
+    top: -150px;
+    right: -40px;
+    transform: rotate(180deg);
+  }
+
+  #bg-1, #bg-2, #bg-3 {
+    position: absolute;
+    z-index: -1;
+  }
+
+  #bg-1 {
+    top: 0; left: 0;
+    width: 450px;
+  }
+
+  #bg-2 {
+    top: 0; right: 20vw;
+    width: 475px;
+  }
+
+  #bg-3 {
+    top: 10%; right: 0;
+    width: 600px;
+  }
+
+  .container {
+    @media screen and (min-width: 1200px) {
+      max-width: 1628px;
+    }
+
+    padding-top: 260px;
+  }
+
+}
+
+h1 {
+  font-family: 'dina-chaumont', sans-serif;
+  font-weight: 200;
+  font-size: 24px;
+}
+
+h2 {
+  font-weight: 900;
+  font-size: 48px;
+  font-family: 'alexandria', serif;
+}
+
+a.unidade {
+  background-color: $primary-500;
+  border-radius: 50px;
+  width: 100%;
+  max-width: 744px;
+
+  margin-left: auto; margin-right: auto;
+
+  color: $white;
+  font-weight: 700;
+  padding: 0.9rem 1.5rem;
+  font-size: 1.25rem;
+  text-align: center;
+
+  transition: background-color 0.2s;
+}
+
+a.unidade:hover {
+  background-color: $terciary-500;
+}
+
+.units-track {
+  display: flex;
+  align-items: stretch;
+  gap: 1rem;
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 1.25rem;
+}
+
+.unit-arrow {
+  flex: 0 0 auto;
+  align-self: center;
+  width: 20px;
+}
+
+.unit-card {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 260px;
+  border-radius: 1rem;
+  background-color: #F7F1D8;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+  padding-top: 1.75rem;
+}
+
+.unit-title {
+  position: absolute;
+  top: -1.25rem;
+  left: 1.5rem;
+  right: 1.5rem;
+
+  background-color: $secondary-800;
+  border-bottom: 4px solid $secondary-950;
+  box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+
+  color: $white;
+  font-weight: 700;
+  text-align: center;
+  padding: 0.75rem 1rem 0.6rem;
+}
+
+.unit-body {
+  padding: 1.25rem 1.5rem 1.5rem;
+
+  .unit-subtitle {
+    color: $secondary-800;
+    font-weight: 400;
+    text-align: left;
+    border-bottom: 1px solid $secondary-800;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  ul { list-style: none; padding: 0; margin: 0; }
+
+  li:not(:last-child) { margin-bottom: 0.5rem; }
+
+  a {
+    color: $secondary-900;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+  }
+
+  img { width: 10px; transform: rotate(90deg); margin-right: 0.5rem; }
+}
+
+footer {
+  background-color: #0F6054;
+  margin-top: 4rem;
+}
+
+.disabled {
+  pointer-events: none;
+  cursor: default;
+  position: relative;
+
+  background-color: rgba(247, 241, 216, 0.8) !important;
+  a { background-color: transparent !important; }
+}
+
+.disabled::before {
+  content: '';
+  background-image: url("../../assets/icons/lock.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  font-size: 1.25rem;
+  position: absolute;
+  top: 0; left: 0;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border-radius: 50%;
+  padding: 20px;
+  filter: opacity(1);
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentação do Curso</title>
+  <link rel="stylesheet" href="../../css/custom.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/module-1/base.css">
+  <link rel="stylesheet" href="../../css/modules.css">
+  <script src="../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../node_modules/jquery/dist/jquery.js"></script>
+  <style>
+    .carousel-item {
+      padding-bottom: 0 !important;
+    }
+
+    h3 {
+      font-weight: 700 !important;
+      font-size: 28px !important;
+      color: #2B4442 !important;
+    }
+  </style>
+</head>
+<body class="bg-primary-50">
+  <header>
+    <a class="d-flex flex-column justify-content-center text-white" href="../index.html">
+      <span class="t1">CURSO DE APERFEIÇOAMENTO</span>
+      <span class="t2">ORGANIZAÇÃO DA ATENÇÃO NUTRICIONAL NO SUS</span>
+    </a>
+    <img src="../../../assets/background/flor4.svg" alt="">
+  </header>
+  <div class="carousel h-100" id="main-carousel">
+    <div class="carousel-inner h-100">
+      <div class="carousel-item page-1" style="padding-bottom: 0 !important;">
+        <div class="bg-texture bg-secondary-800 py-5">
+          <div class="container py-5">
+            <h1 style="font-weight: 900;" class="text-secondary-50">Apresentação do Curso</h1>
+          </div>
+        </div>
+        <div class="container">
+          <p><b>Organização da Atenção Nutricional no SUS: Dimensões do cuidado</b></p>
+          <p>Formulários, sistemas e indicadores só cumprem seu papel quando se traduzem em decisões e em cuidado. Como transformar o registro de peso, altura e consumo alimentar em ações concretas para as pessoas e os territórios atendidos pela APS?</p>
+          <p>Em um país marcado por profundas desigualdades, a má nutrição se manifesta de formas distintas e simultâneas, da carência de micronutrientes à obesidade, muitas vezes na mesma comunidade e até na mesma família. Responder a essa realidade requer compreender a alimentação e a nutrição como dimensões centrais e transversais do cuidado, presentes na promoção da saúde, na vigilância, na clínica e no acolhimento de quem vive em maior vulnerabilidade.</p>
+          <p>Este curso autoinstrucional conecta teoria e prática para qualificar a assistência integral prestada por profissionais e gestores do SUS: das estratégias de promoção e vigilância ao manejo dos principais agravos nutricionais e ao acolhimento seguro de populações vulnerabilizadas.</p>
+          <p>O conteúdo está organizado em quatro unidades complementares:</p>
+          <p><b>UN1 - Promoção da alimentação adequada e saudável:</b> parte da Carta de Ottawa e das estratégias de promoção da saúde na rotina da APS. Discute a Educação em Saúde, a Educação Permanente e a Educação Popular, o uso prático do Guia Alimentar para a População Brasileira (Classificação NOVA) e programas intersetoriais como o Programa Saúde na Escola (PSE) e o Bolsa Família.</p>
+          <p><b>UN2 - Vigilância Alimentar e Nutricional:</b> mostra como operacionalizar a Vigilância Alimentar e Nutricional (VAN) enquanto um componente estratégico da Vigilância em Saúde: o ciclo de gestão (coleta, análise, ação e avaliação), os protocolos de coleta de dados antropométricos e de marcadores de consumo alimentar por ciclo de vida e a integração dos dados do e-SUS APS e do SISVAN no planejamento local.</p>
+          <p><b>UN3 - Atenção aos principais agravos da má nutrição na população brasileira:</b> aborda o cuidado às carências de micronutrientes (ferro, ácido fólico e vitamina A), por meio dos programas nacionais de suplementação e da estratégia NutriSUS, e orienta sobre a organização de cuidados e os determinantes sociais envolvidos no diagnóstico e no manejo da desnutrição, do sobrepeso e da obesidade.</p>
+          <p><b>UN4 - Atenção nutricional para populações em situação de vulnerabilidade:</b> debate a organização de um cuidado inclusivo e equânime no SUS, com estratégias práticas e intersetoriais para povos e comunidades tradicionais, pessoas com deficiência, pessoas neurodivergentes, população em situação de rua, população privada de liberdade e população LGBTQIAPN+.</p>
+          <p>Ao final deste curso, você será capaz de:</p>
+          <ul>
+            <li>aplicar estratégias de promoção da alimentação adequada e saudável na rotina da APS;</li>
+            <li>operacionalizar o ciclo da VAN, usando os dados para planejar ações locais;</li>
+            <li>organizar o cuidado aos agravos nutricionais e às populações em situação de vulnerabilidade na APS.</li>
+          </ul>
+          <p>Esperamos que este curso fortaleça sua capacidade de transformar registros e indicadores em ações reais de saúde, qualificando o cuidado nutricional e promovendo o Direito Humano à Alimentação Adequada (DHAA) no seu território.</p>
+          <p><b>Bons estudos!</b></p>
+        </div>
+        <div class="bg-terciary-200 colored">
+          <div class="container d-flex justify-content-between">
+            <a style="position: relative;" class="d-flex align-items-center fw-bold d-block rounded-4 py-2 px-5 text-terciary-500 bg-terciary-200 border-thick border-terciary-500" href="../index.html"><img style="position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%);" src="../../../assets/icons/prev-orange.svg" alt=""> Voltar</a>
+            <a style="position: relative;" class="d-flex align-items-center fw-bold d-block rounded-4 py-2 px-5 text-white bg-terciary-500" href="../modulo-3/apresentacao.html">Próximo <img style="position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%);" src="../../../assets/icons/next-white.svg" alt=""></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../../js/load.js" type="text/javascript"></script>
+  <script>
+    const carousel = document.getElementById('main-carousel');
+    carousel.addEventListener('slide.bs.carousel', (event) => { window.scrollTo(0, 0); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+@use 'sass:math';
+@import './colors.scss';
+@import './dina.scss';
+@import './alexandria.scss';
+
+// Medidas verticais que acompanham a altura da tela: $max (px) com 1080px de
+// altura, o tamanho do layout de referência, até $min (px) com 700px ou menos.
+// Assim a página inteira, rodapé incluso, cabe na tela sem rolar num monitor
+// 1920x1080, onde o navegador só mostra ~940px de altura.
+@function fit-height($min, $max) {
+  $slope: math.div($max - $min, 1080 - 700);
+  @return clamp(#{$min}px, calc(#{$min - $slope * 700}px + #{$slope * 100}vh), #{$max}px);
+}
+
+// O base.css usa 'montserrat' em tudo, mas só o modules.css declara a fonte;
+// sem isto o index cai na fonte padrão do sistema.
+@font-face {
+  font-family: 'montserrat';
+  src: url('../../assets/fonts/montserrat/Montserrat-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'montserrat';
+  src: url('../../assets/fonts/montserrat/Montserrat-Medium.ttf');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'montserrat';
+  src: url('../../assets/fonts/montserrat/Montserrat-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+header {
+  > img:first-child { height: fit-height(76, 114); }
+
+  background-color: transparent;
+  transition: background-color 0.2s, padding 0.2s;
+
+  // Logo na posição do layout de referência (x = 52px, y = 49px)
+  padding: fit-height(16, 49) 52px 1rem;
+
+  &.scrolled {
+    background-color: $secondary-800;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    padding-top: 1rem;
+  }
+
+  display: flex;
+  align-items: center;
+
+  .nav { margin-left: 2rem; }
+
+  .nav :has(a) {
+    a { color: $white; align-items: center; }
+    font-size: 1rem;
+    font-weight: 500;
+
+    padding-left: 1rem; padding-right: 1.5rem;
+
+    img { margin-right: 0.75rem; }
+  }
+
+  .nav :has(a):hover { border-bottom: 2px solid $primary-500; }
+
+  .nav :has(a):not(:last-child) { border-right: 1px solid #D9D9D9; }
+
+  .nav :has(a) + :has(a) { padding-left: 1.75rem; }
+}
+
+header + main { margin-top: 0; }
+
+main {
+  background-image: url('../../assets/background/texture1.svg');
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+
+  // Rodapé sempre no fim da tela, mesmo quando o conteúdo é mais baixo que ela
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  .bg-flower {
+    position: absolute;
+    z-index: -1;
+    width: 420px;
+    pointer-events: none;
+  }
+
+  .bg-flower-bl {
+    width: 259px;
+    bottom: 93px;
+    left: 0;
+  }
+
+  .bg-flower-tr {
+    width: 396px;
+    top: -21px;
+    right: 3px;
+    transform: rotate(180deg);
+  }
+
+  #bg-1, #bg-2, #bg-3 {
+    position: absolute;
+    z-index: -1;
+  }
+
+  #bg-1 {
+    top: 0; left: 0;
+    width: 450px;
+  }
+
+  #bg-2 {
+    top: 0; right: 20vw;
+    width: 475px;
+  }
+
+  #bg-3 {
+    top: 10%; right: 0;
+    width: 600px;
+  }
+
+  .container {
+    @media screen and (min-width: 1200px) {
+      max-width: 1788px;
+    }
+
+    flex-grow: 1;
+    padding-top: fit-height(112, 198);
+  }
+
+}
+
+h1 {
+  font-family: 'dina-chaumont', sans-serif;
+  font-weight: 200;
+  font-size: 24px;
+}
+
+h2 {
+  font-weight: 900;
+  font-size: fit-height(44, 64);
+  line-height: fit-height(54, 78);
+  font-family: 'alexandria', serif;
+}
+
+main h2 {
+  max-width: 19.5em;          // quebra o título em 2 linhas, como no layout de referência
+  margin-left: auto; margin-right: auto;
+  text-wrap: balance;
+}
+
+a.unidade {
+  background-color: $primary-500;
+  border-radius: 50px;
+  width: 100%;
+  max-width: 645px;
+
+  margin-top: fit-height(12, 48);
+  margin-left: auto; margin-right: auto;
+
+  color: $white;
+  font-weight: 700;
+  padding: fit-height(7, 12) 1.5rem;
+  font-size: 1.25rem;
+  line-height: 30px;
+  text-align: center;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+
+  transition: background-color 0.2s;
+}
+
+a.unidade:hover {
+  background-color: $terciary-500;
+}
+
+a.unidade.opinion {
+  max-width: 591px;
+  padding: fit-height(6.5, 11.5) 1.5rem;
+  font-weight: 500;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  img { width: 34px; }
+}
+
+.units-track {
+  display: flex;
+  align-items: stretch;   // as caixas ficam com a mesma altura
+  gap: 12px;              // 12 + seta (24) + 12 = 48px entre as caixas
+  max-width: 1764px;
+  margin-top: fit-height(12, 48);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.unit-arrow {
+  flex: 0 0 auto;
+  align-self: center;
+  width: 24px;
+}
+
+.unit-card {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  margin-top: 27px;       // espaço pro título "Unidade N", que sobra 27px por cima da caixa
+  border-radius: 24px;
+  background-color: #F7F1D8;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25), 4px 4px 4px rgba(0, 0, 0, 0.25);
+  // altura vem do conteúdo: 278px no tamanho do layout de referência
+  padding: fit-height(24, 38) 24px fit-height(24, 50);
+}
+
+.unit-title {
+  position: absolute;
+  top: -27px;
+  left: 24px;
+  right: 24px;
+
+  background-color: $secondary-800;
+  border-bottom: 5px solid $secondary-950;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+
+  color: $white;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 29px;
+  text-align: center;
+  padding: 8px 1rem 7px;
+}
+
+.unit-body {
+  .unit-subtitle {
+    min-height: 99px;       // área fixa com o texto centralizado na vertical (1 a 3 linhas)
+    display: flex;
+    align-items: center;
+    color: $secondary-800;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: left;
+    border-bottom: 2px solid $secondary-800;
+    margin: 0;
+  }
+
+  // !important porque o base.css força `p + ul { margin-top: 12px !important }`
+  ul { list-style: none; padding: 0; margin: fit-height(16, 23) 0 0 !important; }
+
+  li {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+  }
+
+  li + li { margin-top: fit-height(12, 20) !important; }
+
+  a {
+    color: $neutral;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+  }
+
+  img { width: 10px; margin-left: 15px; margin-right: 13px; }
+}
+
+footer {
+  background-color: #0F6054;
+  margin-top: fit-height(12, 64);
+}
+
+@media screen and (max-width: 991.98px) {
+  .units-track {
+    flex-direction: column;
+    max-width: 480px;
+  }
+
+  .unit-arrow { transform: rotate(90deg); }
+}
+
+.disabled {
+  pointer-events: none;
+  cursor: default;
+  position: relative;
+
+  background-color: rgba(247, 241, 216, 0.8) !important;
+  a { background-color: transparent !important; }
+}
+
+.disabled::before {
+  content: '';
+  background-image: url("../../assets/icons/lock.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  font-size: 1.25rem;
+  position: absolute;
+  top: 0; left: 0;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border-radius: 50%;
+  padding: 20px;
+  filter: opacity(1);
+}

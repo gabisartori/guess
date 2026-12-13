@@ -1,0 +1,68 @@
+.timeline > :first-child {
+  border-right: 1px solid #f08a47;
+}
+.timeline > :first-child .timeline-item {
+  justify-content: end;
+}
+.timeline > :first-child .expandable-body {
+  padding-right: 5rem;
+  margin-right: -4rem;
+}
+.timeline > :last-child {
+  border-left: 1px solid #f08a47;
+}
+.timeline > :last-child .expandable-body {
+  padding-left: 5rem;
+  margin-left: -4rem;
+}
+.timeline .timeline-item {
+  display: flex;
+  align-items: center;
+}
+.timeline .timeline-item .item-number {
+  background-color: #FFF6E5;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 138px;
+  aspect-ratio: 1/1;
+  border: 2px solid #f08a47;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #f08a47;
+  z-index: 1;
+}
+.timeline .expandable-body {
+  background-color: #FFFBEB;
+  border-radius: 0.5rem;
+}
+
+.page-10 .card-item {
+  position: relative;
+}
+.page-10 .card-item .number {
+  background-color: #f08a47;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.page-10 .card-item p {
+  background-color: #f9d3af;
+  margin-top: 1.5rem;
+  margin-left: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}

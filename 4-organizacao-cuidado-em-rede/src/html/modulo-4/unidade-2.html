@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unidade 2</title>
+  <link rel="stylesheet" href="../../css/custom.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/modules.css">
+  <link rel="stylesheet" href="../../css/module-4/unidade-1.css">
+  <script src="../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../node_modules/jquery/dist/jquery.js"></script>
+  <script src="../../js/functions.js"></script>
+  <style>
+    .fund-btn {
+      flex: 1;
+      aspect-ratio: 1;
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      filter: none !important;
+      cursor: pointer;
+    }
+
+    .fund-btn-1 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-1.svg');
+    }
+
+    .fund-btn-2 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-2.svg');
+    }
+
+    .fund-btn-3 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-3.svg');
+    }
+
+    .fund-btn-4 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-4.svg');
+    }
+
+    .fund-btn-5 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-5.svg');
+    }
+
+    .fund-btn-6 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-6.svg');
+    }
+
+    .fund-btn-7 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-7.svg');
+    }
+
+    .fund-btn-8 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-8.svg');
+    }
+
+    .fund-btn-9 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-9.svg');
+    }
+
+    .fund-btn-10 {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-10.svg');
+    }
+
+    .fund-btn-1:hover,
+    .fund-btn-1.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-1-hover.svg');
+    }
+
+    .fund-btn-2:hover,
+    .fund-btn-2.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-2-hover.svg');
+    }
+
+    .fund-btn-3:hover,
+    .fund-btn-3.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-3-hover.svg');
+    }
+
+    .fund-btn-4:hover,
+    .fund-btn-4.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-4-hover.svg');
+    }
+
+    .fund-btn-5:hover,
+    .fund-btn-5.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-5-hover.svg');
+    }
+
+    .fund-btn-6:hover,
+    .fund-btn-6.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-6-hover.svg');
+    }
+
+    .fund-btn-7:hover,
+    .fund-btn-7.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-7-hover.svg');
+    }
+
+    .fund-btn-8:hover,
+    .fund-btn-8.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-8-hover.svg');
+    }
+
+    .fund-btn-9:hover,
+    .fund-btn-9.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-9-hover.svg');
+    }
+
+    .fund-btn-10:hover,
+    .fund-btn-10.selected {
+      background-image: url('../../../assets/module-4/unidade-2/fundamento-10-hover.svg');
+    }
+
+    [id="Frame 2430"],
+    [id="Frame 2431"],
+    [id="Frame 2432"],
+    [id="Frame 2479"],
+    [id="Frame 2480"],
+    [id="Frame 2481"],
+    [id="Frame 2482"] {
+      cursor: pointer;
+    }
+
+    [id="Frame 2479"],
+    [id="Frame 2480"],
+    [id="Frame 2481"],
+    [id="Frame 2482"] {
+      opacity: 1;
+      transition: opacity 0.2s ease;
+    }
+
+    [id="Frame 2479"]:hover,
+    [id="Frame 2480"]:hover,
+    [id="Frame 2481"]:hover,
+    [id="Frame 2482"]:hover {
+      opacity: 0.75;
+    }
+
+    #accordion-p8 .expandable-body {
+      background-color: #CBFCEE;
+    }
+
+    a.modal-link.important {
+      aspect-ratio: 396/163;
+      background-image: url('../../../assets/module-1/button-important.svg');
+    }
+
+    .expandable-title.blue a {
+      background-color: #C9E8F5;
+      border: 1px solid #1A5276;
+      color: #1A5276;
+    }
+
+    .expandable-title.blue+div .expandable-body {
+      background-color: #EBF5FB;
+      margin-top: -12px;
+    }
+
+    .svg>svg {
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <header>
+    <a class="d-flex flex-column justify-content-center text-white" href="../index.html">
+      <span class="t1">CURSO DE APERFEIÇOAMENTO</span>
+      <span class="t2">ORGANIZAÇÃO DA ATENÇÃO NUTRICIONAL NO SUS</span>
+    </a>
+    <img src="../../../assets/background/flor4.svg" alt="">
+    <span class="t3">UNIDADE 2</span>
+    <div class="dropdown">
+      <a class="d-flex align-items-center text-white" type="button" data-bs-toggle="dropdown"><span class="me-3">MÓDULO
+          4</span> <img src="../../../assets/icons/menu.svg" alt=""></a>
+      <div class="dropdown-menu">
+        <div class="module shadow-sm">
+          <h2>Módulo 4</h2>
+          <div>
+            <h3>Organização da Atenção Nutricional no SUS: Cuidados em rede</h3>
+          </div>
+          <div>
+            <p><a class="d-block" href="./apresentacao.html"><img src="../../../assets/icons/bullet1.svg" class="me-1"
+                  alt="" /> Apresentação do Módulo</a></p>
+            <p><img src="../../../assets/icons/bullet1.svg" class="me-1" alt="" /> Conteúdo</p>
+            <p><a class="d-block" href="./unidade-1.html">Unidade 1</a></p>
+            <p class="ms-3 text-terciary-500 fw-bold">Unidade 2</p>
+            <p><a class="d-block" href="./unidade-3.html">Unidade 3</a></p>
+            <p><a href="https://unasus-quali.moodle.ufsc.br/pluginfile.php/2987258/mod_resource/content/3/M4_PDF_FINAL.pdf" target="_blank"><img
+                  src="../../../assets/icons/bullet1.svg" class="me-1" alt="" /> Livro do
+                Curso</a></p>
+            <p><a class="d-block" href="./avaliacao.html"><img src="../../../assets/icons/bullet1.svg" class="me-1"
+                  alt="" /> Questões Avaliativas</a></p>
+            <p><a class="d-block" href="https://unasus-cp.moodle.ufsc.br/mod/forum/view.php?id=9113"
+                target="_blank"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt="" /> Fórum</a></p>
+            <p><a class="d-block" href="./plano.html"><img src="../../../assets/icons/bullet1.svg" class="me-1"
+                  alt="" /> Plano de Ação</a></p>
+            <p><a class="d-block" href="../index.html"><img src="../../../assets/icons/bullet1.svg" class="me-1"
+                  alt="" /> Início do Curso</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main style="background-color: #FFF6E5; flex-grow: 1;">
+    <div class="carousel" id="main-carousel" style="height: 100%;">
+      <div style="bottom: 3rem;" class="carousel-indicators"></div>
+      <div class="carousel-inner" style="padding-bottom: 6rem;">
+        <div class="carousel-item page-1">
+          <img src="../../../assets/background/flor3.svg" class="py-0" alt=""
+            style="position: absolute; top: 0; right: 0;">
+          <div class="container pb-0" style="z-index: 2; position: relative;">
+            <h1 style="font-size: 1.5rem; font-weight: 300; max-width: 500px;">UNIDADE 2</h1>
+            <h1 class="text-secondary-shadow-800"
+              style="font-size: 3rem; font-weight: 800; max-width: 676px; margin-top: 12px;">Atenção Nutricional e a
+              integração com os outros pontos da Rede de Atenção à Saúde</h1>
+            <p>Nesta unidade, o foco é a organização da atenção nutricional para além da APS, evidenciando a importância
+              da integração entre os diferentes pontos da Rede de Atenção à Saúde (RAS). São discutidos aspectos como a
+              estrutura da rede assistencial, o acesso a serviços e insumos nutricionais, bem como a implementação de
+              protocolos clínicos e linhas de cuidado. Reforça-se a necessidade de garantir a continuidade e a
+              longitudinalidade do cuidado, promovendo uma assistência articulada, resolutiva e centrada nas
+              necessidades dos usuários.</p>
+            <p>Além disso, são abordados os fluxos de encaminhamento, referência e contrarreferência, fundamentais para
+              a coordenação do cuidado na rede. Por fim, também destaca o papel dos instrumentos normativos e
+              organizacionais na qualificação da atenção nutricional, contribuindo para a redução de iniquidades e para
+              a consolidação de um cuidado integral, que acompanhe o usuário ao longo do tempo e em diferentes níveis de
+              atenção.</p>
+            <div style="max-width: 450px;">
+              <div class="expandable-title mt-5">
+                <a href="#hidden-text-1" data-bs-toggle="collapse" role="button">
+                  <img src="../../../assets/icons/target.svg" alt="">
+                  Objetivo da Unidade
+                  <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                </a>
+              </div>
+              <div class="collapse" id="hidden-text-1">
+                <div class="expandable-body">
+                  <p>Ao final desta unidade, espera-se que a(o) estudante seja capaz de compreender a estrutura da rede
+                    assistencial no SUS, a gestão do cuidado na perspectiva de linhas de cuidado, bem como a importância
+                    dos Protocolos Clínicos e Diretrizes Terapêuticas (PCDT) para a tomada de decisão.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="max-width: 1200px; position: relative; z-index: 2;">
+            <div class="d-flex justify-content-between">
+              <a id="back" style="width: fit-content;" href="./unidade-1.html?page=last"
+                class="d-block  text-center text-secondary-600 bg-primary-50 border-thick border-secondary-600 rounded-4 px-4 py-2 fs-5 text-decoration-none fw-bolder">Voltar
+                para a Unidade 1</a>
+              <a style="border: none;" type="button" data-bs-target="#main-carousel" data-bs-slide="next"
+                class="d-block bg-secondary-700 text-white text-center rounded-4 px-5 py-2 fs-5 text-decoration-none fw-bolder">Próxima
+                página</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-2">
+          <div class="container" style="max-width: 1100px;">
+            <div class="row">
+              <div class="col">
+                <h2>2.1 A estruturação da rede assistencial</h2>
+                <p>Em 2008, a Organização Mundial de Saúde (OMS) definiu as RAS como sendo "a gestão e a oferta de
+                  serviços de saúde de forma que as pessoas recebam serviços preventivos e curativos de forma contínua,
+                  de acordo com as suas necessidades, ao longo do tempo e por meio de diferentes níveis de atenção à
+                  saúde" (Brasil, 2022).</p>
+                <p>O conceito também foi definido na Portaria de Consolidação GM/MS nº 3, de 2017 (origem Portaria GM/MS
+                  nº 4279/2010), como sendo um conjunto de arranjos organizativos de ações e serviços de saúde, de
+                  diferentes densidades tecnológicas que, integradas por meio de sistemas de apoio técnico, logístico e
+                  de gestão, buscam garantir o cuidado integral (Brasil, 2017).</p>
+              </div>
+              <div class="col">
+                <img src="../../../assets/module-4/unidade-2/img-1.svg" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-3">
+          <!-- TODO: flor -->
+          <div class="container" style="max-width: 1150px;">
+            <div class="row">
+              <div class="col">
+                <img src="../../../assets/module-4/unidade-2/img-2.svg" alt="" class="w-100">
+              </div>
+              <div class="col">
+                <p>O principal objetivo dessas redes é integrar os serviços e as ações de saúde, garantindo um
+                  atendimento contínuo, completo, de qualidade, responsável, humanizado e acolhedor. Além disso, elas
+                  buscam melhorar o funcionamento do Sistema de Saúde, proporcionando mais acesso, maior justiça social,
+                  melhores resultados nos cuidados com a saúde e uso eficiente dos recursos disponíveis (Brasil, 2017).
+                </p>
+                <p>De forma mais didática, imagine que cada pessoa com suas necessidades de saúde possa ser ajudada por
+                  uma rede multiprofissional, em que os especialistas e as tecnologias se conectam para buscar dar ao
+                  indivíduo uma melhor qualidade de vida, em que existe um olhar integral e preventivo para o ser
+                  humano, em que a comunicação funciona de forma sistêmica, evitando mal-entendidos, repetições e
+                  burocracias desnecessárias. Por outro lado, essa rede proporciona a melhoria na capacidade da resposta
+                  dos serviços e na eficiência do sistema de saúde. Essa é a proposta idealizada para as Redes
+                  Assistenciais.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-4">
+          <div class="container">
+            <p>Elas são orientadas pelos princípios da universalidade, integralidade, equidade, descentralização,
+              regionalização, hierarquização e participação popular, que orientam o SUS de forma geral (Brasil, 2022).
+              Mas também existem alguns fundamentos que precisam ser considerados para assegurar o bom funcionamento das
+              redes de atenção. São eles (Brasil, 2017; Brasil, 2023):</p>
+            <div id="fundamentals-grid">
+              <div class="d-flex gap-2">
+                <a href="#" class="fund-btn fund-btn-1 selected" data-idx="1"></a>
+                <a href="#" class="fund-btn fund-btn-2" data-idx="2"></a>
+                <a href="#" class="fund-btn fund-btn-3" data-idx="3"></a>
+                <a href="#" class="fund-btn fund-btn-4" data-idx="4"></a>
+                <a href="#" class="fund-btn fund-btn-5" data-idx="5"></a>
+              </div>
+              <div class="d-flex gap-2" style="margin-top: -40px;">
+                <a href="#" class="fund-btn fund-btn-6" data-idx="6"></a>
+                <a href="#" class="fund-btn fund-btn-7" data-idx="7"></a>
+                <a href="#" class="fund-btn fund-btn-8" data-idx="8"></a>
+                <a href="#" class="fund-btn fund-btn-9" data-idx="9"></a>
+                <a href="#" class="fund-btn fund-btn-10" data-idx="10"></a>
+              </div>
+              <div id="fund-content" class="">
+                <img id="fund-content-img" src="../../../assets/module-4/unidade-2/fundamento-1-content.svg" alt=""
+                  class="w-100">
+              </div>
+            </div>
+            <a href="https://unasus-cp.moodle.ufsc.br/mod/resource/view.php?id=9190" target="_blank"
+              class="d-block w-fit mx-auto">
+              <img src="../../../assets/icons/download.svg" alt="" class="mt-img">
+            </a>
+          </div>
+        </div>
+        <div class="carousel-item page-5">
+          <div class="bg-texture">
+            <div class="container">
+              <p class="text-white">Como as redes de atenção são organizadas na prática? Para responder a essa pergunta,
+                precisamos conhecer os três elementos-chave de sua constituição. Selecione os cards abaixo para
+                descobrir como a definição do território, a estrutura de serviços e o modelo de atendimento formam a
+                base de uma rede de saúde bem-sucedida.</p>
+            </div>
+          </div>
+          <div class="container">
+            <div class="row">
+              <div class="col">
+                <img src="../../../assets/module-4/unidade-2/Frame 2428.svg" alt="" class="w-100">
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="carousel-item page-6">
+          <!-- <img style="position: absolute; top: 0; left: 0; z-index: 1;" src="../../../assets/background/flor3.svg"
+            alt=""> -->
+          <div class="container py-5" style="position: relative;">
+            <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-500">
+              <p>Na prática, visando a concretização dos princípios, fundamentos e elementos de sua composição e o
+                cumprimento do seu objetivo, as redes se organizam em níveis hierárquicos, sendo eles:</p>
+            </div>
+            <div class="svg w-100 mt-img" src="../../../assets/module-4/unidade-2/img-3.svg"></div>
+          </div>
+          <div class="modal modal-lg fade" id="modal-frame-2430" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p>É a base do sistema, o primeiro nível de atendimento, ofertado gratuitamente e integralmente a toda
+                    a população, e o mais próximo da comunidade. Funciona como a porta de entrada para o sistema único
+                    de saúde, sendo, por isso, central na organização da estrutura operacional da rede assistencial
+                    (Brasil, 2013).</p>
+                  <p>Algumas das ações e ofertas que fazem parte desse nível são: atividades educativas sobre
+                    alimentação saudável, prática de exercícios físicos e higiene pessoal; campanhas de vacinação;
+                    realização de exames preventivos; rastreamento de doenças como hipertensão, diabetes e câncer;
+                    pré-natal e acompanhamento de gestantes; atendimento clínico básico para diagnóstico e manejo de
+                    doenças comuns, como gripe, infecções e dores crônicas; e encaminhamento de casos complexos para os
+                    níveis secundário ou terciário (Vargas et al., 2015).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-lg fade" id="modal-frame-2431" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p>Instituindo a Política Nacional de Atenção Especializada em Saúde (PNAES), esse é o nível
+                    intermediário, voltado para atender casos que necessitam de especialistas ou de serviços mais
+                    complexos do que os oferecidos na Atenção Primária, como, por exemplo, consultas com médicos
+                    especialistas, exames complementares e de imagem, procedimentos cirúrgicos, atendimento em unidades
+                    de referência e urgência e emergência especializada (Brasil, 2013).</p>
+                  <p>Seu funcionamento se dá preferencialmente por meio de encaminhamentos da atenção primária e, após
+                    concluídos os tratamentos especializados, deve existir o retorno do paciente para o acompanhamento
+                    do primeiro nível de atendimento (Brasil, 2023).</p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-lg fade" id="modal-frame-2432" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p>É o nível voltado para o atendimento de alta complexidade e situações que demandam recursos
+                    tecnológicos avançados ou tratamentos intensivos (Vargas et al., 2015).</p>
+                  <p>Envolve atendimentos em hospitais de grande porte, internações, cirurgias complexas, tratamentos
+                    oncológicos, transplantes e outros procedimentos que precisam de mais tecnologia. Também abrange
+                    serviços de urgência e emergência em unidades como prontos-socorros e unidades de terapia intensiva
+                    (UTI) (Vargas et al., 2015; Brasil, 2022; Brasil, 2017).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="carousel-item page-7">
+          <div class="bg-secondary-800">
+            <div class="container">
+              <div class="w-100 bg-primary-50 rounded-4 p-4">
+                <h2>2.2. Um olhar para a atenção nutricional dentro das redes assistenciais</h2>
+                <p>Conforme discutido na Unidade 1, a atenção nutricional é o conjunto de cuidados voltados à
+                  alimentação e nutrição, com foco na promoção da saúde, prevenção, diagnóstico e tratamento de agravos
+                  em indivíduos, famílias e comunidades, que deve ser organizado a partir das necessidades de saúde do
+                  território. Logo, sua articulação nos diferentes níveis da RAS deve reforçar os princípios da
+                  integralidade e da coordenação do cuidado, sob o planejamento de um fluxo terapêutico ordenado pela
+                  APS.</p>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="max-width: 1100px;">
+            <div class="row">
+              <div class="col">
+                <p>O processo se inicia com o entendimento dos dados nutricionais da população, que busca avaliar o
+                  perfil dos indivíduos e identificar grupos em risco. A vigilância alimentar e nutricional, que
+                  permite a identificação desses grupos, possibilita a constante avaliação e organização da atenção
+                  nutricional no SUS, proporcionando a avaliação do risco de insegurança alimentar, o olhar sistêmico
+                  do território para identificar vulnerabilidades que impactam na má-nutrição, além de identificar
+                  agravos e riscos à saúde relacionados ao estado nutricional e ao consumo alimentar (Brasil, 2013).
+                </p>
+                <p>Nesse contexto, a atenção nutricional deve priorizar ações na APS, mas, conforme as demandas dos
+                  indivíduos, outros pontos dessa rede podem e devem ser incluídos. Os outros pontos podem envolver
+                  serviços de diagnóstico específicos, serviços especializados, hospitais, serviços de atenção
+                  domiciliar, entre outros que forem relevantes, até mesmo de setores distintos dos de saúde, mas que
+                  se
+                  relacionem com o estado nutricional, como por exemplo, órgãos que cuidam de condições sociais e
+                  econômicas (Brasil, 2013).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-8">
+          <div class="container">
+            <div class="col">
+              <p>A organização da RAS é fundamental para garantir uma atenção nutricional eficaz, contínua e integral,
+                pois permite que os cuidados em alimentação e nutrição não ocorram de forma isolada, mas como parte de
+                um sistema articulado entre os diferentes níveis de atenção do SUS. Essa organização favorece (Brasil,
+                2022):</p>
+            </div>
+          </div>
+
+          <div class="flores bg-terciary-100 colored">
+            <img src="../../../assets/background/flor8.svg" alt="">
+            <div class="container" style="max-width: 1000px;">
+              <div id="accordion-p8">
+                <div class="expandable-title ">
+                  <a href="#p8-item-1" data-bs-toggle="collapse" data-bs-parent="#accordion-p8" role="button">
+                    Fluxo coordenado de cuidado: <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="p8-item-1" data-bs-parent="#accordion-p8">
+                  <div class="expandable-body">
+                    <p>Assegura que os usuários com necessidades nutricionais possam transitar adequadamente entre a
+                      APS, a atenção especializada e a atenção hospitalar, conforme a complexidade do caso.</p>
+                  </div>
+                </div>
+                <div class="expandable-title  mt-3">
+                  <a href="#p8-item-2" data-bs-toggle="collapse" data-bs-parent="#accordion-p8" role="button">
+                    Integralidade do cuidado: <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="p8-item-2" data-bs-parent="#accordion-p8">
+                  <div class="expandable-body">
+                    <p>Possibilita que as ações de promoção, prevenção, diagnóstico, tratamento e reabilitação sejam
+                      oferecidas de forma complementar e articulada.</p>
+                  </div>
+                </div>
+                <div class="expandable-title  mt-3">
+                  <a href="#p8-item-3" data-bs-toggle="collapse" data-bs-parent="#accordion-p8" role="button">
+                    Planejamento territorializado e resolutivo: <img class="spin" src="../../../assets/icons/arrow.svg"
+                      alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="p8-item-3" data-bs-parent="#accordion-p8">
+                  <div class="expandable-body">
+                    <p>Considera as demandas específicas do território, permitindo respostas mais contextualizadas às
+                      realidades alimentares e nutricionais locais.</p>
+                  </div>
+                </div>
+                <div class="expandable-title  mt-3">
+                  <a href="#p8-item-4" data-bs-toggle="collapse" data-bs-parent="#accordion-p8" role="button">
+                    Compartilhamento de responsabilidades: <img class="spin" src="../../../assets/icons/arrow.svg"
+                      alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="p8-item-4" data-bs-parent="#accordion-p8">
+                  <div class="expandable-body">
+                    <p>Promove o trabalho em rede entre profissionais e serviços, evitando fragmentações no cuidado.</p>
+                  </div>
+                </div>
+                <div class="expandable-title  mt-3">
+                  <a href="#p8-item-5" data-bs-toggle="collapse" data-bs-parent="#accordion-p8" role="button">
+                    Monitoramento e avaliação integrados: <img class="spin" src="../../../assets/icons/arrow.svg"
+                      alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="p8-item-5" data-bs-parent="#accordion-p8">
+                  <div class="expandable-body">
+                    <p>Facilita o uso de sistemas de informação e indicadores comuns para avaliar a efetividade das ações terapêuticas em todo o percurso do cuidado.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="container">
+                <div class="col">
+                  <p class="mt-img">Dado que as ações de atenção nutricional na APS já foram amplamente exploradas na
+                    Unidade 1 e nos
+                    Módulos 2 e 3 do curso, destacamos a seguir fatores importantes aos cuidados previstos em outros
+                    pontos
+                    da rede de atenção à saúde.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-9">
+
+          <div class="bg-secondary-800">
+            <div class="container">
+              <div class="w-100 bg-primary-50 rounded-4 p-4">
+                <h2>2.2.1 Regulação do acesso à atenção especializada</h2>
+                <p>Os ambulatórios de especialidades desempenham um papel fundamental na Rede de Atenção à Saúde do SUS.
+                  Em termos dos níveis hierárquicos que compõem a estrutura da rede, eles fazem parte do estágio
+                  intermediário, sendo responsáveis por oferecer atendimento especializado a pacientes encaminhados pela
+                  Atenção Primária, garantindo a continuidade do cuidado e a abordagem de condições que exigem maior
+                  complexidade diagnóstica e terapêutica (Tesser; Poli Neto, 2017; Melo et al., 2021).</p>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="max-width: 1100px;">
+            <div class="row">
+              <div class="col-8">
+                <p>Quando se trata da atenção nutricional, especificamente, os ambulatórios desempenham um papel-chave
+                  no acompanhamento de casos específicos, como distúrbios metabólicos, doenças crônicas (diabetes,
+                  hipertensão, obesidade), transtornos alimentares e outras condições que demandam suporte nutricional
+                  especializado. </p>
+                <p>Esses serviços contam com equipes multiprofissionais, incluindo médicos, nutricionistas, psicólogos e
+                  outros profissionais de saúde, que devem trabalhar de forma integrada para oferecer um atendimento
+                  acolhedor e humanizado, garantir a continuidade do cuidado, dar as orientações necessárias ao
+                  indivíduo e à família, e promover a integração com outros níveis hierárquicos da estrutura e com
+                  outros serviços (Brasil, 2013).</p>
+              </div>
+              <div class="col-4 text-center">
+                <img src="../../../assets/module-4/unidade-2/manual.svg" alt="" class="w-70">
+
+              </div>
+              <div class=" col-12 mt-p">
+                <p>A regulação do acesso aos serviços especializados é importante para garantir que as pessoas recebam
+                  atendimento no momento adequado e conforme a gravidade de sua condição. No SUS, esse processo é
+                  mediado pela Atenção Primária, que atua como porta de entrada principal e coordena os encaminhamentos
+                  com base em protocolos clínicos e diretrizes assistenciais (Tesser; Poli Neto, 2017; Melo et al.,
+                  2021).</p>
+              </div>
+              <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-500 mt-img">
+
+                <div class="row align-items-center">
+                  <div class="col-4">
+                    <img src="../../../assets/module-4/unidade-2/tocantins.svg" alt="" class="w-100">
+                  </div>
+                  <div class="col-8">
+                    <p>No município de Palmas (Tocantins), foi instituído em 2022 o Protocolo de Regulação e
+                      Classificação
+                      de Risco Nutricional. O documento organiza o acesso à atenção nutricional especializada com base
+                      na
+                      complexidade dos casos e na priorização conforme o risco clínico. Para diferentes condições — como
+                      doenças crônicas, raras, alergias e intolerâncias alimentares — são definidos critérios de
+                      classificação de risco e níveis de complexidade, orientando o papel da APS tanto no encaminhamento
+                      quanto na identificação da prioridade de atendimento. O protocolo também indica os especialistas
+                      mais adequados para cada grupo de condições clínicas, os pré-requisitos para o encaminhamento pela
+                      APS, os fluxos regulatórios e os serviços disponíveis na rede. Seu principal objetivo é garantir a
+                      priorização dos atendimentos com base na gravidade dos casos, além de promover uma rede de cuidado
+                      bem estruturada, com definição clara da porta de entrada, dos critérios de acesso e da integração
+                      entre os níveis de atenção, assegurando um processo transparente, justo e eficiente (Secretaria
+                      Municipal de Palmas, 2022).</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+        </div>
+        <div class="carousel-item page-10">
+
+          <div class="container">
+            <div class="row">
+              <div class="col">
+                <p>O processo de regulação assistencial foi formalmente incorporado às diretrizes do SUS a partir do Pacto pela Saúde (2006) e da Política Nacional de Regulação (2008), e seu objetivo é garantir que a distribuição dos serviços especializados se dê de forma justa e eficiente, organizando a oferta e a demanda por atendimento. </p>
+                <img src="../../../assets/module-4/unidade-2/img-4.svg" class="mt-img" alt="">
+                <p class="mt-img">Para que isso aconteça, existem os complexos reguladores e as centrais de regulação, estruturas que organizam e direcionam os atendimentos conforme a necessidade de cada paciente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-11">
+
+          <div class="container">
+            <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-300 mt-p">
+              <div class="row ">
+                <div class="col">
+                  <p>O processo é guiado por princípios fundamentais como equidade, transparência, utilização adequada
+                    dos
+                    recursos e tempo oportuno de atendimento, levando em consideração a necessidade dos indivíduos. A
+                    fim
+                    de colocá-los em prática, algumas estratégias são adotadas, como a padronização dos encaminhamentos
+                    realizados pela Atenção Primária e da autorização de procedimentos especializados, seguindo
+                    protocolos
+                    clínicos e assistenciais. </p>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12 mt-img">
+                <p>Além disso, há um controle das agendas de consultas e procedimentos, o que permite organizar melhor a
+                  demanda e evitar sobrecargas no sistema. Outra estratégia é organizar o fluxo de atendimento entre os
+                  diferentes níveis de cuidado, garantindo que os serviços sejam distribuídos de forma mais eficiente,
+                  com base em acordos entre municípios e estados, e até entre diferentes estados (Brasil, 2022).</p>
+
+
+              </div>
+              <div class="col-12 text-center">
+                <img src="../../../assets/module-4/unidade-2/Group 1676.svg" alt="" class="w-100 mt-img">
+
+              </div>
+
+              <div class="w-fit d-flex align-items-center mx-auto mt-img">
+                <a class="modal-link important" href="#modal-p11-important" type="button" data-bs-toggle="modal"
+                  data-bs-target="#modal-p11-important"></a>
+                <div class="modal modal-lg fade" id="modal-p11-important" tabindex="-1" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p>A Atenção Especializada no SUS sempre foi um desafio devido à sua organização fragmentada e
+                          ao financiamento baseado em produção de serviços. Em resposta, a <b>Portaria GM/MS nº
+                            1.604/2023</b>
+                          instituiu a <b>Política Nacional de Atenção Especializada em Saúde (PNAES)</b>, que
+                          reposiciona a
+                          Atenção Primária como porta de entrada preferencial e integra a Atenção Especializada como
+                          suporte complementar. A política propõe nove eixos estruturantes para reorganizar a
+                          assistência especializada, com foco no planejamento regional, no modelo de atenção centrado
+                          nas necessidades da população, na articulação com a Atenção Primária, na integração com a
+                          assistência farmacêutica e a vigilância, na regulação do acesso, no uso de tecnologias
+                          digitais, na qualificação da gestão e dos profissionais, e em novos modelos de financiamento
+                          que incentivem o cuidado integral e eficiente.</p>
+                        <p>Disponível em: <br>
+                          <a href="https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view"
+                            target="_blank"
+                            style="color: black;">https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view</a>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="carousel-item page-12">
+
+          <div class="container">
+            <div class="row">
+              <div class="col-8">
+                <p>Apesar da importância da regulação e dos avanços que acontecem na área, os desafios ainda são
+                  grandes. A insuficiência da oferta de determinados atendimentos, a falta de coordenação entre os
+                  diferentes serviços de saúde e a necessidade de maior integração entre os níveis de atenção são
+                  exemplos de dificuldades que ainda persistem (Tesser; Poli Neto, 2017).</p>
+              </div>
+              <div class="col-4 text-center">
+                <img src="../../../assets/module-4/unidade-2/familia.svg" alt="" class="w-70">
+
+              </div>
+              <div class="col-6 mt-p">
+                <p>Um dos maiores desafios na Atenção Primária brasileira é a interação e continuidade do cuidado entre
+                  os diferentes serviços da RAS, especialmente no que diz respeito à relação entre esse nível e a
+                  atenção especializada (Melo et al., 2021). Se a APS não conseguir resolver o problema do paciente, ele
+                  acaba indo para as emergências de hospitais e </p>
+              </div>
+              <div class="col-6 mt-p">
+                <p>unidades de pronto atendimento, e os ambulatórios de especialidades acabam mantendo o paciente, sem
+                  devolvê-lo para a APS. Isso cria uma instabilidade na rede de saúde, o que prejudica o funcionamento
+                  do sistema como um todo (Brasil, 2022; Almeida et al., 2010).</p>
+
+              </div>
+
+              <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-500 mt-img">
+
+                <div class="row align-items-center">
+                  <div class="col-md-6">
+                    <a class="modal-link know-more" href="#modal-p13-know-more" type="button" data-bs-toggle="modal"
+                      data-bs-target="#modal-p13-know-more" style="max-width: 100%;"></a>
+                    <div class="modal modal-lg fade" id="modal-p13-know-more" tabindex="-1" aria-hidden="true">
+                      <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content bg-terciary-100 px-4">
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                          <div class="modal-body">
+                            <p><b>Você sabe se seu estado/município possui adesão ao Programa Mais Acesso a Especialistas?</b></p>
+                            <p>O Programa Mais Acesso a Especialistas (PMAE), parte da Política Nacional de Atenção
+                              Especializada em Saúde (PNAES), tem como objetivo ampliar e qualificar o acesso a
+                              consultas e exames especializados no SUS, reduzindo a burocracia e agilizando o
+                              atendimento. A partir do encaminhamento feito pelas equipes da Atenção Primária de Saúde,
+                              o usuário é direcionado a um serviço que concentra a maior parte dos procedimentos
+                              necessários, evitando múltiplas filas. </p>
+                            <p>O atendimento deve ocorrer entre 30 e 60 dias, conforme a situação, com supervisão das
+                              secretarias de saúde para garantir a efetividade do cuidado e o retorno do paciente à
+                              equipe que acompanha seu caso. O programa também prevê o repasse de recursos federais para
+                              estados, municípios e o Distrito Federal, que podem ser usados tanto para fortalecer
+                              serviços públicos quanto para contratar a rede privada complementar.</p>
+                            <p>Link: <a href="https://www.gov.br/saude/pt-br/composicao/saes/pmae" target="_blank"
+                                style="color: black;">https://www.gov.br/saude/pt-br/composicao/saes/pmae</a></p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <p>Um estudo conduzido por especialistas identificou estratégias para aprimorar a coordenação e integração da Rede de Atenção à Saúde, destacando: o compartilhamento de informações sobre os usuários e os serviços prestados, o uso de tecnologias para apoiar a comunicação entre os pontos de atenção, o fortalecimento da APS no cuidado às condições crônicas, a reorganização da atenção ambulatorial — considerando que diversos procedimentos antes realizados em hospitais podem ser ofertados nesse nível de atenção — e a superação das barreiras que dificultam a integração entre os serviços (Almeida et al., 2010; Hofmarcher et al., 2007).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="carousel-item page-13">
+          <div class="bg-terciary-100 colored">
+            <div class="container">
+              <div class="row">
+                <div class="col">
+                  <h2>2.2.2 Referência e contrarreferência</h2>
+                  <p>Para a operacionalização das Redes de Atenção pelos serviços de saúde, é preciso que o fluxo e o
+                    contrafluxo dos usuários sejam organizados e funcionem de forma integrada, já que essa dinâmica é
+                    que
+                    garante a continuidade e a qualidade do atendimento no SUS, com cada pessoa recebendo o cuidado de
+                    que
+                    precisa. Isso acontece por meio do sistema de referência e contrarreferência (RCR). Esse mecanismo
+                    busca garantir que os usuários sejam direcionados ao serviço mais adequado às suas necessidades e
+                    que
+                    o acompanhamento ocorra de forma coordenada entre os serviços de saúde (Brasil, 2017; Andrade;
+                    Francischetti, 2019).</p>
+
+                  <img src="../../../assets/module-4/unidade-2/Frame 2449.svg" alt="" class="w-100 mt-img">
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-14">
+          <div class="bg-terciary-100 colored">
+            <div class="container">
+              <div class="row">
+                <div class="col">
+                  <p>A <b>referência</b> deve acontecer quando uma pessoa precisa de atendimento especializado que não
+                    pode ser resolvido na APS e, por isso, é encaminhada para um serviço de maior complexidade, como
+                    ambulatórios de especialidades ou hospitais. Esse processo deve seguir protocolos clínicos
+                    padronizados para o encaminhamento adequado, o que diminui as chances de haver uma sobrecarga nos
+                    serviços especializados e auxilia na priorização de casos mais urgentes (Brasil, 2017; Oliveira et
+                    al., 2021).</p>
+                  <p>O retorno da pessoa à Atenção Primária à Saúde após atendimento especializado caracteriza a contrarreferência. Esse fluxo assegura a continuidade do cuidado, permitindo que a equipe da APS acompanhe a evolução do usuário, dê seguimento às recomendações dos especialistas e evite encaminhamentos desnecessários. Dessa forma, a contrarreferência fortalece o papel da APS como coordenadora do cuidado e garante o acompanhamento após o atendimento especializado (Brasil, 2017; Oliveira et al., 2021).</p>
+
+                  <div class="col-12 text-center"><img src="../../../assets/module-4/unidade-2/Group 1674.svg" alt=""
+                      class="w-70 mt-img"></div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-15">
+
+          <div class="container">
+            <p>Apesar de sua importância, o sistema de referência e contrarreferência ainda enfrenta desafios em muitos estados e municípios. A fragmentação do cuidado, decorrente da comunicação insuficiente entre os serviços, compromete a continuidade do acompanhamento na APS. Soma-se a isso a ausência de sistemas informatizados integrados, que dificulta o compartilhamento de informações, e a baixa resolutividade da APS, que pode aumentar os encaminhamentos para a atenção especializada, sobrecarregando os serviços e ampliando o tempo de espera (Oliveira et al., 2021; Andrade; Francischetti, 2019).</p>
+            <p>Entre as estratégias para fortalecer esse processo destacam-se a implantação de prontuários eletrônicos integrados e a qualificação da comunicação entre os pontos da Rede de Atenção à Saúde. Um exemplo é o Sigrah (Solução Integrada de Gestão Hospitalar, Ambulatorial e Regulação), implantado em Belo Horizonte, que reúne o prontuário único do cidadão e integra informações entre os diferentes serviços da rede assistencial.</p>
+            <div class="row">
+              <div class="col">
+
+                <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-300 mt-img">
+
+
+                  <p>Assim, em qualquer ponto de atenção da rede de saúde, o histórico do usuário pode ser acessado.
+                    Além disso, a plataforma para regulação e marcação de consultas especializadas permite que o
+                    paciente acesse a agenda de atendimentos já regulados disponíveis e mais próximos do seu endereço
+                    cadastrado.</p>
+
+                </div>
+              </div>
+              <div class="col">
+                <img src="../../../assets/module-4/unidade-2/Group 1666.svg" alt="" class="w-100 ">
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-16">
+          <div class="container">
+            <div class="row">
+              <div class="col">
+                <div class="rounded-4 p-4 pb-5 bg-terciary-100 border border-terciary-300 mt-img">
+                  <p>A adoção de fluxos bem definidos e protocolos clínicos também contribui para otimizar a comunicação
+                    entre os serviços. O fortalecimento do papel da APS na coordenação do cuidado, por meio da
+                    qualificação contínua dos profissionais, da garantia do quadro de profissionais com carga horária
+                    compatível à demanda do território e da incorporação de novas tecnologias, é fundamental para
+                    aliviar a demanda sobre a atenção especializada.</p>
+                  <p> <b>A articulação entre as equipes, por meio de momentos de apoio matricial — principalmente em
+                      municípios que tenham equipe multiprofissional (eMulti) — auxilia na busca por um atendimento mais
+                      qualificado e integrado. </b></p>
+                  <p> Garantir espaços de matriciamento, de preferência incorporados às agendas dos profissionais,
+                    permite que o apoio matricial das equipes se mantenha como processo de trabalho na APS. Além disso,
+                    uma gestão eficiente das filas de espera é uma estratégia importante para garantir um fluxo
+                    organizado e equitativo no acesso aos serviços, promovendo um atendimento mais ágil e justo
+                    (Oliveira et al., 2021).</p>
+
+                </div>
+
+                <a class="modal-link know-more" href="#modal-p16-know-more" type="button" data-bs-toggle="modal"
+                  data-bs-target="#modal-p16-know-more" style="position: relative; z-index: 2; margin-top: -3rem;"></a>
+                <div class="modal modal-lg fade" id="modal-p16-know-more" tabindex="-1" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p>O <b>
+                            Programa Nacional de Redução das Filas de Cirurgias Eletivas, Exames Complementares e
+                            Consultas Especializadas (PNRF)
+                          </b>, criado pela Portaria GM/MS nº 90/2023, <b>
+                            visa ampliar o acesso
+                            às cirurgias eletivas no Brasil
+                          </b>. Inicialmente, em 2023, teve duração de um ano e orçamento de
+                          R$ 600 milhões, com recursos distribuídos conforme a população e as filas existentes, baseados
+                          nos Planos Estaduais de Redução de Filas. Dado o sucesso, teve uma ampliação de recursos e a
+                          continuidade do programa foi garantida em 2024, com investimento de R$ 1,2 bilhão, também
+                          condicionado à elaboração de novos planos estaduais.</p>
+                        <p>A partir de 2025, o PNRF está <b>incorporado ao PMAE</b>, dentro do componente de cirurgias,
+                          conforme estabelecido pela Portaria GM/MS nº 5.820/2024. Estados deverão elaborar planos via o
+                          Sistema de Apoio à Implementação de Políticas em Saúde (SAIPS), com financiamento e
+                          monitoramento feitos pelo Ministério da Saúde e pela Comissão Intergestores Tripartite (CIT).
+                        </p>
+                        <p>Os objetivos centrais do PNRF incluem: ampliar e organizar o acesso às cirurgias eletivas,
+                          qualificar a gestão das filas, melhorar a governança da Rede de Atenção à Saúde, avaliar e
+                          monitorar os serviços e implementar novo modelo de custeio para atenção especializada.</p>
+
+                        <p>Link: <a href="https://www.gov.br/saude/pt-br/composicao/saes/drac/pnrf" target="_blank"
+                            style="color: black;">https://www.gov.br/saude/pt-br/composicao/saes/drac/pnrf</a></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="carousel-item page-17">
+          <div class="container">
+            <img src="../../../assets/module-4/unidade-2/img-5.svg" class="w-100" alt="">
+          </div>
+        </div>
+        <div class="carousel-item page-18">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <p>Considerando que a gestão do SUS é descentralizada, cabe aos estados e municípios organizar o fluxo de cuidado e definir os critérios de elegibilidade de indivíduos e famílias, com base no diagnóstico do território e nas necessidades locais de atenção nutricional. Essa organização pode incluir a definição de fluxos assistenciais, critérios de acesso e protocolos de cuidado. Na ausência de atos normativos infralegais do Ministério da Saúde que orientem essa organização, estados e municípios podem elaborar normas próprias, desde que observem os princípios da efetividade e da economicidade na oferta das ações e serviços de saúde.</p>
+              </div>
+              <div class="col-8 mt-p">
+                <p>Embora existam diretrizes que orientem esse processo, persistem lacunas nas normas nacionais relacionadas ao fornecimento de diversos insumos e produtos. Como muitos deles não possuem financiamento específico no SUS, sua oferta depende da organização e da capacidade de implementação dos estados e municípios, podendo gerar diferenças regionais no acesso e, em algumas situações, contribuir para a judicialização da saúde (Silva; Delduque, 2019).</p>
+              </div>
+              <div class="col-3 mt-img">
+                <img src="../../../assets/module-4/unidade-2/img-6.svg" alt="" class="w-100 d-block mx-auto">
+              </div>
+              <div class="col-12 mt-img">
+                <div class="w-fit d-flex align-items-center mx-auto">
+                  <a class="modal-link important" href="#modal-p18-important" type="button" data-bs-toggle="modal"
+                    data-bs-target="#modal-p18-important"></a>
+                  <div class="modal modal-lg fade" id="modal-p18-important" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                      <div class="modal-content bg-terciary-100 px-4">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        <div class="modal-body">
+                          <p><b>O que é judicialização da saúde? </b></p>
+                          <p>Ela ocorre quando pacientes recorrem ao sistema judiciário para obter determinados
+                            medicamentos, insumos e tecnologias não incluídas na lista padronizada do SUS. Esse fenômeno
+                            tem crescido de forma expressiva nos últimos anos, impactando diretamente a gestão dos
+                            recursos públicos e criando desigualdades no acesso. As decisões judiciais podem obrigar o
+                            fornecimento de insumos não previstos nas políticas de saúde, comprometendo o planejamento
+                            orçamentário e podendo desestruturar programas públicos existentes (Silva; Delduque, 2019).
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-19">
+          <div class="bg-terciary-200">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-7">
+                  <p>Atualmente, o SUS só disponibiliza fórmulas nutricionais quando constantes ou previstas nos
+                    Protocolos Clínicos de Diretrizes Terapêuticas (PCDT). A Portaria GM/MS nº 6.324, de 26 de dezembro
+                    de
+                    2024, apresenta uma lista atualizada do elenco de medicamentos e insumos disponíveis no SUS (Relação
+                    Nacional de Medicamentos Essenciais – RENAME 2024) e define a responsabilidade pela compra e
+                    distribuição desses fármacos entre estados, municípios e a União. No que tange à alimentação, nessa
+                    lista constam apenas as fórmulas para pessoas com Fenilcetonúria e fórmulas lácteas para crianças de
+                    mães convivendo com HIV.</p>
+                </div>
+                <div class="col-5 d-flex align-items-center">
+                  <a class="modal-link know-more" href="#modal-p19-know-more" type="button" data-bs-toggle="modal"
+                    data-bs-target="#modal-p19-know-more" style="max-width: 100%;"></a>
+                  <div class="modal modal-lg fade" id="modal-p19-know-more" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                      <div class="modal-content bg-terciary-100 px-4">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        <div class="modal-body">
+                          <p style="text-align: center;"><b>RENAME em Tempo Real</b></p>
+                          <div class="container">
+                            <div class="row">
+                              <div class="col-8 mt-img">
+                                <p>A Rename é um importante instrumento orientador sobre o uso de medicamentos e insumos no SUS. Atualizada a cada dois anos, a RENAME 2024 tem a disponibilização da "Rename em Tempo Real", uma ferramenta digital que permite consultar informações atualizadas sobre medicamentos e insumos de forma ágil e prática. Com filtros por nome, tipo de financiamento, forma farmacêutica e outras categorias, o painel eletrônico garante rapidez no acesso às informações e acompanha mudanças na lista em tempo real. Isso garante transparência no acesso e fortalece o uso racional de medicamentos.</p>
+                              </div>
+                              <div class="col-4 mt-img text-center">
+                                <img src="../../../assets/module-4/unidade-2/medicamentos.svg" alt="" class="w-90">
+
+                              </div>
+                              <div class="col-12 mt-p">
+                                <p>Consulte a RENAME 2024: <br>
+                                  <a href="https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_medicamentos_2024.pdf"
+                                    target="_blank"
+                                    style="color: black; word-break: break-all;">https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_medicamentos_2024.pdf</a>
+                                </p>
+                              </div>
+                            </div>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <p>Até o momento, não há financiamento do Ministério da Saúde para fórmulas nutricionais. Há prerrogativa legal para que se organize localmente a dispensação de medicamentos e produtos de interesse para a saúde, o que inclui o financiamento e o fornecimento de fórmulas nutricionais, que não estejam ainda estabelecidos em protocolo clínico ou diretriz terapêutica nacional, conforme Art. 19-P da Lei Nº 12.401 de 28 de abril de 2011, que estabelece:    </p>
+                <p>Na falta de protocolo clínico ou de diretriz terapêutica, a dispensação será realizada:   </p>
+                <p>I - com base nas relações de medicamentos instituídas pelo gestor federal do SUS, observadas as competências estabelecidas nesta Lei, e a responsabilidade pelo fornecimento será pactuada na Comissão Intergestores Tripartite (CIT);   </p>
+                <p>II - no âmbito de cada Estado e do Distrito Federal, de forma suplementar, com base nas relações de medicamentos instituídas pelos gestores estaduais do SUS, e a responsabilidade pelo fornecimento será pactuada na Comissão Intergestores Bipartite (CIB);   </p>
+                <p>III - no âmbito de cada Município, de forma suplementar, com base nas relações de medicamentos instituídas pelos gestores municipais do SUS, e a responsabilidade pelo fornecimento será pactuada no Conselho Municipal de Saúde.”  </p>
+                <p>Nesse sentido, as Secretarias Estaduais e Municipais de Saúde têm autonomia para construção de protocolos e financiamentos locais que atendam a esta demanda. Conforme Silva e Delduque (2019), os principais fatores considerados no acesso aos insumos nutricionais pelo SUS são:</p>
+
+                <div class="mx-auto w-80">
+                  <div id="accordion-p19" class="mt-img">
+                    <div class="expandable-title">
+                      <a href="#p19-item-1" data-bs-toggle="collapse" data-bs-parent="#accordion-p19" role="button">
+                        Os principais fatores considerados incluem (Silva; Delduque, 2019): <img class="spin"
+                          src="../../../assets/icons/arrow.svg" alt="">
+                      </a>
+                    </div>
+                    <div class="collapse" id="p19-item-1" data-bs-parent="#accordion-p19">
+                      <div class="expandable-body" style="background-color: #CBFCEE;">
+                        <ul>
+                          <li><b>Diagnóstico médico:</b> prescrição baseada na avaliação nutricional do indivíduo, que
+                            identifica a necessidade clínica do paciente.</li>
+                          <li><b>População prioritária:</b> crianças, gestantes, lactantes e pacientes com doenças
+                            crônicas.</li>
+                          <li><b>Disponibilidade de insumos:</b> distribuídos conforme o estoque da rede pública.</li>
+                          <li><b>Monitoramento e acompanhamento:</b> avaliação periódica para ajuste de doses e manutenção
+                            do tratamento.</li>
+                        </ul>
+                      </div>
+                    </div>
+  
+                  </div>
+                </div>
+              </div>
+              <div class="col mt-img d-flex align-items-center">
+                <p>O planejamento da oferta de insumos nutricionais deve considerar a demanda dos protocolos assistenciais e a capacidade da rede de saúde, contemplando suplementos, fórmulas alimentares, materiais de apoio e equipamentos necessários ao cuidado. Esse planejamento contribui para o uso mais equitativo dos recursos e pode reduzir a necessidade de judicialização do acesso (Brasil, 2013).</p>
+              </div>
+              <div class="col-4 mt-img">
+                <img src="../../../assets/module-4/unidade-2/frascos.svg" alt="" class="w-100 ">
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="carousel-item page-20">
+          <div class="container">
+            <p>Para exemplificar o contexto, podemos usar a seguinte demonstração: imagine que após o tratamento de uma pessoa com obesidade que fez cirurgia bariátrica, é esperado que ela precise acessar doses de suplementação de vitamina B12. Considerando o protocolo de saúde existente, não há necessidade de judicializar a demanda, mas de planejar conforme a disponibilidade dos serviços. </p>
+            <div class="bg-primary-50 rounded-4 p-4 border border-terciary-500 mt-img">
+              <p>Diversos estados e municípios no país possuem seus próprios protocolos e fluxos de assistência para acesso à formulas alimentares. Conheça a experiência do Distrito Federal e de Belo Horizonte:</p>
+              <p><strong class="text-terciary-500">Distrito Federal:</strong><br><a target="_blank" class="text-black" href="https://www.saude.df.gov.br/alimentacao-e-nutricao">https://www.saude.df.gov.br/alimentacao-e-nutricao</a></p>
+              <p><strong class="text-terciary-500">Belo Horizonte:</strong><br><a target="_blank" class="text-black" href="https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/saude/2026/20-01-26-smsa-prot-form-alim.pdf">https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/saude/2026/20-01-26-smsa-prot-form-alim.pdf</a></p>
+            </div>
+            <div class="row">
+              <div class="col-12 mt-img">
+                <div class="w-fit d-flex align-items-center mx-auto">
+                  <a class="modal-link important" href="#modal-p20-important" type="button" data-bs-toggle="modal"
+                    data-bs-target="#modal-p20-important"></a>
+                  <div class="modal modal-lg fade" id="modal-p20-important" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                      <div class="modal-content bg-terciary-100 px-4">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        <div class="modal-body">
+                          <div class="container">
+                            <div class="row">
+                              <div class="col-12">
+                                <p>A Terapia Nutricional (TN), conforme a Política Nacional de Alimentação e Nutrição, é
+                                  reconhecida como componente fundamental do cuidado integral no SUS, devendo ser
+                                  integrada às
+                                  demais políticas de saúde, como a atenção básica, hospitalar e vigilância alimentar.
+                                </p>
+                                <p>Seu acesso deve ser universal e equitativo, incluindo suporte especializado com
+                                  nutrição
+                                  enteral ou parenteral, conforme protocolos clínicos. A abordagem deve ser
+                                  multiprofissional,
+                                  priorizando situações clínicas específicas, como desnutrição e doenças crônicas.</p>
+                                <p>Também se destaca a importância da educação em saúde para o autocuidado,
+                                  especialmente em
+                                  contextos domiciliares, e do monitoramento contínuo para garantir a eficácia das
+                                  intervenções.O Ministério da Saúde oferece materiais de apoio para a organização da TN
+                                  em
+                                  nível domiciliar, como o:</p>
+                              </div>
+
+
+                              <div class="col-9 mt-p">
+                                <p>Caderno de Atenção Domiciliar - Volume 3 - Cuidados em Terapia Nutricional:
+                                  <a href="http://189.28.128.100/dab/docs/portaldab/publicacoes/caderno_atencao_domiciliar_vol3.pdf"
+                                    target="_blank"
+                                    style="color: black;word-break: break-all;">http://189.28.128.100/dab/docs/portaldab/publicacoes/caderno_atencao_domiciliar_vol3.pdf</a>
+                                </p>
+                              </div>
+                              <div class="col-3 text-center">
+                                <img src="../../../assets/module-4/unidade-2/caderno1.svg" alt="" class="w-70">
+
+                              </div>
+                              <div class="col-9 mt-p">
+                                <p>Informativo técnico sobre a terapia nutricional enteral domiciliar, com foco na
+                                  dieta:
+                                  <a href="https://bvsms.saude.gov.br/bvs/publicacoes/informativo_terapia_nutricional_enteral_domiciliar_dieta.pdf"
+                                    target="_blank"
+                                    style="color: black;word-break: break-all;">https://bvsms.saude.gov.br/bvs/publicacoes/informativo_terapia_nutricional_enteral_domiciliar_dieta.pdf</a>
+                                </p>
+                              </div>
+                              <div class="col-3 text-center mt-p">
+                                <img src="../../../assets/module-4/unidade-2/caderno2.svg" alt="" class="w-70">
+
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-21">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <h2>2.3 Implantação de linhas de cuidado </h2>
+                <p>As linhas de cuidado organizam o fluxo assistencial de forma integrada na RAS, considerando as
+                  necessidades das pessoas ao longo do tempo e em todos os níveis de atenção (Brasil, 2013; Brasil,
+                  2017). Sua construção visa assegurar o atendimento contínuo, integral, resolutivo e de qualidade,
+                  baseado em protocolos clínicos, diretrizes terapêuticas e na coordenação do cuidado pela Atenção
+                  Primária à Saúde (Brasil, 2022a).</p>
+                <p>Essas linhas delimitam percursos assistenciais que integram ações de promoção da saúde, prevenção de
+                  agravos, diagnóstico, tratamento, reabilitação e cuidados paliativos, a partir da identificação de
+                  condições prioritárias de saúde no território (Brasil, 2022b). A organização de fluxos articulados
+                  entre diferentes pontos da rede é fundamental para assegurar o cuidado longitudinal, a redução de
+                  iniquidades e o fortalecimento da integralidade (Venâncio et al., 2016).</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="bg-terciary-100">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-12">
+                  <p>A implantação de uma Linha de Cuidado parte do diagnóstico situacional e epidemiológico local,
+                    identificando problemas de saúde que impactam significativamente a população. A partir dessa
+                    análise, constrói-se um itinerário assistencial capaz de orientar os profissionais de saúde em
+                    relação às melhores práticas, estabelecendo:</p>
+                </div>
+                <div class="col-6 mt-img">
+                  <img src="../../../assets/module-4/unidade-2/Frame 2064.svg" alt="" class="w-110">
+
+                </div>
+                <div class="col-6">
+                  <div class="w-fit d-flex align-items-center mx-auto">
+                    <a class="modal-link important" href="#modal-p21-important" type="button" data-bs-toggle="modal"
+                      data-bs-target="#modal-p21-important"></a>
+                    <div class="modal modal-lg fade" id="modal-p21-important" tabindex="-1" aria-hidden="true">
+                      <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content bg-terciary-100 px-4">
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                          <div class="modal-body">
+                            <p>Além de favorecer a integralidade e a equidade no atendimento, as Linhas de Cuidado
+                              possibilitam a organização da rede de serviços, otimizam recursos e fortalecem a
+                              coordenação do cuidado (Brasil, 2017).</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-6 text-center">
+                <img src="../../../assets/module-4/unidade-2/pc.svg" alt="" class="w-90">
+
+              </div>
+              <div class="col-6">
+                <p>Para apoiar gestores e trabalhadores na implantação dessas estratégias, o Ministério da Saúde, por
+                  meio do Instituto de Avaliação de Tecnologias em Saúde (IATS), desenvolveu a Plataforma Linhas de
+                  Cuidado, que reúne orientações, materiais técnicos e fluxogramas para subsidiar a construção de linhas
+                  adequadas a diferentes contextos municipais e estaduais (Brasil, 2025a).</p>
+              </div>
+              <div class="col-12">
+                <a class="modal-link know-more" href="#modal-p21-know-more" type="button" data-bs-toggle="modal"
+                  data-bs-target="#modal-p21-know-more"></a>
+                <div class="modal modal-lg fade" id="modal-p21-know-more" tabindex="-1" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p>A Plataforma Linhas de Cuidado oferece materiais de apoio para a organização de serviços. 
+                        </p>
+                        <p>Link: <a href="https://linhasdecuidado.saude.gov.br/portal/" target="_blank"
+                            style="color: black;">https://linhasdecuidado.saude.gov.br/portal/</a> </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="carousel-item page-22">
+
+          <div class="container">
+            <div class="row">
+              <div cllass="col-12">
+                <p>Assim, ao implantar Linhas de Cuidado, o SUS potencializa a construção de uma atenção mais centrada
+                  nas necessidades dos usuários, garantindo melhor continuidade e integralidade do cuidado ao longo da
+                  vida (Brasil, 2022b).</p>
+                <p>A seguir, apresenta-se, como exemplo, o processo completo de macroatividades da Linha de Cuidado do Adulto com Obesidade no SUS (Brasil, 2020):</p>
+                <img src="../../../assets/module-4/unidade-2/Group 1675.svg" alt="" class="w-100 mt-img">
+
+                <div class="rounded-4 p-4 pb-5 bg-terciary-100 border border-terciary-300 mt-img">
+                  <p> A Atenção Primária à Saúde é responsável por coordenar as Linhas de Cuidado, articulando os
+                    diferentes pontos da rede e garantindo continuidade assistencial, integralidade e uso racional dos
+                    recursos do sistema (Venâncio et al., 2016).</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+
+        </div>
+        <div class="carousel-item page-23">
+          <div class="bg-terciary-100 pb-5">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class=" col-6">
+                  <img src="../../../assets/module-4/unidade-2/Frame 2465.svg" alt="" class="w-100 ">
+                </div>
+                <div class="col-6">
+                  <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-300 mt-img">
+                    <p>A coordenação e a continuidade do cuidado são essenciais para populações mais vulneráveis, como
+                      idosos e pessoas com doenças crônicas, que demandam acompanhamento longitudinal e intervenções
+                      integradas (Venâncio et al., 2016; Mendes, 2011; Andrade et al., 2019).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container pt-0">
+            <div class="row">
+              <div class="col-12">
+                <div class="w-fit d-flex align-items-center mx-auto"
+                  style="position: relative; z-index: 2; margin-top: -2rem;">
+                  <a class="modal-link important" href="#modal-p23-important" type="button" data-bs-toggle="modal"
+                    data-bs-target="#modal-p23-important"></a>
+                </div>
+                <div class="modal modal-lg fade" id="modal-p23-important" tabindex="-1" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p>A integração de diversos setores e políticas públicas, como as áreas de assistência social
+                          e educação, também se apresenta como elemento essencial para garantir que as condições de
+                          vida e os determinantes sociais da saúde sejam contemplados no processo de cuidado,
+                          potencializando os resultados em saúde e fortalecendo a equidade (Venâncio et al., 2016;
+                          Mendes, 2011; Andrade et al., 2019). </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 mt-p">
+                <p><b>Um exemplo importante de linha implantada no âmbito do SUS é a linha de cuidado para pessoas com
+                    sobrepeso e obesidade. </b></p>
+              </div>
+              <div class="col-12">
+                <!-- SVG dinâmico: trocar class para "svg w-100 mt-img" e preencher o src quando o arquivo estiver pronto -->
+                <div class="svg w-100 mt-img" src="../../../assets/module-4/unidade-2/Group 1670.svg">
+
+                </div>
+              </div>
+              <div class="col-12 mt-img mt-p">
+                <div id="accordion-p23">
+                  <div class="expandable-title ">
+                    <a href="#p23-item-1" data-bs-toggle="collapse" data-bs-parent="#accordion-p23" role="button">
+                      Princípios estruturantes da linha: <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                    </a>
+                  </div>
+                  <div class="collapse" id="p23-item-1" data-bs-parent="#accordion-p23">
+                    <div class="expandable-body">
+                      <p>
+                      <ul>
+                        <li>Integralidade;</li>
+                        <li>Coordenação do cuidado;</li>
+                        <li>Acolhimento não estigmatizante;</li>
+                        <li>Promoção da alimentação adequada e saudável;</li>
+                        <li>Incentivo à atividade física;</li>
+                        <li>Intervenções clínicas específicas, quando necessárias;</li>
+                        <li>Foco na autonomia do usuário e fortalecimento da rede de apoio (Brasil, 2022b).</li>
+                      </ul>
+                      </p>
+                    </div>
+                  </div>
+
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-24">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <h2>2.3.1 Importância do cuidado longitudinal e articulação entre os pontos da rede de atenção.</h2>
+                <p>Como mostrado na Unidade 1, a longitudinalidade é um atributo essencial da Atenção Primária à Saúde e
+                  refere-se ao acompanhamento contínuo dos usuários ao longo do tempo, fortalecendo o vínculo entre
+                  pacientes e profissionais de saúde (Baricati, 2016; Kessler et al., 2019; Santos et al., 2018; Cunha,
+                  2009; Cunha; Giovanella, 2011). É importante entender que ela se diferencia da continuidade do
+                  cuidado, que se refere à sequência lógica de atendimentos nos diversos níveis da Rede de Atenção à
+                  Saúde, independentemente do profissional envolvido.</p>
+              </div>
+              <div class="col-12 mt-img text-center">
+                <img src="../../../assets/module-4/unidade-2/Frame 2496.svg" alt="" class="w-100 ">
+              </div>
+              <div class="col-12 mt-img">
+                <p>Para garantir a integralidade e a continuidade do cuidado, é fundamental dispor de uma fonte regular
+                  de atenção, fortalecer o vínculo entre usuários e equipe, e utilizar registros clínicos atualizados,
+                  permitindo a circulação segura de informações (Kessler et al., 2019; Santos et al., 2018).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item page-25">
+          <div class="bg-terciary-200">
+            <div class="container" style="max-width: 1200px;">
+              <div class="row align-items-center">
+                <div class="col-6">
+                  <p>A articulação entre os pontos da rede deve ser sustentada por fluxos organizados de referência e
+                    contrarreferência, protocolos assistenciais padronizados e ações de educação permanente, evitando a
+                    fragmentação do cuidado (Cunha, 2009). O uso de tecnologias, como prontuários eletrônicos
+                    integrados, também contribui para fortalecer essa articulação (Santos et al., 2018; Cunha, 2009).
+                  </p>
+                </div>
+                <div class="col-6">
+                  <div class="w-fit d-flex align-items-center mx-auto">
+                    <a class="modal-link important" href="#modal-p25-important" type="button" data-bs-toggle="modal"
+                      data-bs-target="#modal-p25-important"></a>
+                    <div class="modal modal-lg fade" id="modal-p25-important" tabindex="-1" aria-hidden="true">
+                      <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content bg-terciary-100 px-4">
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                          <div class="modal-body">
+                            <p>A integração entre longitudinalidade e articulação da rede contribui para a melhoria da
+                              qualidade da atenção, otimização dos recursos e melhores desfechos em saúde, especialmente
+                              para pessoas com condições crônicas e em situação de vulnerabilidade (Baricati, 2016;
+                              Cunha, 2009).</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <img src="../../../assets/module-4/unidade-2/Frame 2504.svg" alt="" class="w-100 ">
+                <p class="mt-img">Conheça a experiência de alguns estados do Brasil que possuem a Linha de Cuidado de Sobrepeso e Obesidade estruturada:</p>
+                <p class="text-start"><strong class="text-terciary-500">Rio Grande do Norte:</strong> <a target="_blank" href="http://saude.rn.gov.br/Conteudo.asp?TRAN=ITEM&TARG=339239&ACT=&PAGE=0&PARM=&LBL=ACERVO+DE+MAT%C9RIAS" class="text-black">http://saude.rn.gov.br/Conteudo.asp?TRAN=ITEM&TARG=339239&ACT=&PAGE=0&PARM=&LBL=ACERVO+DE+MAT%C9RIAS</a></p>
+                <p class="text-start"><strong class="text-terciary-500">Espírito Santo:</strong> <a target="_blank" href="https://saude.es.gov.br/Media/Profissionais%20de%20Sa%C3%BAde%20e%20Gestores/Linha_de_Cuidado_do_Sobrepeso_e_Obesidade_no_Adulto_ES_2023.pdf" class="text-black">https://saude.es.gov.br/Media/Profissionais%20de%20Sa%C3%BAde%20e%20Gestores/Linha_de_Cuidado_do_Sobrepeso_e_Obesidade_no_Adulto_ES_2023.pdf</a></p>
+                <p class="text-start"><strong class="text-terciary-500">Rio de Janeiro:</strong> <a target="_blank" href="https://www.rj.gov.br/saude/sites/default/files/arquivo_pagina_basica/Linha-de-Cuidado-de-Sobrepeso-e-Obesidade-18-12-24.pdf" class="text-black">https://www.rj.gov.br/saude/sites/default/files/arquivo_pagina_basica/Linha-de-Cuidado-de-Sobrepeso-e-Obesidade-18-12-24.pdf</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item page-26">
+          <div class="bg-terciary-100">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-12">
+                  <h2>2.4 Estruturação de Protocolos Clínicos e Diretrizes Terapêuticas (PCDT)</h2>
+                </div>
+                <div class="col-6 mt-img">
+                  <p>Os Protocolos Clínicos e Diretrizes Terapêuticas (PCDT) são documentos essenciais para a
+                    organização da assistência no Sistema Único de Saúde, estabelecendo critérios padronizados para
+                    diagnóstico, tratamento e acompanhamento de diversas doenças e condições de saúde (Brasil, 2025;
+                    Brasil, 2025; CONITEC, 2016).</p>
+                </div>
+                <div class="col-6 d-flex align-items-center">
+                  <a class="modal-link know-more" href="#modal-p26-know-more" type="button" data-bs-toggle="modal"
+                    data-bs-target="#modal-p26-know-more" style="max-width: 100%;"></a>
+                  <div class="modal modal-lg fade" id="modal-p26-know-more" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                      <div class="modal-content bg-terciary-100 px-4">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        <div class="modal-body">
+                          <p>Acesse o link para conhecer todos os PCDTs existentes hoje.
+                            Link:
+                            <a target="_blank" style="color: black;"
+                              href="https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/protocolos-clinicos-e-diretrizes-terapeuticas">https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/protocolos-clinicos-e-diretrizes-terapeuticas</a>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-6">
+                <div class="w-fit d-flex align-items-center mx-auto">
+                  <a class="modal-link important" href="#modal-p26-important" type="button" data-bs-toggle="modal"
+                    data-bs-target="#modal-p26-important"></a>
+                  <div class="modal modal-lg fade" id="modal-p26-important" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                      <div class="modal-content bg-terciary-100 px-4">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        <div class="modal-body">
+                          <p>Os PCDTs definem parâmetros técnicos a serem adotados no SUS para o diagnóstico e
+                            tratamento de doenças e agravos à saúde. Esses documentos orientam a seleção de medicamentos
+                            e tecnologias apropriadas, as posologias indicadas, as formas de monitoramento clínico e os
+                            critérios para avaliar os resultados do tratamento. Sua elaboração deve se apoiar em
+                            evidências científicas robustas, assegurando que as recomendações sejam eficazes, seguras,
+                            efetivas e custo-efetivas no contexto do sistema público de saúde (Brasil, 2025).</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <p>Esses protocolos garantem que as pessoas recebam cuidados baseados em evidências científicas,
+                  considerando a eficácia, segurança, efetividade e a custo-efetividade das intervenções recomendadas.
+                  Dessa forma, os PCDTs não apenas auxiliam médicos e profissionais de saúde na tomada de decisão, mas
+                  também proporcionam suporte aos gestores do SUS, assegurando um atendimento mais equitativo e
+                  racionalizado (Brasil, 2025; CONITEC, 2016).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item page-27" style="margin-bottom: -100px !important;">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 ">
+                <img src="../../../assets/module-4/unidade-2/Frame 2501.svg" alt="" class="w-100 ">
+              </div>
+              <div class="col-12" style="margin-top: -2rem; position: relative; z-index: 2;">
+                <a class="modal-link know-more" href="#modal-p27-know-more" type="button" data-bs-toggle="modal"
+                  data-bs-target="#modal-p27-know-more"></a>
+              </div>
+              <div class="modal modal-lg fade" id="modal-p27-know-more" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content bg-terciary-100 px-4">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <div class="modal-body">
+                      <p>Assista ao vídeo para saber mais sobre a CONITEC.
+                        Link: <a href="https://www.youtube.com/watch?v=orcW1TmhSD4" target="_blank"
+                          style="color: black;">https://www.youtube.com/watch?v=orcW1TmhSD4</a></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 text-center">
+                <p></p>
+              </div>
+              <div class="col-4 mt-img">
+                <div class="flip-card" style="aspect-ratio: 1;" id="p27-flip-1"
+                  onclick="this.classList.toggle('spin');">
+                  <div class="inner">
+                    <div class="front"><img src="../../../assets/module-4/unidade-2/flip-1-front.svg" alt=""
+                        class="w-100"></div>
+                    <div class="back"><img src="../../../assets/module-4/unidade-2/flip-1-back.svg" alt=""
+                        class="w-100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-4 mt-img">
+                <div class="flip-card" style="aspect-ratio: 1;" id="p27-flip-2"
+                  onclick="this.classList.toggle('spin');">
+                  <div class="inner">
+                    <div class="front"><img src="../../../assets/module-4/unidade-2/flip-2-front.svg" alt=""
+                        class="w-100"></div>
+                    <div class="back"><img src="../../../assets/module-4/unidade-2/flip-2-back.svg" alt=""
+                        class="w-100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-4 mt-img">
+                <div class="flip-card" style="aspect-ratio: 1;" id="p27-flip-3"
+                  onclick="this.classList.toggle('spin');">
+                  <div class="inner">
+                    <div class="front"><img src="../../../assets/module-4/unidade-2/flip-3-front.svg" alt=""
+                        class="w-100"></div>
+                    <div class="back"><img src="../../../assets/module-4/unidade-2/flip-3-back.svg" alt=""
+                        class="w-100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-4 " style="margin-top: -60px;">
+                <div class="flip-card" style="aspect-ratio: 1;" id="p27-flip-4"
+                  onclick="this.classList.toggle('spin');">
+                  <div class="inner">
+                    <div class="front"><img src="../../../assets/module-4/unidade-2/flip-4-front.svg" alt=""
+                        class="w-100"></div>
+                    <div class="back"><img src="../../../assets/module-4/unidade-2/flip-4-back.svg" alt=""
+                        class="w-100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-4 " style="margin-top: -60px;">
+                <div class="flip-card" style="aspect-ratio: 1;" id="p27-flip-5"
+                  onclick="this.classList.toggle('spin');">
+                  <div class="inner">
+                    <div class="front"><img src="../../../assets/module-4/unidade-2/flip-5-front.svg" alt=""
+                        class="w-100"></div>
+                    <div class="back"><img src="../../../assets/module-4/unidade-2/flip-5-back.svg" alt=""
+                        class="w-100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-4 " style="margin-top: -60px;">
+                <div class="flip-card" style="aspect-ratio: 1;" id="p27-flip-6"
+                  onclick="this.classList.toggle('spin');">
+                  <div class="inner">
+                    <div class="front"><img src="../../../assets/module-4/unidade-2/flip-6-front.svg" alt=""
+                        class="w-100"></div>
+                    <div class="back"><img src="../../../assets/module-4/unidade-2/flip-6-back.svg" alt=""
+                        class="w-100"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item page-28">
+          <div style="border-width: 10px !important;" class="bg-terciary-200 py-5">
+            <div class="container" style="max-width: 1100px;">
+              <div class="d-flex">
+                <div style="padding-right: 10rem !important;"
+                  class="w-80 bg-primary-50 border border-primary-700 p-4 rounded-4">
+                  <p>Você chegou ao final da Unidade 2, dedicada à integração da atenção nutricional na Rede de Atenção
+                    à Saúde (RAS). Nesta etapa, foram abordados os principais elementos que estruturam a organização da
+                    rede assistencial, incluindo o acesso a serviços, insumos e a implementação de protocolos clínicos e
+                    linhas de cuidado.</p>
+                  <p>A unidade destacou a importância da articulação entre os diferentes níveis de atenção, bem como dos
+                    fluxos de referência e contrarreferência, para garantir a continuidade e a longitudinalidade do
+                    cuidado. Esses aspectos são fundamentais para promover uma atenção integral, resolutiva e centrada
+                    nas necessidades dos usuários.</p>
+                  <p>Siga para a próxima unidade e continue sua trajetória de aprendizagem. Bom estudo!</p>
+                </div>
+                <img style="margin-left: -8rem;" src="../../../assets/module-1/unidade-1/checkboard.svg" alt=""
+                  class="img-fluid">
+              </div>
+              <div class="w-80 mt-4 bg-primary-50 border border-primary-700 p-4 rounded-4">
+                <div class="d-flex align-items-center justify-content-between gap-3">
+                  <p>Para concluir, responda às <strong class="text-terciary-700">questões avaliativas</strong> da
+                    Unidade 2 clicando no botão ao lado.</p>
+                  <a style="min-width: 300px;"
+                    class="text-center bg-terciary-500 text-white py-2 px-5 text-decoration-none rounded-4 fw-bold fs-5"
+                    href="https://unasus-quali.moodle.ufsc.br/mod/quiz/view.php?id=1915" target="_blank">Realizar a atividade</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container pt-5" style="max-width: 1200px;">
+            <div class="d-flex justify-content-between">
+              <a style="border: none;" type="button" data-bs-target="#main-carousel" data-bs-slide="prev"
+                class="d-block text-secondary-600 bg-primary-50 border-thick border-secondary-600 text-center rounded-4 px-3 py-2 fs-5 text-decoration-none fw-bolder">Voltar
+                para a tela anterior</a>
+              <a style="width: 33%;" href="./unidade-3.html"
+                class="d-block bg-secondary-600 text-white text-center rounded-4 px-3 py-2 fs-5 text-decoration-none fw-bolder">Ir
+                para a Unidade 3</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- <div class="carousel-item page-2">
+          <div style="border-width: 10px !important;" class="bg-primary-200 py-5 border-bottom border-primary-500">
+            <div class="container" style="max-width: 1100px;">
+              <div class="d-flex">
+                <div style="padding-right: 10rem !important;" class="w-80 bg-primary-50 border border-primary-700 p-4 rounded-4">
+
+                </div>
+                <img style="margin-left: -8rem;" src="../../../assets/module-1/unidade-1/checkboard.svg" alt="" class="img-fluid">
+              </div>
+              <div class="w-80 mt-4 bg-primary-50 border border-primary-700 p-4 rounded-4">
+                <div class="d-flex align-items-center justify-content-between gap-3">
+                  <p>Para concluir, responda às <strong class="text-terciary-700">questões avaliativas</strong> da Unidade 2 clicando no botão ao lado.</p>
+                  <a style="min-width: 300px;" class="text-center bg-terciary-500 text-white py-2 px-5 text-decoration-none rounded-4 fw-bold fs-5" href="" target="_blank">Realizar a atividade</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container pt-5" style="max-width: 1200px;">
+            <div class="d-flex justify-content-between">
+              <a style="border: none;" type="button" data-bs-target="#main-carousel" data-bs-slide="prev" class="d-block text-secondary-600 bg-primary-50 border-thick border-secondary-600 text-center rounded-4 px-3 py-2 fs-5 text-decoration-none fw-bolder">Voltar para a tela anterior</a>
+              <a style="width: 33%;" href="./unidade-3.html" class="d-block bg-secondary-600 text-white text-center rounded-4 px-3 py-2 fs-5 text-decoration-none fw-bolder">Ir para a Unidade 3</a>
+            </div>
+          </div>
+        </div> -->
+    </div>
+    </div>
+  </main>
+  <div class="modal modal-lg fade" id="modal-frame-2479" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-terciary-100 px-4">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="modal-body">
+          <p>Reconhecimento do risco e avaliação inicial na Atenção Primária à Saúde.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal modal-lg fade" id="modal-frame-2480" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-terciary-100 px-4">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="modal-body">
+          <p>Referência para outros níveis de atenção, garantindo continuidade do cuidado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal modal-lg fade" id="modal-frame-2481" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-terciary-100 px-4">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="modal-body">
+          <p>Ações educativas, orientações e estratégias de cuidado compartilhado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal modal-lg fade" id="modal-frame-2482" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-terciary-100 px-4">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="modal-body">
+          <p> Atuação integrada de diferentes profissionais, conforme necessidade do usuário.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../../js/load.js" type="text/javascript"></script>
+  <script>
+    $(document).ready(function () {
+      var svgFrames = [
+        { id: 'Frame 2430', fill: '#F9D650', modal: 'modal-frame-2430' },
+        { id: 'Frame 2431', fill: '#A0C6C0', modal: 'modal-frame-2431' },
+        { id: 'Frame 2432', fill: '#F5B47C', modal: 'modal-frame-2432' },
+      ];
+
+      ['2479', '2480', '2481', '2482'].forEach(function (n) {
+        $(document).on('click', '[id="Frame ' + n + '"]', function () {
+          bootstrap.Modal.getOrCreateInstance(document.getElementById('modal-frame-' + n)).show();
+        });
+      });
+
+      svgFrames.forEach(function (frame) {
+        var sel = '[id="' + frame.id + '"]';
+
+        $(document).on('mouseenter', sel, function () {
+          if (!$(this).data('clicked')) {
+            var $rect = $(this).find('rect:first');
+            if (!$(this).data('original-fill')) {
+              $(this).data('original-fill', $rect.attr('fill'));
+            }
+            $rect.attr('fill', frame.fill);
+          }
+        });
+
+        $(document).on('mouseleave', sel, function () {
+          if (!$(this).data('clicked')) {
+            $(this).find('rect:first').attr('fill', $(this).data('original-fill'));
+          }
+        });
+
+        $(document).on('click', sel, function () {
+          $(this).data('clicked', true);
+          $(this).find('rect:first').attr('fill', frame.fill);
+          bootstrap.Modal.getOrCreateInstance(document.getElementById(frame.modal)).show();
+        });
+      });
+
+      $('.fund-btn').on('click', function (e) {
+        e.preventDefault();
+        var $btn = $(this);
+        var idx = $btn.data('idx');
+        var $content = $('#fund-content');
+
+        if ($btn.hasClass('selected')) {
+          $btn.removeClass('selected');
+          $content.addClass('d-none');
+        } else {
+          $('.fund-btn').removeClass('selected');
+          $btn.addClass('selected');
+          $('#fund-content-img').attr('src', '../../../assets/module-4/unidade-2/fundamento-' + idx + '-content.svg');
+          $content.removeClass('d-none');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

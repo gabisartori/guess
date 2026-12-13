@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encerramento</title>
+  <link rel="stylesheet" href="../../css/custom.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/module-1/base.css">
+  <link rel="stylesheet" href="../../css/modules.css">
+  <link rel="stylesheet" href="../../css/menu.css">
+  <script src="../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../node_modules/jquery/dist/jquery.js"></script>
+  <script src="../../js/functions.js"></script>
+  <style>
+    .disabled {
+      background-color: #7fb2aa !important;
+    }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header>
+    <a class="d-flex flex-column justify-content-center text-white" href="../index.html">
+      <span class="t1">CURSO DE APERFEIÇOAMENTO</span>
+      <span class="t2">ORGANIZAÇÃO DA ATENÇÃO NUTRICIONAL NO SUS</span>
+    </a>
+    <img src="../../../assets/background/flor4.svg" alt="">
+    <span class="t3">ENCERRAMENTO</span>
+    <div class="dropdown">
+      <a class="d-flex align-items-center text-white" type="button" data-bs-toggle="dropdown"><span class="me-3">MÓDULO 4</span> <img src="../../../assets/icons/menu.svg" alt=""></a>
+      <div class="dropdown-menu">
+        <div class="module shadow-sm">
+          <h2>Módulo 4</h2>
+          <div>
+            <h3>Organização da Atenção Nutricional no SUS: Cuidados em rede</h3>
+          </div>
+          <div>
+            <p><a class="d-block" href="./apresentacao.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Apresentação do Módulo</a></p>
+            <p><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Conteúdo</p>
+            <p><a class="d-block" href="./unidade-1.html">Unidade 1</a></p>
+            <p><a class="d-block" href="./unidade-2.html">Unidade 2</a></p>
+            <p><a class="d-block" href="./unidade-3.html">Unidade 3</a></p>
+            <p><a href="https://unasus-quali.moodle.ufsc.br/pluginfile.php/2987258/mod_resource/content/3/M4_PDF_FINAL.pdf" target="_blank"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/>  Livro do Curso</a></p>
+            <p><a class="d-block" href="./avaliacao.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Questões Avaliativas</a></p>
+            <p><a class="d-block" href="https://unasus-cp.moodle.ufsc.br/mod/forum/view.php?id=9113" target="_blank"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Fórum</a></p>
+            <p><a class="d-block" href="./plano.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Plano de Ação</a></p>
+            <p><a class="d-block" href="../index.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Início do Curso</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main style="flex-grow: 1; overflow: hidden;">
+    <img src="../../../assets/module-4/encerramento.svg" alt="" class="w-100 bg-secondary-shadow-200 pb-5">
+    <div class="bg-secondary-50">
+      <div class="container py-5" style="max-width: 1200px; z-index: 1;">
+        <div class="d-flex justify-content-between">
+          <a href="./plano.html" style="min-width: 300px;" class="fw-bold d-block text-center py-2 rounded-4 text-secondary-600 bg-secondary-50 border-thick border-secondary-600">Voltar para a tela anterior</a>
+          <a href="../tomada.html" id="tomada" style="min-width: 300px;" class="fw-bold d-block text-center py-2 rounded-4 text-white bg-secondary-600 disabled">Ir para Tomada de Opinião</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    if (new Date() >= new Date("2026-07-13")) {
+      console.log("Hello")
+      $("#tomada").removeClass("disabled");
+    }
+</script>
+</body>
+</html>

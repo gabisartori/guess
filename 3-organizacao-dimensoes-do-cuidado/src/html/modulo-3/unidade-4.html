@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unidade 4</title>
+  <link rel="stylesheet" href="../../css/custom.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/modules.css">
+  <link rel="stylesheet" href="../../css/module-2/base.css">
+  <script src="../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../node_modules/jquery/dist/jquery.js"></script>
+  <script src="../../js/functions.js"></script>
+  <style>
+    #group-1 a {
+      transition: background-color 0.2s ease;
+    }
+    #group-1 a[aria-expanded=true] {
+      background-color: #0A977E !important;
+    }
+
+    ul.fancy li::marker{
+      content: url("../../../assets/icons/bullet2.svg");
+    }
+
+    ul.fancy li, ul.fancy-yellow li {
+      padding-left: 1rem;
+    }
+
+    ul.fancy-yellow li::marker{
+      content: url("../../../assets/icons/bullet2-yellow.svg");
+      height: 16px;
+    }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header>
+    <a class="d-flex flex-column justify-content-center text-white" href="../index.html">
+      <span class="t1">CURSO DE APERFEIÇOAMENTO</span>
+      <span class="t2">ORGANIZAÇÃO DA ATENÇÃO NUTRICIONAL NO SUS</span>
+    </a>
+    <img src="../../../assets/background/flor4.svg" alt="">
+    <div class="dropdown">
+      <a class="d-flex align-items-center text-white" type="button" data-bs-toggle="dropdown"><span class="me-3">MÓDULO 3</span> <img src="../../../assets/icons/menu.svg" alt=""></a>
+      <div class="dropdown-menu">
+        <div class="module shadow-sm">
+          <h2>Módulo 3</h2>
+          <div>
+            <h3>Organização da Atenção Nutricional no SUS: Dimensões do cuidado</h3>
+          </div>
+          <div>
+            <p><a class="d-block" href="./apresentacao.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Apresentação do Módulo</a></p>
+            <p><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Conteúdo</p>
+            <p><a class="d-block" href="./unidade-1.html">Unidade 1</a></p>
+            <p><a class="d-block" href="./unidade-2.html">Unidade 2</a></p>
+            <p><a class="d-block" href="./unidade-3.html">Unidade 3</a></p>
+            <p class="ms-3 text-terciary-500 fw-bold">Unidade 4</p>
+            <p><a href="https://unasus-cp.moodle.ufsc.br/mod/resource/view.php?id=9187" target="_blank"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/>  Livro do Curso</a></p>
+            <p><a class="d-block" href="./avaliacao.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Questões Avaliativas</a></p>
+            <p><a class="d-block" href="https://unasus-cp.moodle.ufsc.br/mod/forum/view.php?id=9112" target="_blank"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Fórum</a></p>
+            <p><a class="d-block" href="./plano.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Plano de Ação</a></p>
+            <p><a class="d-block" href="../index.html"><img src="../../../assets/icons/bullet1.svg" class="me-1" alt=""/> Início do Curso</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="bg-primary-50" style="flex-grow: 1;">
+    <div class="carousel" id="main-carousel" style="height: 100%;">
+      <div style="bottom: 3rem;" class="carousel-indicators"></div>
+      <div class="carousel-inner text-start" style="padding-bottom: 6rem;">
+        <div class="carousel-item page-1">
+          <img src="../../../assets/background/flor3.svg" class="py-0" alt="" style="position: absolute; top: 0; right: 0;">
+          <div class="container" style="z-index: 2; position: relative;">
+            <h1 style="font-size: 1.5rem; font-weight: 300; max-width: 500px;">UNIDADE 4</h1>
+            <h1 class="text-secondary-shadow-800" style="font-size: 3rem; font-weight: 800; max-width: 676px; margin-top: 12px;">Atenção Nutricional para Populações em situações de vulnerabilidade</h1>
+            <p>A atenção nutricional no âmbito do SUS enfrenta o desafio de garantir a equidade em saúde para populações vulnerabilizadas por contextos históricos, socioeconômicos e culturais. Esta unidade aborda elementos de singularidades da organização da atenção nutricional para povos e comunidades tradicionais (PCT), pessoas com deficiências, pessoas neurodivergentes, população em situação de rua, pessoas privadas de liberdade e a comunidade LGBTQIAPN+, grupos que demandam estratégias de cuidado específicas para garantia da saúde e da segurança alimentar e nutricional.</p>
+            <p>Cada grupo apresenta desafios particulares. Os PCTs enfrentam a insegurança alimentar ligada à perda de territórios e a processos históricos de exclusão; pessoas com deficiência vivenciam barreiras físicas, comunicacionais e atitudinais no acesso à alimentação e aos serviços de saúde; pessoas neurodivergentes podem apresentar necessidades alimentares específicas e maior risco nutricional em determinados contextos; a população em situação de rua está exposta a condições que comprometem diretamente o estado nutricional; pessoas privadas de liberdade convivem com alienação de direitos e limitações estruturais que impactam a qualidade da alimentação; e a população LGBTQIAPN+ apresenta maior exposição à insegurança alimentar associada às desigualdades sociais e à discriminação. </p>
+            <div style="max-width: 450px;">
+              <div class="expandable-title mt-5">
+                <a href="#hidden-text-1" data-bs-toggle="collapse" role="button">
+                  <img src="../../../assets/icons/target.svg" alt="">
+                  Objetivo da Unidade
+                  <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                </a>
+              </div>
+              <div class="collapse" id="hidden-text-1">
+                <div class="expandable-body">
+                  <p>Ao final desta unidade, o(a) cursista deverá compreender os contextos de vulnerabilização e as necessidades específicas de cuidado que envolvem populações historicamente vulnerabilizadas, bem como identificar estratégias para organizar a atenção nutricional de forma a assegurar a equidade em saúde.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-primary-100">
+            <div class="container" style="max-width: 1200px;">
+              <div class="row">
+                <div class="w-fit d-flex align-items-center">
+                  <img src="../../../assets/module-3/unidade-4/img-1.svg" alt="">
+                </div>
+                <div class="col d-flex align-items-center">
+                  <div class="rounded-4 p-4 bg-primary-50 border border-primary-700">
+                    <p>A organização da atenção nutricional para esses grupos exige abordagem intersetorial,  culturalmente sensível e orientada pelos princípios de equidade e integralidade do SUS. As estratégias devem considerar os determinantes sociais da saúde, as especificidades culturais e os contextos de vida, garantindo acesso equitativo aos cuidados em alimentação e nutrição.</p>
+                    <p>Esta unidade aborda as particularidades de cada grupo populacional e apresenta diretrizes técnicas e estratégias intersetoriais para a organização da atenção nutricional, com ênfase na Atenção Primária à Saúde, apoiando profissionais na oferta de cuidados que respeitem a diversidade, fortaleçam a autonomia e contribuam para a redução das iniquidades em saúde.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="max-width: 1200px; position: relative; z-index: 2;">
+            <div class="d-flex justify-content-between">
+              <a id="back" style="width: fit-content;" href="./unidade-3.html?page=last" class="d-block  text-center text-secondary-600 bg-primary-50 border-thick border-secondary-600 rounded-4 px-4 py-2 fs-5 text-decoration-none fw-bolder">Voltar para a Unidade 3</a>
+              <a style="border: none;" type="button" data-bs-target="#main-carousel" data-bs-slide="next" class="d-block bg-secondary-700 text-white text-center rounded-4 px-5 py-2 fs-5 text-decoration-none fw-bolder">Próxima página</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-2">
+          <div class="cover bg-secondary-600">
+            <div class="container">
+              <h2 class="text-secondary-50">4.1 Povos e comunidades tradicionais (PCTs)</h2>
+            </div>
+          </div>
+          <div class="container">
+            <p>Os PCTs são definidos pelo Decreto Federal nº 6.040/2007, como: "Grupos culturalmente diferenciados que se reconhecem como tais, possuem formas próprias de organização social, ocupam e usam territórios e recursos naturais como condição para sua reprodução cultural, social, religiosa, ancestral e econômica, utilizando conhecimentos, inovações e práticas gerados e transmitidos pela tradição".</p>
+            <p class="text-center fw-bold">De forma prática, quatro elementos ajudam a compreender esses grupos:</p>
+            <img src="../../../assets/module-3/unidade-4/img-2.svg" alt="" class="w-100 mt-img">
+            <p class="mt-img">No campo da saúde, políticas como a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais (PNPCT) e a Política Nacional de Saúde Integral das Populações do Campo, da Floresta e das Águas (PNSIPCF) orientam o cuidado, reforçando a necessidade de diálogo intercultural, participação social e respeito aos modos de vida.</p>
+          </div>
+        </div>
+        <div class="carousel-item page-3">
+          <div class="cover bg-secondary-800">
+            <div class="container" style="max-width: 1200px;">
+              <div class="row">
+                <div class="col d-flex align-items-center">
+                  <div class="rounded-4 p-4 bg-terciary-100 border border-terciary-500">
+                    <p>A PNPCT reconhece a diversidade de grupos como povos indígenas, comunidades quilombolas, ribeirinhos, pescadores artesanais, extrativistas, quebradeiras de coco babaçu, povos de terreiro, faxinalenses, caiçaras e pantaneiros, definidos por seus modos de vida e relação com o território. Contudo, há uma importante <strong>lacuna na produção de dados oficiais</strong> sobre esses grupos no Brasil. O Instituto Brasileiro de Geografia e Estatística, por meio do Censo Demográfico 2022, avançou ao incorporar a identificação de <strong>povos indígenas</strong> e, pela primeira vez, de <strong>comunidades quilombolas</strong>. Acompanhe a seguir os dados desses dois grupos:</p>
+                  </div>
+                </div>
+                <div class="col-4 d-flex align-items-center">
+                  <img src="../../../assets/module-3/unidade-4/img-3.svg" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-primary-200 pt-0 colored">
+            <img src="../../../assets/background/flor8a.svg" alt="" style="position: absolute; right: 0; transform: translateY(4rem);">
+            <div class="modal modal-lg fade" id="modal-1" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>Explore os dados do Censo 2022 sobre povos e comunidades tradicionais:</p>
+                    <p>Link Principal (IBGE Educa):</p>
+                    <ul>
+                      <li><a target="_blank" href="https://educa.ibge.gov.br/jovens/materiais-especiais/22104-ibge-divulga-resultados-do-censo-2022-para-indigenas-e-quilombolas-por-sexo-e-idade.html" class="text-terciary-500 fw-bold">https://educa.ibge.gov.br/jovens/materiais-especiais/22104-ibge-divulga-resultados-do-censo-2022-para-indigenas-e-quilombolas-por-sexo-e-idade.html</a></li>
+                    </ul>
+                    <p>Outros materiais com dados sobre esta população:</p>
+                    <ul>
+                      <li><a target="_blank" href="https://censo2022.ibge.gov.br/panorama/" class="text-terciary-500 fw-bold">https://censo2022.ibge.gov.br/panorama/</a></li>
+                      <li><a target="_blank" href="https://indigenas.ibge.gov.br/" class="text-terciary-500 fw-bold">https://indigenas.ibge.gov.br/</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal modal-lg fade" id="modal-2-1" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>Principal base de dados sobre saúde indígena no país, reunindo informações de morbimortalidade, nascimentos, agravos e acompanhamento nutricional. É utilizado para monitorar e avaliar as ações nos Distritos Sanitários Especiais Indígenas (DSEIs), sob coordenação da Secretaria Especial de Saúde Indígena (SESAI) do Ministério da Saúde.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal modal-lg fade" id="modal-2-2" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>Monitora o estado nutricional e o consumo alimentar de indivíduos e populações, incluindo povos e comunidades tradicionais, quando identificados.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal modal-lg fade" id="modal-2-3" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>Registra notificações de doenças e agravos relevantes para a saúde pública, possibilitando o acompanhamento de condições que podem afetar de forma desigual esses grupos.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal modal-lg fade" id="modal-2-4" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>Reúnem dados sobre óbitos e nascimentos, permitindo análises de mortalidade, principalmente indicadores materno-infantis, em povos e comunidades tradicionais (quando identificados).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="container" style="position: relative; z-index: 2;">
+              <a class="modal-link know-more ms-5" style="margin-top: -4rem;" href="#modal-1" type="button" data-bs-toggle="modal" data-bs-target="#modal-1"></a>
+              <p class="mt-img">Outros grupos tradicionais ainda apresentam baixa visibilidade nos sistemas de informação devido aos desafios de identificação e ao acesso aos territórios. A produção de dados epidemiológicos específicos ainda é limitada, mas estudos apontam padrões importantes (Pantoja et al., 2014; Pedraza et al., 2014; Aguiar et al., 2023; Silva et al., 2025):</p>
+              <div class="row mt-img">
+                <div class="col">
+                  <div class="rounded-4 p-4 border border-primary-500 bg-primary-100 h-100 d-flex align-items-center">
+                    <p class="text-center">Maior vulnerabilidade nutricional em crianças, especialmente déficit de estatura;</p>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="rounded-4 p-4 border border-primary-500 bg-primary-100 h-100 d-flex align-items-center">
+                    <p class="text-center">Coexistência de desnutrição e excesso de peso em diferentes comunidades;</p>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="rounded-4 p-4 border border-primary-500 bg-primary-100 h-100 d-flex align-items-center">
+                    <p class="text-center">Influência direta de fatores como perda de território, insegurança alimentar e barreiras de acesso a políticas públicas.</p>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-img">Os principais sistemas de informação utilizados são:</p>
+              <div class="w-80 mx-auto">
+                <div class="row mt-img">
+                  <div class="col">
+                    <a class="modal-link w-100" href="#modal-2-1" type="button" data-bs-toggle="modal" data-bs-target="#modal-2-1">
+                      <img src="../../../assets/module-3/unidade-4/modal-2-1-button.svg" alt="" class="w-100">
+                    </a>
+                  </div>
+                  <div class="col">
+                    <a class="modal-link w-100" href="#modal-2-2" type="button" data-bs-toggle="modal" data-bs-target="#modal-2-2">
+                      <img src="../../../assets/module-3/unidade-4/modal-2-2-button.svg" alt="" class="w-100">
+                    </a>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col">
+                    <a class="modal-link w-100" href="#modal-2-3" type="button" data-bs-toggle="modal" data-bs-target="#modal-2-3">
+                      <img src="../../../assets/module-3/unidade-4/modal-2-3-button.svg" alt="" class="w-100">
+                    </a>
+                  </div>
+                  <div class="col">
+                    <a class="modal-link w-100" href="#modal-2-4" type="button" data-bs-toggle="modal" data-bs-target="#modal-2-4">
+                      <img src="../../../assets/module-3/unidade-4/modal-2-4-button.svg" alt="" class="w-100">
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-4">
+          <div class="bg-primary-100 colored">
+            <div class="modal modal-lg fade" id="modal-3" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>No SISVAN Web está disponível uma lista com os 21 grupos cadastrados como povos e comunidades tradicionais. Esses grupos representam a diversidade sociocultural e os modos de vida únicos que compõem o tecido social brasileiro.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <img src="../../../assets/background/flor5.svg" alt="" style="position: absolute; top: -22rem;">
+            <div class="container" style="position: relative; z-index: 2; max-width: 1100px;">
+              <div class="row">
+                <div class="col">
+                  <h2>4.1.1 Especificidades da organização da atenção nutricional para PCT</h2>
+                  <p>No âmbito da Atenção Primária à Saúde, a territorialização e o diagnóstico situacional são as primeiras ações de construção do olhar sobre as demandas em saúde. Nesse sentido, o primeiro passo é conhecer o território e identificar:</p>
+                  <ul class="fancy-yellow">
+                    <li>Quem são os PCTs presentes;</li>
+                    <li>Quais as suas condições de vida e de acesso aos alimentos;</li>
+                    <li>Quais os principais agravos nutricionais.</li>
+                  </ul>
+                  <p>O preenchimento completo dos cadastros individuais e familiares, incluindo a identificação como PCT, é fundamental. Vale destacar a importância de aplicação da TRIA (Triagem de Risco de Insegurança Alimentar) para direcionar à assistência em caso de necessidades.</p>
+                  <a class="modal-link mt-img" href="#modal-3" type="button" data-bs-toggle="modal" data-bs-target="#modal-3">
+                    <img src="../../../assets/module-1/button-reflexion.svg" alt="" class="w-100">
+                  </a>
+                </div>
+                <div class="col-5 d-flex align-items-center">
+                  <img src="../../../assets/module-3/unidade-4/img-4.svg" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-5">
+          <img src="../../../assets/background/flor1.svg" alt="" class="bg" style="right: 0;">
+          <div class="modal modal-lg fade" id="modal-4-1" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="text-center fw-bold fs-5">Possíveis Caminhos</p>
+                  <p>Qualificação do registro de dados;</p>
+                  <p>Educação permanente das equipes;</p>
+                  <p>Articulação intersetorial;</p>
+                  <p>Fortalecimento da participação comunitária.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-lg fade" id="modal-4-2" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="text-center fw-bold fs-5">Principais desafios</p>
+                  <p>Barreiras geográficas e de acesso aos serviços;</p>
+                  <p>Insegurança alimentar relacionada à perda de territórios;</p>
+                  <p>Invisibilidade nos sistemas de informação;</p>
+                  <p>Necessidade de formação das equipes para o cuidado intercultural.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="position: relative; z-index: 2; max-width: 1200px;">
+            <div class="w-80 mx-auto">
+              <p>A perspectiva de cuidado comunitário geralmente baseados em saberes empíricos e tradicionais são características presentes em PCT que dialogam diretamente com os atributos da APS. Logo, para que as intervenções em saúde façam sentido na vida do indivíduo, é preciso que a gestão e as(os) profissionais estabeleçam como premissa:</p>
+            </div>
+            <img src="../../../assets/module-3/unidade-3/img-fds-4.svg" alt="" class="w-100 m-img">
+
+            <div class="w-80 mx-auto">
+              <p>Essa valorização cultural se efetiva, principalmente, quando há um elo direto entre a unidade de saúde e o cotidiano das famílias. Nesse cenário, destaca-se uma figura central que traduz as necessidades da ponta para o sistema de saúde:</p>
+              <div class="mx-auto m-img w-80">
+                <div class="expandable-title">
+                  <a href="#hidden-text-4" data-bs-toggle="collapse" role="button">
+                    Papel do Agente Comunitário de Saúde (ACS)
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-4">
+                  <div class="expandable-body">
+                    <p>Os ACSs são fundamentais para: - Identificar necessidades no território (Exemplo: falta de saneamento básico em comunidades quilombolas); - Fortalecer o vínculo com a comunidade (Exemplo: acompanhamento de gestantes); - Apoiar ações educativas culturalmente adequadas (Exemplo: rodas de conversa sobre amamentação em comunidades onde a adesão a esta prática é baixa, baseadas na territorialização e na puericultura).</p>
+                  </div>
+                </div>
+              </div>
+              <div class="split">
+                <p>A atuação do(a) ACS, no entanto, não ocorre de forma isolada. Ela serve como base para uma estratégia maior de saúde pública, onde o atendimento clínico no consultório e as intervenções no território se complementam. </p>
+                <p>Para que esse modelo de cuidado seja verdadeiramente democrático e atenda às especificidades de Povos e Comunidades Tradicionais (PCTs), a gestão não deve ser apenas "para" o povo, mas "com" o povo. Isso exige mecanismos sólidos de:</p>
+              </div>
+              <div class="mx-auto m-img w-80">
+                <div class="expandable-title">
+                  <a href="#hidden-text-7" data-bs-toggle="collapse" role="button">
+                    Participação Social e Empoderamento Comunitário
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-7">
+                  <div class="expandable-body">
+                    <p>A participação social é essencial para garantir que as políticas e programas reflitam as necessidades reais dos PCTs. Nos Conselhos Locais de Saúde, é importante:</p>
+                    <p><strong>Inclusão de lideranças tradicionais:</strong> representantes indígenas, quilombolas ou ribeirinhos devem ser integrados aos processos decisórios, contribuindo com seus saberes para a formulação das políticas.</p>
+                    <p><strong>Círculos de cultura:</strong> promover debates sobre temas como segurança alimentar e acesso à saúde em um formato participativo, utilizando metodologias que valorizem os conhecimentos locais.</p>
+                  </div>
+                </div>
+              </div>
+              <p>Ao observarmos essa estrutura, percebemos que a integração entre atendimento individual e abordagem comunitária não é dicotômica, mas dialética. O SUS, ao adotar modelos como a Estratégia Saúde da Família (ESF), já possui ferramentas para essa sinergia, mas requer aprimoramento na gestão de dados, na formação crítica das equipes e no fortalecimento da participação popular.</p>
+              <p>Apesar dos avanços e das ferramentas disponíveis, a implementação prática desse cuidado enfrenta obstáculos estruturais e históricos que precisam ser encarados de frente pelas equipes de saúde. Entre os pontos críticos, destacam-se os:</p>
+            </div>
+            <div class="row mt-img justify-content-center">
+              <div class="col-4">
+              <a class="modal-link w-100" href="#modal-4-2" type="button" data-bs-toggle="modal" data-bs-target="#modal-4-2">
+                <img src="../../../assets/module-3/unidade-4/modal-4-1-button.svg" alt="" class="w-100">
+              </a>
+              </div>
+              <div class="col-4">
+              <a class="modal-link w-100" href="#modal-4-1" type="button" data-bs-toggle="modal" data-bs-target="#modal-4-1">
+                <img src="../../../assets/module-3/unidade-4/modal-4-2-button.svg" alt="" class="w-100">
+              </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-6">
+          <div class="bg-primary-100">
+            <div class="container">
+              <h3 class="fw-bold text-center">Círculos de Cultura como ferramenta de promoção da alimentação adequada e saudável</h3>
+            </div>
+          </div>
+          <div class="p-0">
+            <img src="../../../assets/module-3/unidade-4/img-5.svg" alt="" style="max-width: 1440px; display: block; margin: 2rem auto; width: 90%;">
+          </div>
+        </div>
+        <div class="carousel-item page-7">
+          <div class="modal modal-xl fade" id="modal-ffs-1" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <div src="../../../assets/module-3/unidade-4/img-7.svg" alt="" class="svg w-100"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-primary-100">
+            <div class="container pb-5" style="position: relative;">
+              <img src="../../../assets/background/flor4.svg" alt="" style="position: absolute; bottom: 0; right: 0rem; width: 50%; transform: translateX(25%);">
+              <div class="svg w-100" src="../../../assets/module-3/unidade-4/img-6.svg" style="position: relative; z-index: 2;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-8">
+          <div class="bg-primary-200">
+            <div class="container">
+              <div class="row">
+                <div class="col">
+                  <h2>4.2 Pessoas com deficiência</h2>
+                  <p>A Política Nacional de Saúde da Pessoa com Deficiência, em consonância com a Lei Brasileira de Inclusão (Lei nº 13.146/2015), define pessoa com deficiência (PCD) como aquela com impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que, em interação com barreiras do ambiente, pode limitar sua participação social em igualdade de condições. Essa concepção adota o modelo biopsicossocial, no qual a deficiência não é compreendida apenas como condição clínica, mas como resultado da interação entre características individuais e fatores sociais, ambientais e atitudinais (Brasil, 2015).</p>
+                </div>
+                <div class="col-4">
+                  <img src="../../../assets/module-3/unidade-4/img-8.svg" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="max-width: 1200px;">
+            <div class="w-80 mx-auto">
+              <p>No Brasil, segundo a PNAD Contínua 2022, há cerca de 18,6 milhões de pessoas com deficiência (que corresponde a 8,9% da população com 2 anos ou mais), sendo as principais características (IBGE, 2022b):</p>
+            </div>
+            <img src="../../../assets/module-3/unidade-4/img-9.svg" alt="" class="m-img w-100">
+            <div class="row mx-auto w-80">
+              <div class="col">
+                <p>A deficiência também está fortemente associada ao envelhecimento, sendo cerca de um quarto (¼) das pessoas com deficiência composto por pessoas idosas, refletindo a relação entre envelhecimento e aumento de limitações funcionais (Brasil, 2010).</p>
+              </div>
+              <div class="w-fit">
+                <a class="modal-link know-more" href="#modal-5" type="button" data-bs-toggle="modal" data-bs-target="#modal-5"></a>
+                <div class="modal modal-md fade" id="modal-5" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p>Para aprofundar os dados sobre as pessoas com deficiência no Brasil, acesse a publicação completa da PNAD Contínua 2022 do IBGE <a href="https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=2101964" target="_blank" class="text-black">clicando aqui</a>.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-9">
+          <img src="../../../assets/background/flor19.svg" alt="" class="bg">
+          <div class="container" style="position: relative; z-index: 2;">
+            <p>As condições de vida das pessoas com deficiência são marcadas por desigualdades estruturais que impactam diretamente sua saúde e nutrição. </p>
+            <div class="w-80 mx-auto mt-img rounded-4 p-4 bg-terciary-200 border border-terciary-600">
+              <ol>
+                <li>Barreiras de acesso a serviços de saúde, educação, trabalho e transporte;</li>
+                <li>Maior vulnerabilidade socioeconômica;</li>
+                <li>Menor acesso à renda e às oportunidades;</li>
+                <li>Dificuldade ao acesso a alimentos adequados;</li>
+                <li>Isolamento social e falta de apoio para o autocuidado: a exclusão social e a falta de apoio podem levar a hábitos alimentares inadequados e dificuldades na hora das refeições.</li>
+              </ol>
+            </div>
+            <p class="mt-img">Isso se reflete no fato de que PCD apresentam maior prevalência de doenças crônicas e enfrentam desafios nutricionais, relacionados a dois conjuntos de fatores (Brasil, 2010; IBGE, 2022d):</p>
+            <div class="row m-img">
+              <div class="col">
+              <div class="expandable-title yellow">
+                <a href="#hidden-text-8" data-bs-toggle="collapse" role="button">
+                  Fatores intrínsecos
+                  <img class="spin" src="../../../assets/icons/arrow-yellow.svg" alt="">
+                </a>
+              </div>
+              <div class="collapse" id="hidden-text-8">
+                <div class="expandable-body bg-primary-100">
+                  <p>Limitações motoras ou sensoriais;</p>
+                  <p>Dificuldades de mastigação ou deglutição;</p>
+                  <p>Necessidades alimentares específicas.</p>
+                </div>
+              </div>
+              </div>
+              <div class="col">
+              <div class="expandable-title yellow">
+                <a href="#hidden-text-9" data-bs-toggle="collapse" role="button">
+                  Fatores extrínsecos
+                  <img class="spin" src="../../../assets/icons/arrow-yellow.svg" alt="">
+                </a>
+              </div>
+              <div class="collapse" id="hidden-text-9">
+                <div class="expandable-body bg-primary-100">
+                  <p>Insegurança alimentar;</p>
+                  <p>Barreiras de acesso a serviços de saúde;</p>
+                  <p>Dificuldades socioeconômicas.</p>
+                </div>
+              </div>
+              </div>
+            </div>
+            <div class="split">
+              <p>Esses fatores podem resultar tanto em desnutrição quanto em excesso de peso, além de dificultar a adesão a dietas terapêuticas. Dados da Pesquisa Nacional de Saúde (PNS) 2019 revelam que 72,8% das PCDs têm diagnóstico de doenças crônicas, como diabetes (28,4%) e hipertensão (66,6% entre idosos) (IBGE, 2022c), condições que exigem manejo dietético específico. </p>
+              <p>A insegurança alimentar atinge 18,2% das PCDs, agravada por barreiras geográficas e financeiras: 31% das PCDs rurais relatam dificuldades no acesso a serviços de saúde (IBGE, 2022d), incluindo acompanhamento nutricional. Além disso, 46,7% das PCDs com deficiência visual residem em domicílios sem saneamento básico integral (IBGE, 2022c), fator que compromete a segurança alimentar.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-10">
+          <img src="../../../assets/background/flor2.svg" alt="" style="position: absolute; right: 0; top: -8rem;" class="bg">
+          <div class="modal modal-md fade" id="modal-6" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p>Conheça mais sobre a ferramenta Mini Nutritional Assessment (MNA) no artigo científico <a href="https://pubmed.ncbi.nlm.nih.gov/22007997/" target="_blank" class="external-link">clicando aqui.</a></p>
+                  <p>Sugestão de estratégia territorial para engajar a participação social.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container" style="position: relative; z-index: 2;">
+            <h2>4.2.1 Organização da atenção nutricional na APS</h2>
+            <p>A atenção nutricional deve garantir cuidado integral e contínuo, articulando-se com outros pontos da Rede de Atenção à Saúde. Por isso, a APS tem papel central na redução das iniquidades, especialmente quando articulada com serviços de reabilitação e políticas intersetoriais.</p>
+            <div class="row mt-img">
+              <div class="col">
+                <a href="#hidden-text-9-1" data-bs-toggle="collapse" role="button">
+                  <img class="w-100" src="../../../assets/module-3/unidade-4/img-10-1.svg" alt="">
+                </a>
+                <div class="collapse" id="hidden-text-9-1">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Realizar avaliação nutricional adaptada;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-1">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Qualificar as equipes de saúde para identificar riscos e necessidades específicas e realizar o manejo adequado, através de atividades de Educação Permanente em Saúde, buscando garantir comunicação acessível e cuidado centrado na pessoa;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-1">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Organizar fluxos de referência e contrarreferência para serviços especializados.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <a href="#hidden-text-9-2" data-bs-toggle="collapse" role="button">
+                  <img class="w-100" src="../../../assets/module-3/unidade-4/img-10-2.svg" alt="">
+                </a>
+                <div class="collapse" id="hidden-text-9-2">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Articulação com os Centros Especializados em Reabilitação (CER);</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-2">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Elaboração de planos terapêuticos compartilhados;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-2">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Matriciamento entre equipes para atendimentos e protocolos compartilhados.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row mt-3">
+              <div class="col">
+                <a href="#hidden-text-9-3" data-bs-toggle="collapse" role="button">
+                  <img class="w-100" src="../../../assets/module-3/unidade-4/img-10-3.svg" alt="">
+                </a>
+                <div class="collapse" id="hidden-text-9-3">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Avaliação nutricional em visitas domiciliares;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-3">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Orientações adaptadas para cuidadores e familiares;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-3">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Ações de educação alimentar acessíveis (por exemplo, desenvolvimento de oficinas culinárias em equipamentos comunitários).</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <a href="#hidden-text-9-4" data-bs-toggle="collapse" role="button">
+                  <img class="w-100" src="../../../assets/module-3/unidade-4/img-10-4.svg" alt="">
+                </a>
+                <div class="collapse" id="hidden-text-9-4">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Cadastro e acompanhamento regular no SISVAN;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-4">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Uso de medidas antropométricas adaptadas, quando necessário;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-4">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Monitoramento contínuo, priorizando a evolução ao longo do tempo;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-4">
+                  <div class="bg-terciary-100 p-3 rounded-4 shadow-sm mt-3">
+                    <img src="../../../assets/module-3/unidade-4/img-11.svg" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row mt-3 justify-content-center">
+              <div class="col-6">
+                <a href="#hidden-text-9-5" data-bs-toggle="collapse" role="button">
+                  <img class="w-100 mt-3" src="../../../assets/module-3/unidade-4/img-10-5.svg" alt="">
+                </a>
+                <div class="collapse" id="hidden-text-9-5">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Articulação com assistência social e educação;</p>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-9-5">
+                  <div class="bg-secondary-50 p-3 rounded-4 shadow-sm mt-3">
+                    <p>Inclusão de representantes de pessoas com deficiência no controle social.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="mt-img">Ao implementar essas estratégias, os Estados e municípios poderão organizar uma rede de atenção nutricional mais efetiva e inclusiva para PCDs, garantindo a integralidade do cuidado desde a APS até os níveis mais complexos do SUS. É fundamental que essa organização seja pautada nos princípios de equidade, acessibilidade e participação social, reconhecendo as pessoas com deficiência como sujeitos de direito e protagonistas de seucuidado nutricional.</p>
+            <a class="modal-link know-more mt-img" href="#modal-6" type="button" data-bs-toggle="modal" data-bs-target="#modal-6"></a>
+          </div>
+        </div>
+        <div class="carousel-item page-11">
+          <div class="bg-primary-100 colored" style="position: relative;">
+            <img src="../../../assets/background/flor18.svg" alt="" style="position: absolute; right: 0; bottom: 0; transform: rotateX(180deg);">
+            <div class="container" style="position: relative; z-index: 2;">
+              <h2>4.2.2 Estratégias intersetoriais de promoção da alimentação e nutrição</h2>
+              <p>São exemplos de intervenções intersetoriais relacionadas à atenção nutricional para pessoas com deficiência:</p>
+              <div class="w-80 mx-auto mt-img">
+                <div class="expandable-title">
+                  <a href="#hidden-text-10" data-bs-toggle="collapse" role="button">
+                    Programa de Alimentação Escolar inclusiva
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-10">
+                  <div class="expandable-body">
+                    <p>Parceria entre os setores de Educação e Saúde para adaptar cardápios do PNAE às necessidades nutricionais específicas de estudantes com deficiência, incluindo a capacitação de merendeiras e nutricionistas escolares em técnicas de preparo e oferta de alimentos para crianças com disfagia, autismo e outras condições, e a implementação de hortas escolares acessíveis, promovendo educação alimentar e nutricional inclusiva.</p>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-11" data-bs-toggle="collapse" role="button">
+                    Qualificação Intersetorial
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-11">
+                  <div class="expandable-body">
+                    <p>Formação conjunta de profissionais da saúde, educação e assistência social sobre abordagens nutricionais inclusivas e acessibilidade alimentar.</p>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-12" data-bs-toggle="collapse" role="button">
+                    Feiras de saúde e alimentação acessíveis
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-12">
+                  <div class="expandable-body">
+                    <p>Eventos comunitários com a participação dos setores de saúde, agricultura e assistência social, oferecendo orientação nutricional e demonstrações de tecnologias assistivas para a alimentação (Borelli et al., 2015).</p>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-13" data-bs-toggle="collapse" role="button">
+                    Programa de Aquisição de Alimentos (PAA) inclusivo
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-13">
+                  <div class="expandable-body">
+                    <p>Articulação entre agricultura familiar, assistência social e saúde para fornecer alimentos in natura adaptados às necessidades nutricionais de pessoas com deficiência em situação de vulnerabilidade (Leão et al., 2013).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-12">
+          <div class="container">
+            <h2>4.3 Neurodivergência e atenção nutricional</h2>
+            <p>A neurodivergência refere-se a variações no funcionamento neurológico que fazem parte da diversidade humana. Inclui, entre outras condições, o Transtorno do Espectro Autista (TEA), o Transtorno do Déficit de Atenção/Hiperatividade (TDAH) e diferenças no processamento sensorial (Lemes et al., 2023).</p>
+            <p>Na área da saúde, recomenda-se utilizar uma linguagem que reconheça essas diferenças sem patologizar experiências, valorizando autonomia, participação e singularidades.</p>
+            <div class="m-img rounded-4 p-4 bg-primary-100 border border-terciary-600">
+              <p>No Brasil, pessoas com TEA têm seus direitos assegurados por legislações específicas, como a Política Nacional de Proteção dos Direitos da Pessoa com TEA, instituída pela <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm" class="external-link" target="_blank">Lei nº 12.764/2012</a>, e normativas complementares que garantem acesso à saúde, educação e proteção social, como o <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/decreto/d8368.htm" target="_blank" class="external-link">Decreto 8.368/2014</a> e a <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14992.htm" target="_blank" class="external-link">Lei 4.992/2024.</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-13">
+          <div class="bg-primary-200">
+            <div class="container">
+              <div class="row">
+                <div class="col d-flex align-items-center">
+                  <p>Estudos internacionais estimam que o TEA esteja presente em cerca de uma a cada 44 pessoas, com maior identificação em meninos (Maenner et al., 2023; Ferri; Abel; Brodkin, 2018), embora haja crescente reconhecimento do subdiagnóstico em meninas e mulheres.</p>
+                </div>
+                <div class="col">
+                  <img src="../../../assets/module-3/unidade-4/img-12.svg" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <p>Pessoas neurodivergentes podem apresentar diferenças na relação com a alimentação, que não devem ser interpretadas como comportamentos problemáticos, mas como necessidades específicas de cuidado (Lemes et al., 2023). Entre elas:</p>
+            <img src="../../../assets/module-3/unidade-4/img-13.svg" alt="" class="w-100 m-img">
+            <div class="split">
+              <p>Essas características podem influenciar o consumo alimentar e o estado nutricional, podendo estar associadas tanto à ingestão insuficiente de alguns nutrientes quanto ao consumo repetitivo de determinados alimentos (Margari et al., 2020).</p>
+              <p>Além disso, podem ocorrer condições associadas que impactam a alimentação, como alterações gastrointestinais, dificuldades de sono ou ansiedade, reforçando a importância de uma abordagem interdisciplinar (Peretti et al., 2019; Leader et al., 2020).</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-14">
+          <div class="container">
+            <p>As condições de vida e o contexto social influenciam de forma significativa a alimentação e a nutrição de pessoas neurodivergentes (Arberas; Ruggieri, 2019).</p>
+            <p>Entre os principais fatores, destacam-se:</p>
+            <img src="../../../assets/module-3/unidade-4/img-14.svg" alt="" class="w-100 m-img">
+            <div class="rounded-4 p-4 bg-primary-100 border border-primary-700">
+              <p>O apoio social, o acesso à educação e a disponibilidade de serviços interdisciplinares são elementos fundamentais para promover a segurança alimentar e nutricional e bem-estar.</p>
+              <p>Abordar esses determinantes é fundamental para promover a equidade e melhorar os resultados de saúde de indivíduos neurodivergentes, especialmente aqueles com TEA. Os formuladores de políticas, os profissionais de saúde e as organizações comunitárias devem trabalhar em colaboração para criar ambientes de apoio que promovam o acesso a alimentos saudáveis, a serviços de saúde de qualidade e ao apoio social para estas pessoas e suas famílias (Maenner et al., 2021; Lemes et al., 2024). </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-15">
+          <div class="bg-primary-100 colored">
+            <div class="container">
+              <h2>4.3.1 Organização da atenção nutricional na APS</h2>
+              <p>Considerando o contexto da APS, a atenção nutricional para pessoas neurodivergentes deve ser individualizada, respeitando preferências, experiências sensoriais e o contexto familiar.</p>
+              <img src="../../../assets/module-3/unidade-4/img-15.svg" alt="" class="w-100 m-img">
+              <a class="modal-link know-more ms-5" href="#modal-7" type="button" data-bs-toggle="modal" data-bs-target="#modal-7" style="margin-top: -9rem; position: relative; z-index: 2;"></a>
+              <div class="modal modal-lg fade" id="modal-7" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content bg-terciary-100 px-4">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <div class="modal-body">
+                      <p>Conheça mais sobre a ferramenta de triagem Brief Autism Mealtime Behavior Inventory (BAMBI) no artigo científico Psychometric Properties of the Brief Autism Mealtime Behaviors Inventory, citado por Lemes et al. (2024) <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4554795/" target="_blank" class="external-link">clicando aqui.</a></p>
+                      <p>Para informações detalhadas sobre os programas de suplementação, acesse o: Caderno dos Programas Nacionais de Suplementação de Micronutrientes <a href="https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_suplementacao_micronutrientes.pdf" target="_blank" class="external-link">clicando aqui.</a></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-16">
+          <div class="bg-primary-100 colored">
+            <div class="container">
+              <h2>4.3.2 Estratégias intersetoriais</h2>
+              <p>A promoção da alimentação adequada e saudável para pessoas neurodivergentes requer ações que ultrapassem o setor da saúde, como:</p>
+              <img src="../../../assets/module-3/unidade-4/img-16.svg" alt="" class="mt-img">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-17">
+          <div class="cover bg-secondary-600">
+            <div class="container">
+              <h2 class="text-secondary-50">4.4 População em situação de rua</h2>
+            </div>
+          </div>
+          <div class="container" style="max-width: 1200px;">
+            <h2>4.4 População em situação de rua</h2>
+            <div class="row mt-4">
+              <div class="col">
+                <p>A situação de rua é um fenômeno social complexo, resultante de múltiplos determinantes estruturais, econômicos, familiares e institucionais. Trata-se de uma expressão extrema das desigualdades sociais e da fragilização dos vínculos sociais e de proteção.</p>
+                <p>A população em situação de rua enfrenta múltiplas vulnerabilidades sociais e barreiras de acesso a direitos básicos, incluindo alimentação adequada e serviços de saúde.</p>
+                <p>O Brasil reconhece oficialmente esse grupo como sujeito de direitos por meio da Política Nacional para a População em Situação de Rua, instituída pelo Decreto nº 7.053/2009, que orienta ações intersetoriais de saúde, assistência social, trabalho, habitação e cidadania.</p>
+              </div>
+              <div class="col-4 d-flex align-items-center">
+                <img src="../../../assets/module-3/unidade-4/img-2.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+          <div class="bg-primary-200 colored">
+            <div class="container" style="max-width: 1100px;">
+              <div class="row">
+                <div class="col-7 d-flex flex-column justify-content-center">
+                  <p>Estimativas e dados recentes apontam para o crescimento contínuo da população em situação de rua no Brasil. Estudos do Instituto de Pesquisa Econômica Aplicada, indicam que esse contingente aumentou em mais de 200% entre 2012 e 2022, com um crescimento de aproximadamente 38% apenas entre 2019 e 2022, alcançando mais de 280 mil pessoas no país (IPEA, 2022).</p>
+                  <p>Dados mais recentes baseados no Cadastro Único apontam que mais de 227 mil pessoas estavam registradas nessa condição em 2023, embora esse número seja reconhecidamente subestimado (BRASIL, 2023).</p>
+                </div>
+                <div class="col">
+                  <img src="../../../assets/module-3/unidade-4/img-17.svg" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <img src="../../../assets/module-3/unidade-3/img-fds-3.svg" alt="">
+          </div>
+        </div>
+        <div class="carousel-item page-18">
+          <div class="bg-primary-100 colored">
+            <div class="container">
+              <p class="text-center">A vivência nas ruas não pode ser compreendida a partir de um único fator causal. Ela resulta da interação de diferentes determinantes sociais que se acumulam ao longo da trajetória de vida das pessoas.</p>
+              <img src="../../../assets/module-3/unidade-4/img-19.svg" alt="" class="m-img w-100">
+              <div class="d-flex justify-content-center align-items-center">
+                <a class="modal-link" style="width: 600px;" href="#modal-fds-1" type="button" data-bs-toggle="modal" data-bs-target="#modal-fds-1">
+                  <img src="../../../assets/module-1/button-important.svg" alt="">
+                </a>
+                <div class="modal modal-lg fade" id="modal-fds-2" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p class="fs-5 fw-bold text-center">Legislação e documentos de referência sobre população em situação de rua</p>
+                        <ul>
+                          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7053.htm" target="_blank" class="external-link">Decreto nº 7.053/2009: Política Nacional para a População em Situação de Rua.</a></li>
+                          <li><a href="https://www.mds.gov.br/webarquivos/arquivo/cadastro_unico/guia-de-cadastramento-de-pessoas-em-situacao-de-rua.pdf" target="_blank" class="external-link">Guia de Cadastramento de Pessoas em Situação de Rua (2009): Orientações para o Cadastro Único.</a></li>
+                          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14821.htm" target="_blank" class="external-link">Lei nº 14.821/2024: Política Nacional de Trabalho Digno e Cidadania para a População em Situação de Rua (PNTC PopRua).</a></li>
+                          <li><a href="https://atos.cnj.jus.br/atos/detalhar/4252" target="_blank" class="external-link">Resolução CNJ nº 425/2021: Política Nacional Judicial de Atenção a Pessoas em Situação de Rua.</a></li>
+                          <li><a href="https://www.cnj.jus.br/wp-content/uploads/2024/02/protocolo-poprua-2024.pdf" target="_blank" class="external-link">Protocolos para o Atendimento da População em Situação de Rua (2024): Conselho Nacional de Justiça.</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <a class="modal-link know-more" style="width: 500px;" href="#modal-fds-2" type="button" data-bs-toggle="modal" data-bs-target="#modal-fds-2"></a>
+                <div class="modal modal-lg fade" id="modal-fds-1" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content bg-terciary-100 px-4">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      <div class="modal-body">
+                        <p>Compreendida como uma expressão das iniquidades sociais em saúde, dado que seus agravos estão fortemente relacionados às condições de vida, à insegurança alimentar e às barreiras de acesso aos serviços de saúde, a situação de rua exige respostas intersetoriais, baseadas na garantia de direitos e na articulação entre políticas públicas.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-19">
+          <div class="modal modal-md fade" id="modal-sisvan" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">SISVAN</p>
+                  <p>Sistema de Vigilância Alimentar e Nutricional utilizado no SUS para monitorar o estado nutricional e o consumo alimentar da população atendida na Atenção Primária à Saúde.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-md fade" id="modal-consultorio" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">Consultório na Rua</p>
+                  <p>Estratégia do SUS composta por equipes multiprofissionais que realizam atendimento em saúde diretamente no território, voltada principalmente à população em situação de rua.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-md fade" id="modal-centro" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">Centro POP</p>
+                  <p>Centro de Referência Especializado para População em Situação de Rua, equipamento da assistência social que oferece apoio, orientação e acesso a serviços e direitos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-md fade" id="modal-guia" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">Guia Alimentar para a População Brasileira</p>
+                  <p>Documento do Ministério da Saúde que orienta a promoção da alimentação adequada e saudável com base em alimentos in natura ou minimamente processados.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img src="../../../assets/background/flor10a.svg" alt="" class="bg" style="top: 50%; transform: translateY(-50%);">
+          <div class="container pb-0" style="position: relative; z-index: 2;">
+            <h2>4.4.1 Organização da atenção nutricional na APS</h2>
+            <p>A atenção nutricional para pessoas em situação de rua deve seguir os princípios de equidade, integralidade e acessibilidade, articulando ações da Atenção Primária à Saúde com a rede socioassistencial.</p>
+          </div>
+          <div class="pt-0">
+            <div class="container" style="max-width: 1200px; position: relative; z-index: 2;">
+              <div id="group-1">
+                <div class="d-flex gap-1 mt-img">
+                  <a data-bs-toggle="collapse" href="#group-1-1" role="button"  aria-expanded="true" aria-controls="group-1-1" class="text-white fw-bold text-decoration-none text-start bg-secondary-shadow-200 py-2 px-3 rounded-top-4">Diagnóstico situacional do território</a>
+                  <a data-bs-toggle="collapse" href="#group-1-2" role="button" aria-expanded="false" aria-controls="group-1-2" class="text-white fw-bold text-decoration-none text-start bg-secondary-shadow-200 py-2 px-3 rounded-top-4">Planejamento das ações</a>
+                  <a data-bs-toggle="collapse" href="#group-1-3" role="button" aria-expanded="false" aria-controls="group-1-3" class="text-white fw-bold text-decoration-none text-start bg-secondary-shadow-200 py-2 px-3 rounded-top-4">Oferta de cuidado nutricional</a>
+                  <a data-bs-toggle="collapse" href="#group-1-4" role="button" aria-expanded="false" aria-controls="group-1-4" class="text-white fw-bold text-decoration-none text-start bg-secondary-shadow-200 py-2 px-3 rounded-top-4">Articulação intersetorial</a>
+                  <a data-bs-toggle="collapse" href="#group-1-5" role="button" aria-expanded="false" aria-controls="group-1-5" class="text-white fw-bold text-decoration-none text-start bg-secondary-shadow-200 py-2 px-3 rounded-top-4">Educação permanente das equipes</a>
+                </div>
+                <div id="group-1-1" data-bs-parent="#group-1" class="collapse show">
+                  <div style="border-radius: 0 0 1rem 1rem;" class="bg-secondary-50 p-4">
+                    <ul class="fancy">
+                      <li>Mapear a população e os locais de maior concentração; lore</li>
+                      <li>Utilizar sistemas como o <a href="#modal-sisvan" type="button" data-bs-toggle="modal" data-bs-target="#modal-sisvan" class="external-link">SISVAN</a> e registros dos <a href="#modal-consultorio" type="button" data-bs-toggle="modal" data-bs-target="#modal-consultorio" class="external-link">Consultórios na Rua</a>;</li>
+                      <li>Identificar necessidades alimentares e o perfil nutricional.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div id="group-1-2" data-bs-parent="#group-1" class="collapse">
+                  <div style="border-radius: 0 0 1rem 1rem;" class="bg-secondary-50 p-4">
+                    <ul class="fancy">
+                      <li>Definir a equipe multiprofissional responsável;</li>
+                      <li>Estabelecer metas e indicadores;</li>
+                      <li>Priorizar territórios de maior vulnerabilidade.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div id="group-1-3" data-bs-parent="#group-1" class="collapse">
+                  <div style="border-radius: 0 0 1rem 1rem;" class="bg-secondary-50 p-4">
+                    <ul class="fancy">
+                      <li>Avaliação nutricional em UBS e <a href="#modal-consultorio" type="button" data-bs-toggle="modal" data-bs-target="#modal-consultorio" class="external-link">Consultórios na Rua</a>;</li>
+                      <li>Monitoramento do estado nutricional e do consumo alimentar;</li>
+                      <li>Ações de promoção da alimentação adequada e saudável com base no <a href="#modal-guia" type="button" data-bs-toggle="modal" data-bs-target="#modal-guia" class="external-link">Guia Alimentar para a População Brasileira</a>.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div id="group-1-4" data-bs-parent="#group-1" class="collapse">
+                  <div style="border-radius: 0 0 1rem 1rem;" class="bg-secondary-50 p-4">
+                    <ul class="fancy">
+                      <li>Integração com a assistência social e a segurança alimentar;</li>
+                      <li>Parcerias com equipamentos como <a href="#modal-centro" type="button" data-bs-toggle="modal" data-bs-target="#modal-centro" class="external-link">Centros POP</a>, abrigos e serviços de acolhimento;</li>
+                      <li>Encaminhamento para programas de acesso à renda e à alimentação.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div id="group-1-5" data-bs-parent="#group-1" class="collapse">
+                  <div style="border-radius: 0 0 1rem 1rem;" class="bg-secondary-50 p-4">
+                    <ul class="fancy">
+                      <li>Formação sobre abordagem humanizada e redução de estigma;</li>
+                      <li>Uso de protocolos e matrizes de cuidado em alimentação e nutrição.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-20">
+          <div class="container">
+            <h2>4.4.2 Estratégias intersetoriais de promoção da alimentação e nutrição</h2>
+            <p>A resposta às necessidades alimentares dessa população exige ações combinadas que ampliem o acesso, a autonomia e a dignidade.</p>
+            <img src="../../../assets/module-3/unidade-4/img-20.svg" alt="" class="mt-img w-100">
+          </div>
+        </div>
+        <div class="carousel-item page-21">
+          <div class="cover bg-secondary-600">
+            <div class="container">
+              <h2 class="text-secondary-50">4.5 População privada de liberdade</h2>
+            </div>
+          </div>
+          <div class="container">
+            <div src="../../../assets/module-3/unidade-4/img-21.svg" alt="" class="svg d-block ms-auto"></div>
+          </div>
+        </div>
+        <div class="carousel-item page-22">
+          <img src="../../../assets/background/flor10a.svg" alt="" style="position: absolute; top: 50%; transform: translateY(-50%);">
+          <div class="container">
+            <div class="row">
+              <div class="col d-flex justify-content-center flex-column">
+                <p>As condições alimentares e nutricionais das pessoas privadas de liberdade são influenciadas por fatores que antecedem o encarceramento e pelo ambiente institucional em que vivem (Bartos, 2023).</p>
+                <p>As condições alimentares e nutricionais no sistema prisional são influenciadas pela qualidade das refeições ofertadas, pelas condições estruturais das unidades e pelo acesso limitado a práticas de promoção da saúde.</p>
+              </div>
+              <div class="col-5">
+                <img src="../../../assets/module-3/unidade-4/img-4.png" alt="" class="img-fluid d-block">
+              </div>
+            </div>
+            <div class="mx-auto mt-img">
+              <div class="expandable-title mt-img">
+                <a style="position: relative;" href="#hidden-text-19" data-bs-toggle="collapse" role="button" class="bg-secondary-shadow-200 text-black justify-content-center">
+                  Principais determinantes sociais e institucionais
+                  <img class="spin" src="../../../assets/icons/arrow-green.svg" alt="" style="position: absolute; right: 2rem;">
+                </a>
+              </div>
+              <div class="collapse" id="hidden-text-19">
+                <img src="../../../assets/module-3/unidade-4/img-28.svg" alt="" class="w-100 mt-3">
+              </div>
+              <div class="rounded-4 p-4 bg-primary-200 border border-primary-500 m-img">
+                <p>Mulheres privadas de liberdade apresentam demandas específicas relacionadas à maternidade, saúde sexual e reprodutiva e às desigualdades de gênero, o que exige abordagens de cuidado sensíveis e individualizadas.</p>
+              </div>
+              <p>Dentro do sistema prisional, o acesso à alimentação adequada é um dos principais desafios. As dietas oferecidas frequentemente carecem de variedade e nutrientes essenciais, contribuindo para o aumento de doenças crônicas não transmissíveis (DCNTs), como hipertensão e diabetes (Verde et al., 2023).</p>
+              <p>A saúde mental também desempenha um papel importante nas questões alimentares. Condições como o confinamento, a violência e a falta de perspectivas podem levar a problemas mentais que afetam o apetite, as escolhas alimentares e a adesão a hábitos saudáveis (Nascimento; Bandeira, 2018).</p>
+              <a href="https://www.youtube.com/watch?v=_jpvqKwCYO0" target="_blank"><img src="../../../assets/module-3/unidade-4/img-29.svg" alt="" class="mt-img w-80 d-block mx-auto"></a>
+              <div class="rounded-4 p-4 bg-primary-100 border border-terciary-500 m-img">
+                <p>A combinação entre alimentação de baixa qualidade nutricional, sedentarismo e sofrimento psíquico contribui para o aumento do risco de doenças crônicas não transmissíveis entre pessoas privadas de liberdade. O que se soma à falta de oportunidades para a prática de exercícios físicos, contribuindo para um ciclo vicioso de má saúde e vulnerabilidade (Baccon et al., 2024).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-23">
+          <div class="modal modal-md fade" id="modal-10-0" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">PNAISP</p>
+                  <p>Política Nacional de Atenção Integral à Saúde das Pessoas Privadas de Liberdade, instituída para garantir o acesso da população prisional às ações e serviços do SUS, por meio da integração entre o sistema de saúde e o sistema prisional.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-md fade" id="modal-10-1" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">DCNTs</p>
+                  <p>Doenças Crônicas Não Transmissíveis, como hipertensão, diabetes e doenças cardiovasculares, frequentemente associadas a padrões alimentares inadequados, sedentarismo e outros determinantes sociais.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-md fade" id="modal-10-2" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold fs-5 text-center">Guia Alimentar para a População Brasileira</p>
+                  <p>Documento do Ministério da Saúde que orienta a promoção da alimentação adequada e saudável com base em alimentos in natura ou minimamente processados.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal modal-lg fade" id="modal-11" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content bg-terciary-100 px-4">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                  <p class="fw-bold text-center fs-5">Fundamentação Legal e Normativa</p>
+                  <ul>
+                    <li><a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2014/pri0001_02_01_2014.html" target="_blank" class="external-link">Política Nacional de Atenção Integral à Saúde das Pessoas Privadas de Liberdade no Sistema Prisional (PNAISP)</a> - Portaria Interministerial nº 1/2014: Principal marco regulatório que garante o acesso integral aos serviços de saúde, incluindo a atenção nutricional, em todos os níveis de atenção do SUS.</li>
+                    <li><a href="https://www.gov.br/senappen/pt-br/pt-br/composicao/cnpcp/resolucoes/2017/resolucao-no-4-de-05-de-outubro-de-2017.pdf/view" target="_blank" class="external-link">Padrões Mínimos para a Assistência Material do Estado às PPL - Resolução nº 4/2017 do CNPCP</a>: Estabelece que a alimentação deve ser nutricionalmente adequada, variada e suficiente para atender às necessidades individuais e coletivas.</li>
+                    <li><a href="https://atos.cnj.jus.br/atos/detalhar/3531" target="_blank" class="external-link">Diretrizes para o Tratamento de Pessoas LGBTQIA+ Privadas de Liberdade - Resolução nº 348/2020 do CNJ</a>: Garante o respeito à identidade de gênero e ao uso do nome social, o que tem implicações importantes na atenção nutricional, considerando necessidades que podem variar com a identidade de gênero e o uso de hormônios.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+           <div class="bg-primary-100 colored">
+            <img src="../../../assets/background/flor16.svg" alt="" style="position: absolute; top: 50%; transform: translate(-20%, -50%);">
+            <div class="container" style="position: relative; z-index: 2;">
+              <h2>4.5.1 Organização da atenção nutricional na APS</h2>
+              <p>A atenção nutricional deve ser estruturada de forma integrada ao cuidado em saúde no sistema prisional, conforme as diretrizes da <a href="#modal-10-0" type="button" data-bs-toggle="modal" data-bs-target="#modal-10-0" class="external-link">Política Nacional de Atenção Integral à Saúde das Pessoas Privadas de Liberdade (PNAISP)</a>, que garante acesso aos serviços do SUS.</p>
+              <div class="row mt-img">
+                <div class="col">
+                  <div class="expandable-title">
+                    <a href="#hidden-text-18-2" data-bs-toggle="collapse" role="button" class="text-center" style="min-height: 96px;">
+                      1. Diagnóstico da situação alimentar e nutricional
+                      <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                    </a>
+                  </div>
+                  <div class="collapse" id="hidden-text-18-2">
+                    <div class="expandable-body">
+                      <ul>
+                        <li>Levantar o perfil demográfico e epidemiológico da unidade;</li>
+                        <li>Identificar a prevalência de agravos nutricionais e <a href="#modal-10-1" ype="button" data-bs-toggle="modal" data-bs-target="#modal-10-1" class="external-link">DCNTs</a>;</li>
+                        <li>Avaliar a qualidade, a quantidade e a regularidade das refeições;</li>
+                        <li>Verificar as condições de preparo, armazenamento e acesso à água.</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="expandable-title mt-3">
+                    <a href="#hidden-text-18-3" data-bs-toggle="collapse" role="button" class="text-center" style="min-height: 96px;">
+                      3. Qualificação da alimentação ofertada
+                      <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                    </a>
+                  </div>
+                  <div class="collapse" id="hidden-text-18-3">
+                    <div class="expandable-body">
+                      <ul>
+                        <li>Adequar os cardápios às recomendações do <a href="#modal-10-2" ype="button" data-bs-toggle="modal" data-bs-target="#modal-10-2" class="external-link">Guia Alimentar para a População Brasileira</a>;</li>
+                        <li>Garantir variedade e densidade nutricional adequadas;</li>
+                        <li>Adaptar dietas para grupos com necessidades específicas (gestantes, pessoas idosas, pessoas com DCNTs, dietas especiais).</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <a class="modal-link know-more mt-3 w-100" href="#modal-11" type="button" data-bs-toggle="modal" data-bs-target="#modal-11"></a>
+                </div>
+                <div class="col">
+                  <div class="expandable-title">
+                    <a href="#hidden-text-18-4" data-bs-toggle="collapse" role="button" class="text-center" style="min-height: 96px;">
+                      2. Planejamento das ações
+                      <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                    </a>
+                  </div>
+                  <div class="collapse" id="hidden-text-18-4">
+                    <div class="expandable-body">
+                      <ul>
+                        <li>Definir prioridades conforme as necessidades identificadas;</li>
+                        <li>Estabelecer metas e indicadores de monitoramento;</li>
+                        <li>Elaborar um plano de cuidado nutricional integrado à equipe de saúde prisional.</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="expandable-title mt-3">
+                    <a href="#hidden-text-18-5" data-bs-toggle="collapse" role="button" class="text-center" style="min-height: 96px;">
+                      <span class="px-3">4. Implementação do cuidado nutricional</span>
+                      <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                    </a>
+                  </div>
+                  <div class="collapse" id="hidden-text-18-5">
+                    <div class="expandable-body">
+                      <ul>
+                        <li>Realizar avaliação nutricional periódica;</li>
+                        <li>Identificar e tratar deficiências nutricionais;</li>
+                        <li>Desenvolver ações de educação alimentar e nutricional;</li>
+                        <li>Oferecer acompanhamento individual quando necessário.</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="expandable-title mt-3">
+                    <a href="#hidden-text-18-6" data-bs-toggle="collapse" role="button" class="text-center" style="min-height: 96px;">
+                      <span class="px-4">5. Articulação intersetorial</span>
+                      <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                    </a>
+                  </div>
+                  <div class="collapse" id="hidden-text-18-6">
+                    <div class="expandable-body">
+                      <ul>
+                        <li>Integrar ações entre saúde, administração prisional e assistência social;</li>
+                        <li>Planejar a continuidade do cuidado no período pós-libertação;</li>
+                        <li>Estabelecer parcerias com organizações da sociedade civil.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+           </div>
+        </div>
+        <div class="carousel-item page-24">
+          <div class="container">
+            <p>A atenção nutricional à população privada de liberdade deve ser orientada por princípios éticos e de direitos humanos, garantindo que o cuidado em saúde respeite a dignidade das pessoas e assegure o acesso a direitos fundamentais.</p>
+            <div class="mx-auto w-50">
+              <img src="../../../assets/module-3/unidade-4/img-23.svg" alt="" class="m-img">
+            </div>
+            <div class="rounded-4 p-4 bg-primary-200 border border-primary-500">
+              <p>Também é essencial assegurar o <strong>respeito à identidade de gênero e ao nome social</strong>, conforme as normativas vigentes no sistema de justiça e saúde.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-25">
+          <img src="../../../assets/background/flor16.svg" alt="" style="position: absolute; top: 50%; transform: translate(-20%, -50%);">
+          <div class="container" style="position: relative; z-index: 2;">
+            <h2>4.5.2 Estratégias intersetoriais de promoção da alimentação e nutrição</h2>
+            <p>A melhoria das condições alimentares e nutricionais no sistema prisional depende de ações articuladas entre diferentes setores.</p>
+            <div class="w-80 mx-auto">
+              <div class="row mt-img">
+                <div class="col">
+                <div style="width: 100%; aspect-ratio: 386/250;" id="spin-11" onclick="document.getElementById('spin-11').classList.toggle('spin');" class="flip-card">
+                  <div class="inner text-start">
+                    <div class="front">
+                      <img src="../../../assets/module-2/unidade-4/rotate-1-1.svg" alt="">
+                    </div>
+                    <div class="back">
+                      <div class="h-100 bg-secondary-shadow-100 rounded-2 px-3 d-flex align-items-center border border-secondary-shadow-400">
+                        <ul>
+                          <li>Triagens nutricionais regulares;</li>
+                          <li>Planos de cuidado adaptados às condições clínicas;</li>
+                          <li>Monitoramento contínuo do estado nutricional.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="col">
+                <div style="width: 100%; aspect-ratio: 386/250;" id="spin-12" onclick="document.getElementById('spin-12').classList.toggle('spin');" class="flip-card">
+                  <div class="inner text-start">
+                    <div class="front">
+                      <img src="../../../assets/module-2/unidade-4/rotate-1-2.svg" alt="">
+                    </div>
+                    <div class="back">
+                      <div class="h-100 bg-secondary-shadow-100 rounded-2 px-3 d-flex align-items-center border border-secondary-shadow-400">
+                        <ul>
+                          <li>Oficinas educativas com metodologias acessíveis;</li>
+                          <li>Atividades práticas de preparo de alimentos, quando possível;</li>
+                          <li>Ações integradas com a saúde mental e a atividade física.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+              </div>
+              <div class="row mt-3">
+                <div class="col">
+                <div style="width: 100%; aspect-ratio: 386/250;" id="spin-13" onclick="document.getElementById('spin-13').classList.toggle('spin');" class="flip-card">
+                  <div class="inner text-start">
+                    <div class="front">
+                      <img src="../../../assets/module-2/unidade-4/rotate-1-3.svg" alt="">
+                    </div>
+                    <div class="back">
+                      <div class="h-100 bg-secondary-shadow-100 rounded-2 px-3 d-flex align-items-center border border-secondary-shadow-400">
+                        <ul>
+                          <li>Parcerias com a agricultura familiar e programas institucionais;</li>
+                          <li>Monitoramento da qualidade das refeições;</li>
+                          <li>Implantação de hortas em unidades com viabilidade estrutural.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="col">
+                <div style="width: 100%; aspect-ratio: 386/250;" id="spin-14" onclick="document.getElementById('spin-14').classList.toggle('spin');" class="flip-card">
+                  <div class="inner text-start">
+                    <div class="front">
+                      <img src="../../../assets/module-2/unidade-4/rotate-1-4.svg" alt="">
+                    </div>
+                    <div class="back">
+                      <div class="h-100 bg-secondary-shadow-100 rounded-2 px-3 d-flex align-items-center border border-secondary-shadow-400">
+                        <ul>
+                          <li>Programas de atividade física adaptada;</li>
+                          <li>Ações de cuidado em saúde mental;</li>
+                          <li>Projetos de formação profissional relacionados à alimentação.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-26">
+          <div class="cover bg-secondary-800">
+            <div class="container">
+              <div class="rounded-4 p-4 border border-terciary-500 bg-terciary-100">
+                <h2>4.6 População LGBTQIAPN+</h2>
+                <p>A população LGBTQIAPN+ vivencia desigualdades relevantes em saúde, alimentação e nutrição, decorrentes de fatores sociais, institucionais e culturais que impactam o acesso a direitos e a serviços. Evidências científicas demonstram disparidades importantes quando comparadas à população geral, especialmente relacionadas à segurança alimentar, ao estado nutricional e à saúde mental (Ferrero et al., 2023).</p>
+                <img src="../../../assets/module-3/unidade-4/img-24.svg" alt="" class="m-img w-80 mx-auto d-block">
+                <p>A população LGBTQIAPN+ apresenta diversidade de identidades e experiências, sendo fundamental que as políticas públicas de saúde reconheçam essas especificidades e promovam cuidado equitativo.</p>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <p>A escassez de dados epidemiológicos sistemáticos sobre orientação sexual e identidade de gênero, especialmente no Sul Global, dificulta o planejamento de políticas públicas e limita a formulação de intervenções baseadas em evidências. No Brasil, a Política Nacional de Saúde Integral LGBT impulsionou a produção de conhecimento ao orientar a inclusão dessas informações nos sistemas de informação e nas práticas do SUS.</p>
+            <img src="../../../assets/module-3/unidade-4/img-25.svg" alt="" class="m-img w-80 d-block mx-auto">
+            <h2 class="mt-5">Hábitos alimentares e estado nutricional</h2>
+            <img src="../../../assets/module-3/unidade-4/img-26.svg" alt="" class="m-img w-100">
+            <p>As principais condições de saúde associadas são transtornos alimentares, doenças cardiovasculares e sofrimento psíquico. Esses desfechos estão relacionados ao chamado estresse de minoria, que envolve exposição contínua à discriminação, à violência e às pressões sociais, inclusive relacionadas à imagem corporal (Caceres et al., 2022; Ferrero et al., 2023).</p>
+            <div class="rounded-4 p-4 border border-primary-500 bg-primary-200 mt-img">
+              <p>A população LGBTQIAPN+ é heterogênea, apresentando necessidades distintas entre subgrupos. Por isso, as ações em saúde e nutrição devem considerar abordagens individualizadas e sensíveis às diferentes identidades e experiências.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-27">
+        <div class="modal modal-md fade" id="modal-13" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-terciary-100 px-4">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              <div class="modal-body">
+                <p class="fw-bold fs-5 text-center">Guia de cuidado e atenção nutricional à população LGBTQIAPN+ (CRN-1)</p>
+                <p>Documento técnico elaborado pelo Conselho Regional de Nutricionistas da 1ª Região que orienta profissionais de nutrição sobre práticas de cuidado inclusivas e sensíveis às especificidades da população LGBTQIAPN+.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal modal-md fade" id="modal-14" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-terciary-100 px-4">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              <div class="modal-body">
+                <p class="fw-bold fs-5 text-center">SISVAN</p>
+                <p>Sistema de Vigilância Alimentar e Nutricional do SUS utilizado para monitorar o estado nutricional e o consumo alimentar da população acompanhada na Atenção Primária à Saúde.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal modal-md fade" id="modal-15" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-terciary-100 px-4">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              <div class="modal-body">
+                <p class="fw-bold fs-5 text-center">Guia Alimentar para a População Brasileira</p>
+                <p>Documento técnico elaborado pelo Conselho Regional de Nutricionistas da 1ª Região que orienta profissionais de nutrição sobre práticas de cuidado inclusivas e sensíveis às especificidades da população LGBTQIAPN+.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+          <div class="container">
+            <h2>4.6.1 Abordagens práticas de atenção nutricional para a população LGBTQIAPN+</h2>
+            <p>A atenção nutricional voltada à população LGBTQIAPN+ deve ser estruturada de forma a garantir acolhimento, respeito à identidade e cuidado integral, considerando as especificidades sociais e de saúde desse grupo.</p>
+            <div class="w-80 mx-auto" style="position: relative; overflow: visible;">
+              <img src="../../../assets/background/flor25.svg" alt="" style="position: absolute; bottom: 0; right: 0; transform: translate(35%, 70%);">
+              <div style="position: relative; z-index: 2;">
+                <div class="expandable-title mt-img">
+                  <a href="#hidden-text-17-1" data-bs-toggle="collapse" role="button">
+                    Qualificação das equipes
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-17-1">
+                  <div class="expandable-body">
+                    <ul>
+                      <li>Formação permanente sobre diversidade sexual e de gênero;</li>
+                      <li>Uso correto do nome social, pronomes e linguagem respeitosa;</li>
+                      <li>Sensibilização para a redução de estigma institucional.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-17-1">
+                  <div class="expandable-body">
+                    <p>Dica: utilizar o <a href="#modal-13" type="button" data-bs-toggle="modal" data-bs-target="#modal-13" class="external-link">Guia de cuidado e atenção nutricional à população LGBTQIAPN+ do CRN-1</a> como referência.</p>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-17-2" data-bs-toggle="collapse" role="button">
+                    Vigilância alimentar e nutricional
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-17-2">
+                  <div class="expandable-body">
+                    <ul>
+                      <li>Registro de identidade de gênero e orientação sexual, quando disponível;</li>
+                      <li>Monitoramento do estado nutricional e do consumo alimentar;</li>
+                      <li>Consideração de especificidades metabólicas relacionadas à hormonização.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="collapse" id="hidden-text-17-2">
+                  <div class="expandable-body">
+                    <p>Dica: utilizar os protocolos do SISVAN.</p>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-17-3" data-bs-toggle="collapse" role="button">
+                    Promoção da alimentação adequada e saudável
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-17-3">
+                  <div class="expandable-body">
+                    <ul>
+                      <li>Ações de educação alimentar baseadas no Guia Alimentar para a População Brasileira;</li>
+                      <li>Materiais educativos culturalmente sensíveis;</li>
+                      <li>Estratégias que considerem vulnerabilidades sociais e econômicas.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-17-4" data-bs-toggle="collapse" role="button">
+                    Organização do cuidado
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-17-4">
+                  <div class="expandable-body">
+                    <ul>
+                      <li>Fluxos de atendimento que assegurem privacidade e respeito;</li>
+                      <li>Avaliação de risco nutricional considerando a insegurança alimentar e o risco de transtornos alimentares;</li>
+                      <li>Encaminhamento para a atenção especializada quando necessário.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-17-5" data-bs-toggle="collapse" role="button">
+                    Articulação intersetorial
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-17-5">
+                  <div class="expandable-body">
+                    <ul>
+                      <li>Integração com a assistência social, educação e políticas de direitos humanos;</li>
+                      <li>Parcerias com organizações da sociedade civil;</li>
+                      <li>Planejamento da continuidade do cuidado em diferentes níveis de atenção.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="expandable-title mt-3">
+                  <a href="#hidden-text-17-6" data-bs-toggle="collapse" role="button">
+                    Participação social
+                    <img class="spin" src="../../../assets/icons/arrow.svg" alt="">
+                  </a>
+                </div>
+                <div class="collapse" id="hidden-text-17-6">
+                  <div class="expandable-body">
+                    <ul>
+                      <li>Inclusão de representantes da comunidade em conselhos e espaços de controle social;</li>
+                      <li>Escuta ativa das necessidades e prioridades da população.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="modal-link know-more mt-img ms-0" href="#modal-8" type="button" data-bs-toggle="modal" data-bs-target="#modal-8"></a>
+            <div class="modal modal-lg fade" id="modal-8" tabindex="-1" aria-labelledby="Mapa da Fome" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-terciary-100 px-4">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  <div class="modal-body">
+                    <p>O Guia de Cuidado e Atenção Nutricional à População LGBTQIAPN+, elaborado pelo Conselho Regional de Nutricionistas da 1ª Região (CRN-1), reúne orientações para qualificar o atendimento nutricional dessa população.</p>
+                    <p>O documento aborda aspectos psicossociais, estratégias de comunicação e avaliação nutricional, além de orientar sobre o uso correto do nome social, pronomes e formas de tratamento respeitosas.</p>
+                    <p>Também apresenta o perfil sociodemográfico da população LGBTQIAPN+ e recomenda condutas nutricionais sensíveis às suas especificidades, incluindo situações como terapia hormonal e maior risco de transtornos alimentares em alguns subgrupos.</p>
+                    <p>A publicação busca apoiar profissionais de nutrição na oferta de um cuidado mais inclusivo, humanizado e baseado na equidade em saúde.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item page-28">
+          <img src="../../../assets/background/flor24.svg" alt="" class="bg" style="top: -5rem;">
+          <div class="container" style="position: relative; z-index: 2;">
+            <h2>4.6.2 Estratégias intersetoriais de promoção da alimentação e nutrição</h2>
+            <p>A promoção da segurança alimentar e nutricional para pessoas LGBTQIAPN+ requer ações integradas entre diferentes políticas públicas, envolvendo saúde, assistência social, educação, trabalho e direitos humanos.</p>
+            <img src="../../../assets/module-3/unidade-4/img-27.svg" alt="" class="mt-img">
+          </div>
+        </div>
+        <div class="carousel-item page-29">
+          <div style="border-width: 10px !important;" class="bg-primary-200 py-5 border-bottom border-primary-500">
+            <div class="container" style="max-width: 1100px;">
+              <div class="d-flex align-items-start">
+                <div style="padding-right: 8rem !important;" class="w-80 bg-primary-50 border border-primary-700 p-4 rounded-4">
+                  <p>Ao final desta unidade, foram abordados os desafios da atenção nutricional a populações em situação de vulnerabilidade, incluindo Povos e Comunidades Tradicionais, Pessoas com Deficiência, Pessoas Neurodivergentes, População em Situação de Rua, pessoas privadas de liberdade e a comunidade LGBTQIAPN+. Evidenciou-se que as iniquidades em saúde e nutrição decorrem de determinantes sociais e históricos, expressos em barreiras como discriminação, invisibilidade nos sistemas de informação, dificuldades de acesso e ausência de cuidado culturalmente adaptado.</p>
+                  <p>Destacou-se que a organização da atenção nutricional exige abordagem intersetorial e integrada, articulando cuidado individual e ações coletivas no território, com estratégias específicas para cada grupo. Reforça-se, assim, o papel da APS na concretização dos princípios do SUS e na garantia do direito humano à alimentação adequada, convidando o(a) profissional a refletir sobre como aplicar equidade e intersetorialidade na prática cotidiana.</p>
+                  <p>Com este panorama, convidamos você a refletir: como posso aplicar os princípios de equidade e intersetorialidade na minha prática diária para garantir que o cuidado nutricional oferecido na minha Unidade de Saúde seja verdadeiramente inclusivo e respeitoso às diversidades das populações vulnerabilizadas do meu território? Esta reflexão servirá como base para a sua atuação contínua na qualificação da saúde pública.</p>
+                  <p class="fw-bold text-primary-700">Para dar continuidade ao módulo, realize as atividades avaliativas, o fórum e o plano de ação, clicando nos botões abaixo.</p>
+                </div>
+                <img style="margin-left: -6rem; margin-top: 3rem;" src="../../../assets/module-1/unidade-1/checkboard.svg" alt="" class="img-fluid">
+              </div>
+              <div class="w-80 mt-4 bg-primary-50 border border-primary-700 p-4 rounded-4">
+                <div class="d-flex align-items-center justify-content-between gap-5">
+                  <p>Para concluir, responda às <strong class="text-terciary-700">questões avaliativas</strong> da Unidade 4 clicando no botão ao lado.</p>
+                  <a style="min-width: 300px;" class="text-center bg-terciary-500 text-white py-2 text-decoration-none rounded-4 fw-bold fs-5" href="https://unasus-quali.moodle.ufsc.br/mod/quiz/view.php?id=1895" target="_blank">Realizar a atividade</a>
+                </div>
+              </div>
+              <div class="w-80 mt-4 bg-primary-50 border border-primary-700 p-4 rounded-4">
+                <p>Este fórum faz parte do processo de aprendizagem e avaliação do módulo.</p>
+                <p>Participe compartilhando suas reflexões sobre a priorização de problemas e a articulação das políticas e recursos disponíveis para a escolha do problema a ser abordado no plano de ação..</p>
+                <p>Clique no botão a seguir para acessar a atividade.</p>
+                <a style="min-width: 325px;" class="text-center bg-terciary-500 d-block w-fit text-white py-2 text-decoration-none rounded-4 fw-bold fs-5 ms-auto" href="https://unasus-cp.moodle.ufsc.br/mod/forum/view.php?id=9112" target="_blank">Acessar o fórum</a>
+              </div>
+            </div>
+          </div>
+          <div class="container pt-5" style="max-width: 1200px;">
+            <div class="d-flex justify-content-between">
+              <a style="border: none;" type="button" data-bs-target="#main-carousel" data-bs-slide="prev" class="d-block text-secondary-600 bg-primary-50 border-thick border-secondary-600 text-center rounded-4 px-3 py-2 fs-5 text-decoration-none fw-bolder">Voltar para a tela anterior</a>
+              <a style="width: 33%;" href="./plano.html" class="d-block bg-secondary-600 text-white text-center rounded-4 px-3 py-2 fs-5 text-decoration-none fw-bolder">Ir para o Plano de Ação</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="../../js/load.js" type="text/javascript"></script>
+  <script>
+    function buildUp(id, n) {
+      let parent = document.getElementById(`build-up-${id}`).children[n-1];
+      parent.querySelector("img.click").classList.add('d-none');
+      parent.classList.remove('hover-shadow');
+      document.getElementById(`build-up-${id}`).children[n].classList.remove('d-none')
+    }
+  </script>
+</body>
+</html>
