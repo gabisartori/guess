@@ -1,25 +1,16 @@
 # Todos
-- Créditos não abre em página separada
-- Botão de menu com título módulo
-- Curso de aperfeiçoamento -> Curso de capacitação
-- Títutlo do curso (organização) -> Título do curso
-- Botão menu: trocar número do módulo por unidade
-- Link questão avaliativa mandar pro unasus-quali (só atualizar link)
-- Tirar fórum da última unidade de cada curso
-- Tirar plano de ação
-- Adicionar botão de voltar pro moodleface no encerramento
-- Usar página do plano de ação pra editar o texto do encerramento do (módulo) curso
-
+- [x] Créditos não abre em página separada
+- [x] Curso de aperfeiçoamento -> Curso de capacitação
+- [ ] Títutlo do curso (organização) -> Título do curso
+- [ ] Link questão avaliativa mandar pro unasus-quali (só atualizar link)
+- [x] Tirar fórum da última unidade de cada curso
+- [x] Tirar plano de ação
+- [x] Adicionar botão de voltar pro moodleface no encerramento
+- [x] Usar página do plano de ação pra editar o texto do encerramento do (módulo) curso
+- [ ] Trocar plano de ação por tomada de opinião
 
 # Cuidado em rede
 Livro do curso link quebrado
-
-# Má nutrição
-Navegação
-- Remover apresentação do módulo
- - Apresentação do curso -> apresentação do módulo -> unidade 1
-
-Padrão: VOLTAR X PRÓXIMO
 
 # Má nutrição, unidade 2, página 24
 - Modal bugado
